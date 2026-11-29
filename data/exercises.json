@@ -1,5 +1,245 @@
 [
   {
+    "id": "osint-2026112907-completesurvivorse",
+    "name": "Toàn bộ kết quả WarGames Series Survivor 2026 - WWE",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (WWE): Toàn bộ kết quả WarGames Series Survivor 2026 - WWE",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "WWE",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMNFF2NkpKVjVuRGt1aEgwYzRwU1lJbHE0TFFRZ2ZxdlpRUElDNU5GNU9pZmhhMlZqeUF2VnNna2dXZnpvYVRBa1VsMm5vVzZzRU5SZEdTUHBZYm1SY0NZUEczTnQ2dzdmSFpsQk5rM3g?oc=5",
+    "articles": [
+      {
+        "title": "Toàn bộ kết quả WarGames Series Survivor 2026 - WWE",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMNFF2NkpKVjVuRGt1aEgwYzRwU1lJbHE0TFFRZ2ZxdlpRUElDNU5GNU9pZmhhMlZqeUF2VnNna2dXZnpvYVRBa1VsMm5vVzZzRU5SZEdTUHBZYm1SY0NZUEczTnQ2dzdmSFpsQk5rM3g?oc=5",
+        "publisher": "WWE"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T06:41:05+00:00"
+  },
+  {
+    "id": "osint-2026112907-3koreansdeportedf",
+    "name": "3 người Hàn Quốc bị trục xuất khỏi Indonesia vì tư vấn phẫu thuật thẩm mỹ trái phép - The Korea Herald",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Hàn Quốc, Indonesia",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): 3 người Hàn Quốc bị trục xuất khỏi Indonesia vì tư vấn phẫu thuật thẩm mỹ trái phép - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qTXEwQVlvZ0p3Q2ZPQ2lGNHltVEtsUm5LbHFIeGZaeUtpTFk0SzVBVFhHZDdIdlJTWXlpYUlkZXJ3MHo2bzE5X0xhYk5fZkFfanBnakE5VQ?oc=5",
+    "articles": [
+      {
+        "title": "3 người Hàn Quốc bị trục xuất khỏi Indonesia vì tư vấn phẫu thuật thẩm mỹ trái phép - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qTXEwQVlvZ0p3Q2ZPQ2lGNHltVEtsUm5LbHFIeGZaeUtpTFk0SzVBVFhHZDdIdlJTWXlpYUlkZXJ3MHo2bzE5X0xhYk5fZkFfanBnakE5VQ?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T04:59:25+00:00"
+  },
+  {
+    "id": "osint-2026112907-tribuneindiajaland",
+    "name": "Tribune India Jalandhar Tribune, Thứ bảy, 28/11/26 - The Tribune",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Tribune India Jalandhar Tribune, Thứ bảy, 28/11/26 - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dkJOMzhtOGZhOXdqOFhoaGR0cXo3bzRkZnVwWGtNRGhMc1NKaGh4Y3R6cnRnQnJvSzBpS0RObk1rMDJVMFU1QjBfRkpmLVlYMTY5VzhsSElRSHVNaTNYZ0ZkekgyQ2dM?oc=5",
+    "articles": [
+      {
+        "title": "Tribune India Jalandhar Tribune, Thứ bảy, 28/11/26 - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dkJOMzhtOGZhOXdqOFhoaGR0cXo3bzRkZnVwWGtNRGhMc1NKaGh4Y3R6cnRnQnJvSzBpS0RObk1rMDJVMFU1QjBfRkpmLVlYMTY5VzhsSElRSHVNaTNYZ0ZkekgyQ2dM?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T04:18:18+00:00"
+  },
+  {
+    "id": "osint-2026112907-wwesurvivorseries",
+    "name": "Kết quả WWE Survivor Series 2026: Bloodline chiến thắng, nhưng The 946 vẫn đứng vững - ESPN",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ESPN): Kết quả WWE Survivor Series 2026: Bloodline chiến thắng, nhưng The 946 vẫn đứng vững - ESPN",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "ESPN",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGlnSnYxcnloR1ZRWTBMN2Z3Mm54YWxhdXNDQVNLMENvbHBpMnctSEdtOUZXSjgyMWg4N1puU1RpS0k1Z2ZlN2VjWFV3UEVxTTd1TWFBTTRJZGR0RWFocWRHSzZPLW8xM1VMTkxtM2JXa2xmWWI4YkF4UGNaZ2VyNWlaNlBXRGkydDhPbU8xcGRleXV1Ql94T2dmODdHQUNmaHc?oc=5",
+    "articles": [
+      {
+        "title": "Kết quả WWE Survivor Series 2026: Bloodline chiến thắng, nhưng The 946 vẫn đứng vững - ESPN",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGlnSnYxcnloR1ZRWTBMN2Z3Mm54YWxhdXNDQVNLMENvbHBpMnctSEdtOUZXSjgyMWg4N1puU1RpS0k1Z2ZlN2VjWFV3UEVxTTd1TWFBTTRJZGR0RWFocWRHSzZPLW8xM1VMTkxtM2JXa2xmWWI4YkF4UGNaZ2VyNWlaNlBXRGkydDhPbU8xcGRleXV1Ql94T2dmODdHQUNmaHc?oc=5",
+        "publisher": "ESPN"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T03:45:00+00:00"
+  },
+  {
+    "id": "osint-2026112907-wwesurvivorseries",
+    "name": "Người chiến thắng WWE Survivor Series WarGames 2026, Điểm trực tiếp, Phản ứng và Điểm nổi bật - Báo cáo của Bleacher",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Bleacher Report): Người chiến thắng WWE Survivor Series WarGames 2026, Điểm trực tiếp, Phản ứng và Điểm nổi bật - Báo cáo của Bleacher",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Bleacher Report",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGJfOHBMY1E1VUxYaEtQLTBvYWIyUGVvOW1jWHZ6SUJWVXl6LXJXalRPZlU1Z2RMTTlsUERDUEU3TWI1d3A1ejRsdjd5SUFTZkZqenN4V0lTclFHZG15bGdmZG1xek9CUjJmWTJSNkQyWHZSV0dhOEREUTJpVVdZcFBOd01HOVRoczhwdXBtSGpMZnhPeTMwakZXZi1QWFZPMmF6MkdWaWc5Y2Rqa2JMaEJTX0tSZnhXOWRkMGtTMA?oc=5",
+    "articles": [
+      {
+        "title": "Người chiến thắng WWE Survivor Series WarGames 2026, Điểm trực tiếp, Phản ứng và Điểm nổi bật - Báo cáo của Bleacher",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGJfOHBMY1E1VUxYaEtQLTBvYWIyUGVvOW1jWHZ6SUJWVXl6LXJXalRPZlU1Z2RMTTlsUERDUEU3TWI1d3A1ejRsdjd5SUFTZkZqenN4V0lTclFHZG15bGdmZG1xek9CUjJmWTJSNkQyWHZSV0dhOEREUTJpVVdZcFBOd01HOVRoczhwdXBtSGpMZnhPeTMwakZXZi1QWFZPMmF6MkdWaWc5Y2Rqa2JMaEJTX0tSZnhXOWRkMGtTMA?oc=5",
+        "publisher": "Bleacher Report"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T03:36:35+00:00"
+  },
+  {
+    "id": "osint-2026112907-4",
+    "name": "Nhật Bản trải qua cuộc phẫu thuật chiến lược an ninh lớn lần đầu tiên sau 4 năm... Cân nhắc việc tăng 31% chi tiêu quốc ",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Nhật Bản, Hàn Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (아시아투데이): Nhật Bản trải qua cuộc phẫu thuật chiến lược an ninh lớn lần đầu tiên sau 4 năm... Cân nhắc việc tăng 31% chi tiêu quốc phòng và tăng cường hợp tác an ninh giữa Hàn Quốc, Hoa Kỳ và Nhật Bản - Asia Today",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "아시아투데이",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veVdYXzFPUVhzZnJKSUxucTFsOUM1R0R3ZXd4ZGsyRjk3UGdvU1RjTWRSSzBfdVVwVHpuMEJhbkpqeUNUSy1GeVc1T1RIOUZFdTg2OVdOd0pvXy1iZEZvclROSDZ4aHJJVmx6ZQ?oc=5",
+    "articles": [
+      {
+        "title": "Nhật Bản trải qua cuộc phẫu thuật chiến lược an ninh lớn lần đầu tiên sau 4 năm... Cân nhắc việc tăng 31% chi tiêu quốc phòng và tăng cường hợp tác an ninh giữa Hàn Quốc, Hoa Kỳ và Nhật Bản - Asia Today",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1veVdYXzFPUVhzZnJKSUxucTFsOUM1R0R3ZXd4ZGsyRjk3UGdvU1RjTWRSSzBfdVVwVHpuMEJhbkpqeUNUSy1GeVc1T1RIOUZFdTg2OVdOd0pvXy1iZEZvclROSDZ4aHJJVmx6ZQ?oc=5",
+        "publisher": "아시아투데이"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T03:16:58+00:00"
+  },
+  {
+    "id": "osint-2026112907-wwestarcharlottef",
+    "name": "Ngôi sao WWE Charlotte Flair nổi lên với tư cách là MVP của trận đấu WarGames dành cho nữ sau pha tấn công mặt trăng có ",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Fox News): Ngôi sao WWE Charlotte Flair nổi lên với tư cách là MVP của trận đấu WarGames dành cho nữ sau pha tấn công mặt trăng có rủi ro cao trong chiến thắng của đội - Fox News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Fox News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczN2eU9QVkRJbnZVYXVDQTVpOGdxZktNMEFUWmtMOEtZalU3RkhpNUhNZnV2c21vdEowZGRtZ1NPZGpVdW1KRklhdUZEMWdSS1RaX2ltUnFDV2ZMeTE5eGhTVGJxdXFvdldQLUNpbG1vSU9wQmxZdzBYWVVUSktfdUJUWHdCVWlQdkNab0kxTkVoYm9nOGkyM3cxbXozLTFZcnpOcmxLckgyQ2xXYVQ5MW9CME5FRVhLVndMWlRMa0ozMmZHQnc?oc=5",
+    "articles": [
+      {
+        "title": "Ngôi sao WWE Charlotte Flair nổi lên với tư cách là MVP của trận đấu WarGames dành cho nữ sau pha tấn công mặt trăng có rủi ro cao trong chiến thắng của đội - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczN2eU9QVkRJbnZVYXVDQTVpOGdxZktNMEFUWmtMOEtZalU3RkhpNUhNZnV2c21vdEowZGRtZ1NPZGpVdW1KRklhdUZEMWdSS1RaX2ltUnFDV2ZMeTE5eGhTVGJxdXFvdldQLUNpbG1vSU9wQmxZdzBYWVVUSktfdUJUWHdCVWlQdkNab0kxTkVoYm9nOGkyM3cxbXozLTFZcnpOcmxLckgyQ2xXYVQ5MW9CME5FRVhLVndMWlRMa0ozMmZHQnc?oc=5",
+        "publisher": "Fox News"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-29T01:58:23+00:00"
+  },
+  {
+    "id": "osint-2026112907-wwesurvivorseries",
+    "name": "Kết quả WWE Survivor Series 2026 khi đội Charlotte thắng WarGames - Forbes",
+    "dates": "Ghi nhận: 28/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Forbes): Kết quả WWE Survivor Series 2026 khi đội Charlotte thắng WarGames - Forbes",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Forbes",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN1RWUFloamdsNTFIQTYyU1hHb1psNjZxTzBJTUVZeGhCTkI1dmUybnlQcm1OUm8wdU9SUU9aY2VTNDVIbU1JR1diRXhSeUdZR0pkRDVibWZfREREek1ZaXp2aXNhSmpLelFvUll4Mk1hWGpJdExoQUJCemhHMl9IMWE3dUQwWjh3UXNUWXY4X0FNYVJvMTJFMWxfVG1GRDNnTGM1X0ZOMlpueXlkelpMWnFLNUZTX3FELXc?oc=5",
+    "articles": [
+      {
+        "title": "Kết quả WWE Survivor Series 2026 khi đội Charlotte thắng WarGames - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN1RWUFloamdsNTFIQTYyU1hHb1psNjZxTzBJTUVZeGhCTkI1dmUybnlQcm1OUm8wdU9SUU9aY2VTNDVIbU1JR1diRXhSeUdZR0pkRDVibWZfREREek1ZaXp2aXNhSmpLelFvUll4Mk1hWGpJdExoQUJCemhHMl9IMWE3dUQwWjh3UXNUWXY4X0FNYVJvMTJFMWxfVG1GRDNnTGM1X0ZOMlpueXlkelpMWnFLNUZTX3FELXc?oc=5",
+        "publisher": "Forbes"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-28T23:50:11+00:00"
+  },
+  {
     "id": "osint-2026112823-survivorserieswar",
     "name": "Survivor Series: Điểm nổi bật của WarGames 2026 - WWE",
     "dates": "Ghi nhận: 28/11/2026",
@@ -90,6 +330,36 @@
     "publishedAtIso": "2026-11-28T22:36:40+00:00"
   },
   {
+    "id": "osint-2026112907-7",
+    "name": "Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo S",
+    "dates": "Ghi nhận: 28/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo Shimbun",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "山陽新聞",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IenRtYzdHTmRXLUp0QURHSzNJQXBXRWVFd1preldNSFlLRHQ3NE9rRnJsUUhjTVJRbVgxYUh3RUpEbVlNZVBuNU5fdnRKdzVHZGc?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo Shimbun",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IenRtYzdHTmRXLUp0QURHSzNJQXBXRWVFd1preldNSFlLRHQ3NE9rRnJsUUhjTVJRbVgxYUh3RUpEbVlNZVBuNU5fdnRKdzVHZGc?oc=5",
+        "publisher": "山陽新聞"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-28T20:50:57+00:00"
+  },
+  {
     "id": "osint-2026112823-wwesurvivorseries",
     "name": "Thẻ WWE Survivor Series 2026: Danh sách đầy đủ các trận đấu và người tham gia WarGames ở Houston - CBS Sports",
     "dates": "Ghi nhận: 28/11/2026",
@@ -148,6 +418,36 @@
     "updatedAt": "28/11/2026 23:38 UTC",
     "collectedAtIso": "2026-11-28T23:38:36.329879+00:00",
     "publishedAtIso": "2026-11-28T20:00:00+00:00"
+  },
+  {
+    "id": "osint-2026112907-5",
+    "name": "Quân đội Mỹ và Gruzia chuẩn bị tập trận chung - Georgia Online",
+    "dates": "Ghi nhận: 28/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Грузия Online): Quân đội Mỹ và Gruzia chuẩn bị tập trận chung - Georgia Online",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Грузия Online",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yM1NRelo3Q29kYnlHaVFqZ0JWWlFZcWV6c2c1Zlc3QTd6czRESGhOUDh0MGhSSDBOTFNfY3hYdVhYdktuT0ktMThKTXd6LWdxelp3?oc=5",
+    "articles": [
+      {
+        "title": "Quân đội Mỹ và Gruzia chuẩn bị tập trận chung - Georgia Online",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yM1NRelo3Q29kYnlHaVFqZ0JWWlFZcWV6c2c1Zlc3QTd6czRESGhOUDh0MGhSSDBOTFNfY3hYdVhYdktuT0ktMThKTXd6LWdxelp3?oc=5",
+        "publisher": "Грузия Online"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-28T18:59:28+00:00"
   },
   {
     "id": "osint-2026112816-5",
@@ -1410,6 +1710,36 @@
     "publishedAtIso": "2026-11-27T07:34:31+00:00"
   },
   {
+    "id": "osint-2026112907-numberofstudentsn",
+    "name": "Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
+    "dates": "Ghi nhận: 27/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2hXSGw2MWRFbGE3ZEE4SEZySmVPX1dmZmNuOUxuOU9mQ2FxQjhQZzZQS2tCSzZjbVhRZDhiRUFXSWotUVVPa3hsOEhyN21fRmVqS25EYUtUM3BtWVYybkV4OHpPeVZoXzFTSGFZMzBrOGVHVzZmQzRCTkJwaWlLYTRpMkxSb2hMV3c5YXRwb2Q?oc=5",
+    "articles": [
+      {
+        "title": "Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2hXSGw2MWRFbGE3ZEE4SEZySmVPX1dmZmNuOUxuOU9mQ2FxQjhQZzZQS2tCSzZjbVhRZDhiRUFXSWotUVVPa3hsOEhyN21fRmVqS25EYUtUM3BtWVYybkV4OHpPeVZoXzFTSGFZMzBrOGVHVzZmQzRCTkJwaWlLYTRpMkxSb2hMV3c5YXRwb2Q?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-27T07:26:00+00:00"
+  },
+  {
     "id": "osint-2026112816-sonylaunchesitsne",
     "name": "Sony ra mắt dòng Walkman mới, với mức giá lên tới 655.000 yên - The Japan Times",
     "dates": "Ghi nhận: 27/11/2026",
@@ -1528,6 +1858,36 @@
     "updatedAt": "27/11/2026 22:40 UTC",
     "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
     "publishedAtIso": "2026-11-27T06:30:00+00:00"
+  },
+  {
+    "id": "osint-2026112907-6",
+    "name": "[Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cả",
+    "dates": "Ghi nhận: 27/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Biển Hoàng Hải",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (CCTV): [Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cảnh! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - CCTV",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "CCTV",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oYXQtMXU0ejVqT2hnRVRMdTlwTWFKblBsSWFwQ0xTOXZhdm1YajNzR0pnRUpneDlyRnRQVlZzb3BfTlVQdXJZV050ZDQtdl9iWm5Dbmt3N0k2RGVqWUlSSU95b184WXhpdmswR25VSmJkWVlSZ0E?oc=5",
+    "articles": [
+      {
+        "title": "[Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cảnh! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - CCTV",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oYXQtMXU0ejVqT2hnRVRMdTlwTWFKblBsSWFwQ0xTOXZhdm1YajNzR0pnRUpneDlyRnRQVlZzb3BfTlVQdXJZV050ZDQtdl9iWm5Dbmt3N0k2RGVqWUlSSU95b184WXhpdmswR25VSmJkWVlSZ0E?oc=5",
+        "publisher": "CCTV"
+      }
+    ],
+    "updatedAt": "29/11/2026 07:19 UTC",
+    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
+    "publishedAtIso": "2026-11-27T05:04:00+00:00"
   },
   {
     "id": "osint-2026112807-chinesemilitarytes",
@@ -2038,363 +2398,5 @@
     "updatedAt": "27/11/2026 02:50 UTC",
     "collectedAtIso": "2026-11-27T02:50:23.703769+00:00",
     "publishedAtIso": "2026-11-26T13:30:19+00:00"
-  },
-  {
-    "id": "osint-2026112618-6",
-    "name": "Nga và Việt Nam tổ chức diễn tập chung phát hiện và ứng phó tấn công mạng - SecPost",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Việt Nam, Nga",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (SecPost): Nga và Việt Nam tổ chức diễn tập chung phát hiện và ứng phó tấn công mạng - SecPost",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "SecPost",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTI2M3JTc1J2UVJlcC03MzROR1dVR0hTZzRfY1JzT2pIdFJGNTJJUGU0UW9pVUNycGFIUDZiRUlaR1YxUEJMUTZEci03MF9XS3hMNTdRdklxcE85S3pPSHgyMlBIWllkWS1va25jYXNiVUY3NFRaTUlIZ0I2VHBXYXFFOGRVSHJqYi1mOTNtb0I3STNqb2h5RmtXa2JqMURhaHppaG1KNA?oc=5",
-    "articles": [
-      {
-        "title": "Nga và Việt Nam tổ chức diễn tập chung phát hiện và ứng phó tấn công mạng - SecPost",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTI2M3JTc1J2UVJlcC03MzROR1dVR0hTZzRfY1JzT2pIdFJGNTJJUGU0UW9pVUNycGFIUDZiRUlaR1YxUEJMUTZEci03MF9XS3hMNTdRdklxcE85S3pPSHgyMlBIWllkWS1va25jYXNiVUY3NFRaTUlIZ0I2VHBXYXFFOGRVSHJqYi1mOTNtb0I3STNqb2h5RmtXa2JqMURhaHppaG1KNA?oc=5",
-        "publisher": "SecPost"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T12:57:39+00:00"
-  },
-  {
-    "id": "osint-2026112618-13",
-    "name": "“Chuẩn bị triệu tập”… Anh lần đầu tiên gửi thư cho 100.000 quân dự bị kể từ Chiến tranh Lạnh - Báo Doanh nghiệp Maeil",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Anh",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (매일경제): “Chuẩn bị triệu tập”… Anh lần đầu tiên gửi thư cho 100.000 quân dự bị kể từ Chiến tranh Lạnh - Báo Doanh nghiệp Maeil",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 100000,
-    "nationsCount": 1,
-    "sourceTitle": "매일경제",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FczByMlZodC14cGlqb2tmQ09hWGZXTlFNd0Z5al9Ed3czelIxZDk4ZEl2aVRUcHVkMGtJckQ5WjNfeWlmb2c?oc=5",
-    "articles": [
-      {
-        "title": "“Chuẩn bị triệu tập”… Anh lần đầu tiên gửi thư cho 100.000 quân dự bị kể từ Chiến tranh Lạnh - Báo Doanh nghiệp Maeil",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FczByMlZodC14cGlqb2tmQ09hWGZXTlFNd0Z5al9Ed3czelIxZDk4ZEl2aVRUcHVkMGtJckQ5WjNfeWlmb2c?oc=5",
-        "publisher": "매일경제"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T12:54:42+00:00"
-  },
-  {
-    "id": "osint-2026112713-2026electionscandi",
-    "name": "CÁC ỨNG CỬ VIÊN CHO CUỘC BẦU CỬ NĂM 2026, các lãnh đạo đảng đẩy mạnh chiến dịch tranh cử trước cuộc bầu cử vào thứ Bảy -",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Focus Taiwan): CÁC ỨNG CỬ VIÊN CHO CUỘC BẦU CỬ NĂM 2026, các lãnh đạo đảng đẩy mạnh chiến dịch tranh cử trước cuộc bầu cử vào thứ Bảy - Focus Taiwan",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Focus Taiwan",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nYmZINFlLUmtOR1N5aVBtT0lGbWNfY1k2ZEx0bmFnTXI5Ylc2QjI3ZWFpbWNDWngtTEtuY0NkQ0xiUXFhX2VmYlpGSXdBcGpGeDBSSEhtTQ?oc=5",
-    "articles": [
-      {
-        "title": "CÁC ỨNG CỬ VIÊN CHO CUỘC BẦU CỬ NĂM 2026, các lãnh đạo đảng đẩy mạnh chiến dịch tranh cử trước cuộc bầu cử vào thứ Bảy - Focus Taiwan",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nYmZINFlLUmtOR1N5aVBtT0lGbWNfY1k2ZEx0bmFnTXI5Ylc2QjI3ZWFpbWNDWngtTEtuY0NkQ0xiUXFhX2VmYlpGSXdBcGpGeDBSSEhtTQ?oc=5",
-        "publisher": "Focus Taiwan"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-26T12:53:00+00:00"
-  },
-  {
-    "id": "osint-2026112618-wwesurvivorseries",
-    "name": "WWE Survivor Series 2026: Các số liệu thống kê và cốt truyện chính cần biết trước WarGames - ESPN",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (ESPN): WWE Survivor Series 2026: Các số liệu thống kê và cốt truyện chính cần biết trước WarGames - ESPN",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "ESPN",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNmRwam9saHZfYTlCMHJaQ0dIbmJwd29nencxRk9SMUVpSXFyM2V2UUJwX01vRm9zcHVwWm1kbm1ueE9BcUR0TVVBT0FETWVCYTctaVczVTlsRjMtaVJ5eVFiOFhoaWxRYVh6UnNiQlJyOG1ERUFmT1d1Q1JYNlBNUEFuV2lreUk?oc=5",
-    "articles": [
-      {
-        "title": "WWE Survivor Series 2026: Các số liệu thống kê và cốt truyện chính cần biết trước WarGames - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNmRwam9saHZfYTlCMHJaQ0dIbmJwd29nencxRk9SMUVpSXFyM2V2UUJwX01vRm9zcHVwWm1kbm1ueE9BcUR0TVVBT0FETWVCYTctaVczVTlsRjMtaVJ5eVFiOFhoaWxRYVh6UnNiQlJyOG1ERUFmT1d1Q1JYNlBNUEFuV2lreUk?oc=5",
-        "publisher": "ESPN"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T12:49:00+00:00"
-  },
-  {
-    "id": "osint-2026112713-11",
-    "name": "11 quốc gia châu Âu tổ chức cuộc tập trận chung tại Ba Lan để chuẩn bị cho việc triển khai quân đội sau chiến tranh ở Uk",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Ukraine, Ba Lan",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (金十数据): 11 quốc gia châu Âu tổ chức cuộc tập trận chung tại Ba Lan để chuẩn bị cho việc triển khai quân đội sau chiến tranh ở Ukraine - Tham khảo thị trường - Dữ liệu Golden Ten",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 11,
-    "sourceTitle": "金十数据",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xcFRIU2NLUFhqUlp5TFdvQ0J4azVIdHd4RVRYa0V0eXRyTE50WW1NMXd1VXhEckkzNjR0YTdRRW53XzRiaGdHNzRoeXdFd2M?oc=5",
-    "articles": [
-      {
-        "title": "11 quốc gia châu Âu tổ chức cuộc tập trận chung tại Ba Lan để chuẩn bị cho việc triển khai quân đội sau chiến tranh ở Ukraine - Tham khảo thị trường - Dữ liệu Golden Ten",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xcFRIU2NLUFhqUlp5TFdvQ0J4azVIdHd4RVRYa0V0eXRyTE50WW1NMXd1VXhEckkzNjR0YTdRRW53XzRiaGdHNzRoeXdFd2M?oc=5",
-        "publisher": "金十数据"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-26T12:29:01+00:00"
-  },
-  {
-    "id": "osint-2026112618-10",
-    "name": "Anh kêu gọi 100.000 lực lượng dự bị “chuẩn bị huy động thời chiến”… Lần đầu tiên kể từ Chiến tranh Lạnh - Money Today - ",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (머니투데이): Anh kêu gọi 100.000 lực lượng dự bị “chuẩn bị huy động thời chiến”… Lần đầu tiên kể từ Chiến tranh Lạnh - Money Today - Money Today",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "머니투데이",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLUWY1RzRjU3pjdlFlQVd6SFlma1F2Ri1OUlp2RGFvNkJ1OVZzVEFyU0hjR2hTVVQ3VzdqRHpobEVzQjFQMXozYnhPTFJRcFNMeFBkSkk4dnRaT2d4OVJWYnZWcDhnOE52ZVV4ckxn0gFuQVVfeXFMUEtRZjVHNGNTemN2UWVBV3pIWWZrUXZGLU5SWnZEYW82QnU5VnNUQXJTSGNHaFNVVDdXN2pEemhsRXNCMVAxejNieE9MUlFwU0x4UGRKSTh2dFpPZ3g5UlZidlZwOGc4TnZlVXhyTGc?oc=5",
-    "articles": [
-      {
-        "title": "Anh kêu gọi 100.000 lực lượng dự bị “chuẩn bị huy động thời chiến”… Lần đầu tiên kể từ Chiến tranh Lạnh - Money Today - Money Today",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLUWY1RzRjU3pjdlFlQVd6SFlma1F2Ri1OUlp2RGFvNkJ1OVZzVEFyU0hjR2hTVVQ3VzdqRHpobEVzQjFQMXozYnhPTFJRcFNMeFBkSkk4dnRaT2d4OVJWYnZWcDhnOE52ZVV4ckxn0gFuQVVfeXFMUEtRZjVHNGNTemN2UWVBV3pIWWZrUXZGLU5SWnZEYW82QnU5VnNUQXJTSGNHaFNVVDdXN2pEemhsRXNCMVAxejNieE9MUlFwU0x4UGRKSTh2dFpPZ3g5UlZidlZwOGc4TnZlVXhyTGc?oc=5",
-        "publisher": "머니투데이"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T12:03:20+00:00"
-  },
-  {
-    "id": "osint-2026112816-7",
-    "name": "Tham mưu trưởng Lục quân Arai tổ chức họp báo, đề cập đến cuộc tập trận thực địa Nhật - Anh \"Vigilant Isles 26\", vụ tai ",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (J ディフェンス ニュース): Tham mưu trưởng Lục quân Arai tổ chức họp báo, đề cập đến cuộc tập trận thực địa Nhật - Anh \"Vigilant Isles 26\", vụ tai nạn xe tăng Kiểu 10, v.v. (ngày 24 tháng 11) - J Defense News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "J ディフェンス ニュース",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51MUNrYnRPdV93S1RTNFhvS2x4aVdUUWxQSmxnUHNzR3JvaTRmc3VjUExzcEZqREhDVTZ5a3VyQTZkSVQzUlN2cnhocFRTQWR3MENkZEVIQjdLVzd4?oc=5",
-    "articles": [
-      {
-        "title": "Tham mưu trưởng Lục quân Arai tổ chức họp báo, đề cập đến cuộc tập trận thực địa Nhật - Anh \"Vigilant Isles 26\", vụ tai nạn xe tăng Kiểu 10, v.v. (ngày 24 tháng 11) - J Defense News",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51MUNrYnRPdV93S1RTNFhvS2x4aVdUUWxQSmxnUHNzR3JvaTRmc3VjUExzcEZqREhDVTZ5a3VyQTZkSVQzUlN2cnhocFRTQWR3MENkZEVIQjdLVzd4?oc=5",
-        "publisher": "J ディフェンス ニュース"
-      }
-    ],
-    "updatedAt": "28/11/2026 16:51 UTC",
-    "collectedAtIso": "2026-11-28T16:51:20.909051+00:00",
-    "publishedAtIso": "2026-11-26T11:15:00+00:00"
-  },
-  {
-    "id": "osint-2026112618-10",
-    "name": "Anh, 100.000 quân dự bị \"chuẩn bị nhập ngũ\"... Lần đầu tiên sau Chiến tranh Lạnh - Yonhap News",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Anh",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): Anh, 100.000 quân dự bị \"chuẩn bị nhập ngũ\"... Lần đầu tiên sau Chiến tranh Lạnh - Yonhap News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 100000,
-    "nationsCount": 1,
-    "sourceTitle": "연합뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDV2hMbUlWbmJMSjUwYjNia0Y1enItdnVtWkU5NmJ5YTVBajFENU4yelUxTEpqMWdjbFhhOXNrMUN5Wjlmdjd4YXlLNVVYaGFVaW9fWjZJY2dKeUxBNm1HS9IBYEFVX3lxTFBDV2hMbUlWbmJMSjUwYjNia0Y1enItdnVtWkU5NmJ5YTVBajFENU4yelUxTEpqMWdjbFhhOXNrMUN5Wjlmdjd4YXlLNVVYaGFVaW9fWjZJY2dKeUxBNm1HSw?oc=5",
-    "articles": [
-      {
-        "title": "Anh, 100.000 quân dự bị \"chuẩn bị nhập ngũ\"... Lần đầu tiên sau Chiến tranh Lạnh - Yonhap News",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDV2hMbUlWbmJMSjUwYjNia0Y1enItdnVtWkU5NmJ5YTVBajFENU4yelUxTEpqMWdjbFhhOXNrMUN5Wjlmdjd4YXlLNVVYaGFVaW9fWjZJY2dKeUxBNm1HS9IBYEFVX3lxTFBDV2hMbUlWbmJMSjUwYjNia0Y1enItdnVtWkU5NmJ5YTVBajFENU4yelUxTEpqMWdjbFhhOXNrMUN5Wjlmdjd4YXlLNVVYaGFVaW9fWjZJY2dKeUxBNm1HSw?oc=5",
-        "publisher": "연합뉴스"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T10:23:58+00:00"
-  },
-  {
-    "id": "osint-2026112618-hnitrinkhaidi",
-    "name": "Hà Nội triển khai diễn tập bắn đạn thật 2026 - Trung tâm Nội dung số và Truyền thông",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Trung tâm Nội dung số và Truyền thông): Hà Nội triển khai diễn tập bắn đạn thật 2026 - Trung tâm Nội dung số và Truyền thông",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Trung tâm Nội dung số và Truyền thông",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHQzY1U3V1gwQl9tbW10eDBoNzZaZUt3MmJKMmpWUUdBcWNDZmxiQWoyQWpkVno4NEpKaGtTVS1mRm1wTmc3cFF0VDBvR1o2TUlXY1ZhdFU0N3lQc3R0U2ZKT2lxYW1aYnBRT3M3Z3hiZV9yTXVDUnUzVEszc04wYWJ3MFFKWm1rTmRVNnhKOE1KMXczaE5B?oc=5",
-    "articles": [
-      {
-        "title": "Hà Nội triển khai diễn tập bắn đạn thật 2026 - Trung tâm Nội dung số và Truyền thông",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHQzY1U3V1gwQl9tbW10eDBoNzZaZUt3MmJKMmpWUUdBcWNDZmxiQWoyQWpkVno4NEpKaGtTVS1mRm1wTmc3cFF0VDBvR1o2TUlXY1ZhdFU0N3lQc3R0U2ZKT2lxYW1aYnBRT3M3Z3hiZV9yTXVDUnUzVEszc04wYWJ3MFFKWm1rTmRVNnhKOE1KMXczaE5B?oc=5",
-        "publisher": "Trung tâm Nội dung số và Truyền thông"
-      }
-    ],
-    "updatedAt": "26/11/2026 18:24 UTC",
-    "collectedAtIso": "2026-11-26T18:24:22.398794+00:00",
-    "publishedAtIso": "2026-11-26T08:44:49+00:00"
-  },
-  {
-    "id": "osint-2026112713-columnkimjunghw",
-    "name": "Bài viết - Kim Jung-hwan - The Korea Herald",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Bài viết - Kim Jung-hwan - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zWG1LVEEwMGNXb25LdEhma1VjVmctMWxsSHhkaXVXMmxBcFF0VHJfWlhxbjZBaWpJTXp4ZV9iSjlhOExlYVpZSk9wMUlpYmtFNE02T1ZkTQ?oc=5",
-    "articles": [
-      {
-        "title": "Bài viết - Kim Jung-hwan - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zWG1LVEEwMGNXb25LdEhma1VjVmctMWxsSHhkaXVXMmxBcFF0VHJfWlhxbjZBaWpJTXp4ZV9iSjlhOExlYVpZSk9wMUlpYmtFNE02T1ZkTQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-26T08:36:59+00:00"
-  },
-  {
-    "id": "osint-2026112722-analysisexpertsque",
-    "name": "PHÂN TÍCH Các chuyên gia đặt câu hỏi về tính khả thi của việc Mỹ rút khỏi chuỗi đảo thứ nhất - Focus Taiwan",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Focus Taiwan): PHÂN TÍCH Các chuyên gia đặt câu hỏi về tính khả thi của việc Mỹ rút khỏi chuỗi đảo thứ nhất - Focus Taiwan",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Focus Taiwan",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qMUdEV0ZwY3FjeExzRWx4Y25CZ1NDWHpuWWx5cEFGWnZscXJKUzktWDRQZVBnaGV0NjVnQWFKbkxNRXZ2QXNOS0t3UGxXNmtwUTBWRUtwSQ?oc=5",
-    "articles": [
-      {
-        "title": "PHÂN TÍCH Các chuyên gia đặt câu hỏi về tính khả thi của việc Mỹ rút khỏi chuỗi đảo thứ nhất - Focus Taiwan",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qMUdEV0ZwY3FjeExzRWx4Y25CZ1NDWHpuWWx5cEFGWnZscXJKUzktWDRQZVBnaGV0NjVnQWFKbkxNRXZ2QXNOS0t3UGxXNmtwUTBWRUtwSQ?oc=5",
-        "publisher": "Focus Taiwan"
-      }
-    ],
-    "updatedAt": "27/11/2026 22:40 UTC",
-    "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
-    "publishedAtIso": "2026-11-26T07:51:00+00:00"
-  },
-  {
-    "id": "osint-2026112608-5",
-    "name": "Diễn tập chung về an ninh mạng giữa Nga và Việt Nam - Digital Russia",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Việt Nam, Nga",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Digital Russia): Diễn tập chung về an ninh mạng giữa Nga và Việt Nam - Digital Russia",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Digital Russia",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFEzLS1PSXhBMmVZckVXN3RaUExIb2o1dDF6aEVUSWNlVFRRb0Ztd0RSTUVCRlZWaUd4Rk5MUW1OZUc1eHZBa3BrR3FNNk9ueU84ZTJZQ20ySlpsT2l1RzRxTHktZHFZRUdpYnJPSEV0Sk54QlVkS29ncUtHT3paMzJlNWwzWnNDRGFHTWlBcWhpaG95?oc=5",
-    "articles": [
-      {
-        "title": "Diễn tập chung về an ninh mạng giữa Nga và Việt Nam - Digital Russia",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFEzLS1PSXhBMmVZckVXN3RaUExIb2o1dDF6aEVUSWNlVFRRb0Ztd0RSTUVCRlZWaUd4Rk5MUW1OZUc1eHZBa3BrR3FNNk9ueU84ZTJZQ20ySlpsT2l1RzRxTHktZHFZRUdpYnJPSEV0Sk54QlVkS29ncUtHT3paMzJlNWwzWnNDRGFHTWlBcWhpaG95?oc=5",
-        "publisher": "Digital Russia"
-      }
-    ],
-    "updatedAt": "26/11/2026 08:10 UTC",
-    "collectedAtIso": "2026-11-26T08:10:40.830121+00:00",
-    "publishedAtIso": "2026-11-26T07:50:31+00:00"
   }
 ]
