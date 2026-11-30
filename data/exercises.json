@@ -1,5 +1,155 @@
 [
   {
+    "id": "osint-2026113008-0",
+    "name": "Nga và Myanmar bắt đầu cuộc tập trận hải quân - Mil.Press FLOT",
+    "dates": "Ghi nhận: 30/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (Mil.Press FLOT): Nga và Myanmar bắt đầu cuộc tập trận hải quân - Mil.Press FLOT",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Mil.Press FLOT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdDdNWDlZUHpqS2NHYm0yd3l0QW5VQjhibG9rbzJlczhTYm54NFRUSnpUYmUtMThZQ2wzaUQ4bmhpdF95TngzcXpxTHQ2SHNGZFdVZnpNbzE2LXh5Vm44ZVYzM2d3SHRPajQxSzJlN2pTaFNXcURDTm1oMUVWSG5maV9KRUU4WU5GYk1ILVdwVTg1N3dNYmpYMmdYdVN5c01mREtNeW9neVZCZml0VkNHZ0dFQVZCSjRXdG0wTk5GMUFNdGtpdzV1aGJRY2dkaG5kamhOSEZ4QTNtUGF3cXlHXzRDV1JuUXRDZjNReEcwN2JSSV9jeG9wMGtUUVhkOFB6aFRkZi1JeTVLc21MQnFaT3B2Rkp2dw?oc=5",
+    "articles": [
+      {
+        "title": "Nga và Myanmar bắt đầu cuộc tập trận hải quân - Mil.Press FLOT",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdDdNWDlZUHpqS2NHYm0yd3l0QW5VQjhibG9rbzJlczhTYm54NFRUSnpUYmUtMThZQ2wzaUQ4bmhpdF95TngzcXpxTHQ2SHNGZFdVZnpNbzE2LXh5Vm44ZVYzM2d3SHRPajQxSzJlN2pTaFNXcURDTm1oMUVWSG5maV9KRUU4WU5GYk1ILVdwVTg1N3dNYmpYMmdYdVN5c01mREtNeW9neVZCZml0VkNHZ0dFQVZCSjRXdG0wTk5GMUFNdGtpdzV1aGJRY2dkaG5kamhOSEZ4QTNtUGF3cXlHXzRDV1JuUXRDZjNReEcwN2JSSV9jeG9wMGtUUVhkOFB6aFRkZi1JeTVLc21MQnFaT3B2Rkp2dw?oc=5",
+        "publisher": "Mil.Press FLOT"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-30T07:29:21+00:00"
+  },
+  {
+    "id": "osint-2026113008-1",
+    "name": "Các cuộc tập trận quân sự thường xuyên diễn ra gần biên giới với Karelia - Factor - tin tức Karelia",
+    "dates": "Ghi nhận: 30/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Фактор - новости Карелии): Các cuộc tập trận quân sự thường xuyên diễn ra gần biên giới với Karelia - Factor - tin tức Karelia",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Фактор - новости Карелии",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVFNLWJPTU9ZalUwWG5ua3JsOXh6YmJweWcwUnVYZnpoTjBhN0huVllHb2pKaTJyeWRPcDJaRmh5Q3JfWGJSZ2NiSEdtYmVpTE50SlRadDRfUVVFTHJlV1dSZ0VmbTFydWFMNkFoeEliUFFZcUFOQ1ExQk5uR1pNRFQ2VkVNWWF0OExZV1RUNjIyZEtYSEE?oc=5",
+    "articles": [
+      {
+        "title": "Các cuộc tập trận quân sự thường xuyên diễn ra gần biên giới với Karelia - Factor - tin tức Karelia",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVFNLWJPTU9ZalUwWG5ua3JsOXh6YmJweWcwUnVYZnpoTjBhN0huVllHb2pKaTJyeWRPcDJaRmh5Q3JfWGJSZ2NiSEdtYmVpTE50SlRadDRfUVVFTHJlV1dSZ0VmbTFydWFMNkFoeEliUFFZcUFOQ1ExQk5uR1pNRFQ2VkVNWWF0OExZV1RUNjIyZEtYSEE?oc=5",
+        "publisher": "Фактор - новости Карелии"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-30T07:02:05+00:00"
+  },
+  {
+    "id": "osint-2026113008-2",
+    "name": "Lực lượng Vệ binh Quốc gia Nga và Bộ Tình trạng Khẩn cấp đã tiến hành cuộc diễn tập chung về sơ tán nhân viên khỏi tòa n",
+    "dates": "Ghi nhận: 30/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga, Đan Mạch",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (LiveAngarsk.ru): Lực lượng Vệ binh Quốc gia Nga và Bộ Tình trạng Khẩn cấp đã tiến hành cuộc diễn tập chung về sơ tán nhân viên khỏi tòa nhà đang cháy - LiveAngarsk.ru",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "LiveAngarsk.ru",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3R5N2xzbTY0MEZLbzhWQTZEcEZpS1ZLQU01cC1XUHFEQWIxeldHVFBFalAzelVKUUdPM0hRY0ZvS0NRRVZkUnphYW45MHBmRXBMOGtEV0pWRDM3dHN3V1BJR2RyRjRqMFJQck5uUG40eWg2bEJ2akxBcUNxT1BwUmlmN1JGVkhqZXV2d1Y2eEdseEhxZlBGQkd4ZzIxd2hfZXBQUzRuYXlCa0lLOG9IaDRPNExfRlQ2Nmw2SjhSTTE?oc=5",
+    "articles": [
+      {
+        "title": "Lực lượng Vệ binh Quốc gia Nga và Bộ Tình trạng Khẩn cấp đã tiến hành cuộc diễn tập chung về sơ tán nhân viên khỏi tòa nhà đang cháy - LiveAngarsk.ru",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3R5N2xzbTY0MEZLbzhWQTZEcEZpS1ZLQU01cC1XUHFEQWIxeldHVFBFalAzelVKUUdPM0hRY0ZvS0NRRVZkUnphYW45MHBmRXBMOGtEV0pWRDM3dHN3V1BJR2RyRjRqMFJQck5uUG40eWg2bEJ2akxBcUNxT1BwUmlmN1JGVkhqZXV2d1Y2eEdseEhxZlBGQkd4ZzIxd2hfZXBQUzRuYXlCa0lLOG9IaDRPNExfRlQ2Nmw2SjhSTTE?oc=5",
+        "publisher": "LiveAngarsk.ru"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-30T06:28:00+00:00"
+  },
+  {
+    "id": "osint-2026113008-shortonrecruitsk",
+    "name": "Thiếu tân binh, Hàn Quốc nới lỏng các tiêu chuẩn sức khỏe tâm thần trong quân đội - The Korea Herald",
+    "dates": "Ghi nhận: 30/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Hàn Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Thiếu tân binh, Hàn Quốc nới lỏng các tiêu chuẩn sức khỏe tâm thần trong quân đội - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T3ZsYnpZd1JLMU00ZkRydmpFT2U4bVVWN0psTUJoSXhWbGFPc2VpUXJKQXJ5ZGJvaHJYNjQxTXFmTkQ1dnZqMVA1Xy0wSEJucklZYjZMdw?oc=5",
+    "articles": [
+      {
+        "title": "Thiếu tân binh, Hàn Quốc nới lỏng các tiêu chuẩn sức khỏe tâm thần trong quân đội - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T3ZsYnpZd1JLMU00ZkRydmpFT2U4bVVWN0psTUJoSXhWbGFPc2VpUXJKQXJ5ZGJvaHJYNjQxTXFmTkQ1dnZqMVA1Xy0wSEJucklZYjZMdw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-30T05:36:43+00:00"
+  },
+  {
+    "id": "osint-2026113008-3",
+    "name": "Tin tức Philippines: Xác định được vị trí của 30 người Philippines được cho là đã tham gia cuộc tập trận quân sự của Nga",
+    "dates": "Ghi nhận: 30/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Philippines, Nga",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (뉴스케이): Tin tức Philippines: Xác định được vị trí của 30 người Philippines được cho là đã tham gia cuộc tập trận quân sự của Nga… Chính phủ đang phối hợp để giải cứu - Newskake",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "뉴스케이",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1laGZ2UnhIQ1hWb1RvcEFZak9HaXdRMHRIUXhvMkp6QzRCcjBIZVdSUzc2dHVYdXpRQUxBbUtvQVhtOFlKbjNqdWdTOU9kR2FlbVkzYjd0Tkdldw?oc=5",
+    "articles": [
+      {
+        "title": "Tin tức Philippines: Xác định được vị trí của 30 người Philippines được cho là đã tham gia cuộc tập trận quân sự của Nga… Chính phủ đang phối hợp để giải cứu - Newskake",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1laGZ2UnhIQ1hWb1RvcEFZak9HaXdRMHRIUXhvMkp6QzRCcjBIZVdSUzc2dHVYdXpRQUxBbUtvQVhtOFlKbjNqdWdTOU9kR2FlbVkzYjd0Tkdldw?oc=5",
+        "publisher": "뉴스케이"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-30T01:16:35+00:00"
+  },
+  {
     "id": "osint-2026113000-2",
     "name": "Trước cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không hành động hấp tấp\" - Chosun Ilbo bản Trung",
     "dates": "Ghi nhận: 29/11/2026",
@@ -235,6 +385,35 @@
     "updatedAt": "29/11/2026 16:55 UTC",
     "collectedAtIso": "2026-11-29T16:55:41.484572+00:00",
     "publishedAtIso": "2026-11-29T12:42:40+00:00"
+  },
+  {
+    "id": "osint-2026113008-5",
+    "name": "Canada | Vụ hỏa hoạn tại căn cứ quân sự Alberta khiến 5 binh sĩ thiệt mạng… Một số người bị thương đang trong tình trạng",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Canada",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Tác chiến mạng",
+    "domainLabel": "Tác chiến mạng (Cyber)",
+    "purpose": "Tin tức tự động dịch & cập nhật (밴쿠버 중앙일보): Canada | Vụ hỏa hoạn tại căn cứ quân sự Alberta khiến 5 binh sĩ thiệt mạng… Một số người bị thương đang trong tình trạng nguy kịch - Báo JoongAng Vancouver",
+    "drills": [
+      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "밴쿠버 중앙일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SGpWUFU2V1FHQUhkdEl5YUdkVEIyUy1wTUV2VzZGcG1SMlZKX1lyc1NzR0d0TWRaZHQ1NS1iQVJwdWlQWjUwOFVlNG95a2ExSVhJalA3ZlJNQnNIU3Y1U09mS3J0WmdncVRuajdXanRMRGxtS29B?oc=5",
+    "articles": [
+      {
+        "title": "Canada | Vụ hỏa hoạn tại căn cứ quân sự Alberta khiến 5 binh sĩ thiệt mạng… Một số người bị thương đang trong tình trạng nguy kịch - Báo JoongAng Vancouver",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SGpWUFU2V1FHQUhkdEl5YUdkVEIyUy1wTUV2VzZGcG1SMlZKX1lyc1NzR0d0TWRaZHQ1NS1iQVJwdWlQWjUwOFVlNG95a2ExSVhJalA3ZlJNQnNIU3Y1U09mS3J0WmdncVRuajdXanRMRGxtS29B?oc=5",
+        "publisher": "밴쿠버 중앙일보"
+      }
+    ],
+    "updatedAt": "30/11/2026 08:10 UTC",
+    "collectedAtIso": "2026-11-30T08:10:11.689669+00:00",
+    "publishedAtIso": "2026-11-29T12:12:00+00:00"
   },
   {
     "id": "osint-2026112916-southkoreansflock",
@@ -2035,365 +2214,5 @@
     "updatedAt": "27/11/2026 13:49 UTC",
     "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
     "publishedAtIso": "2026-11-27T08:50:07+00:00"
-  },
-  {
-    "id": "osint-2026112713-dintpbnnth",
-    "name": "Diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Hà Nội - Báo Dân trí",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo Dân trí): Diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Hà Nội - Báo Dân trí",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Báo Dân trí",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3lEZ1lQYjJoUE5jNDRiQzNZM2I0NUp0cFlyMlZXbE9SUnYydkJxdFpsYURCZmpEbUwwUlY1ZUtNb3E4WF9UN1ZHN21pbkFaR05XR0hTZWZVUHNFd0Y1SFZPU1RCR0JrV1c3MVF4MnVTTktwM0k4TWdfcVpnbXU2azBIMmZGQnhmZEZqWFBucWt3OE1RQnNKenVDcmtEQW9Gb292N2pDN25sNUZKNlNiTW80b2JfOTNPU3diN3B0Zw?oc=5",
-    "articles": [
-      {
-        "title": "Diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Hà Nội - Báo Dân trí",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR3lEZ1lQYjJoUE5jNDRiQzNZM2I0NUp0cFlyMlZXbE9SUnYydkJxdFpsYURCZmpEbUwwUlY1ZUtNb3E4WF9UN1ZHN21pbkFaR05XR0hTZWZVUHNFd0Y1SFZPU1RCR0JrV1c3MVF4MnVTTktwM0k4TWdfcVpnbXU2azBIMmZGQnhmZEZqWFBucWt3OE1RQnNKenVDcmtEQW9Gb292N2pDN25sNUZKNlNiTW80b2JfOTNPU3diN3B0Zw?oc=5",
-        "publisher": "Báo Dân trí"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-27T07:39:42+00:00"
-  },
-  {
-    "id": "osint-2026112713-12",
-    "name": "Lần đầu tiên kể từ khi Chiến tranh Lạnh kết thúc, Anh đã gửi thư cho \"100.000 quân nhân dự bị\" để chuẩn bị cho việc huy ",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Anh",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (허프포스트코리아): Lần đầu tiên kể từ khi Chiến tranh Lạnh kết thúc, Anh đã gửi thư cho \"100.000 quân nhân dự bị\" để chuẩn bị cho việc huy động trong thời chiến: Bầu không khí chiến tranh đang bao trùm châu Âu - HuffPost Korea",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 100000,
-    "nationsCount": 1,
-    "sourceTitle": "허프포스트코리아",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84NTBHa0VSQXg1a2NZdHdDbjF3THZHNzExdkRYQnpJQlFNOFpzYUxqZ0ZrdHlKYWZsckdmMEtvWURvN2QzR3BqM3lYcjdDZHQ3TU1Wenpybw?oc=5",
-    "articles": [
-      {
-        "title": "Lần đầu tiên kể từ khi Chiến tranh Lạnh kết thúc, Anh đã gửi thư cho \"100.000 quân nhân dự bị\" để chuẩn bị cho việc huy động trong thời chiến: Bầu không khí chiến tranh đang bao trùm châu Âu - HuffPost Korea",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84NTBHa0VSQXg1a2NZdHdDbjF3THZHNzExdkRYQnpJQlFNOFpzYUxqZ0ZrdHlKYWZsckdmMEtvWURvN2QzR3BqM3lYcjdDZHQ3TU1Wenpybw?oc=5",
-        "publisher": "허프포스트코리아"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-27T07:34:31+00:00"
-  },
-  {
-    "id": "osint-2026112907-numberofstudentsn",
-    "name": "Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2hXSGw2MWRFbGE3ZEE4SEZySmVPX1dmZmNuOUxuOU9mQ2FxQjhQZzZQS2tCSzZjbVhRZDhiRUFXSWotUVVPa3hsOEhyN21fRmVqS25EYUtUM3BtWVYybkV4OHpPeVZoXzFTSGFZMzBrOGVHVzZmQzRCTkJwaWlLYTRpMkxSb2hMV3c5YXRwb2Q?oc=5",
-    "articles": [
-      {
-        "title": "Số học sinh không đến trường ở Nhật đạt kỷ lục - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2hXSGw2MWRFbGE3ZEE4SEZySmVPX1dmZmNuOUxuOU9mQ2FxQjhQZzZQS2tCSzZjbVhRZDhiRUFXSWotUVVPa3hsOEhyN21fRmVqS25EYUtUM3BtWVYybkV4OHpPeVZoXzFTSGFZMzBrOGVHVzZmQzRCTkJwaWlLYTRpMkxSb2hMV3c5YXRwb2Q?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "29/11/2026 07:19 UTC",
-    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
-    "publishedAtIso": "2026-11-27T07:26:00+00:00"
-  },
-  {
-    "id": "osint-2026112816-sonylaunchesitsne",
-    "name": "Sony ra mắt dòng Walkman mới, với mức giá lên tới 655.000 yên - The Japan Times",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Sony ra mắt dòng Walkman mới, với mức giá lên tới 655.000 yên - The Japan Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjNUMkxmTldsN2xUZVZiendTUXdCRmRfQk5ra1NITWY1T3VCaWtYZklRclVBUG54cjFVWGRCUzYyQ2h2RjdUbFNoWUpGWjRLOXl4ajFqM2thV19WZmdfQVlkQW1vMTVybkJPZ2c2THpPUmE2ci1Lb3RUWHBGVzBrTUV3?oc=5",
-    "articles": [
-      {
-        "title": "Sony ra mắt dòng Walkman mới, với mức giá lên tới 655.000 yên - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjNUMkxmTldsN2xUZVZiendTUXdCRmRfQk5ra1NITWY1T3VCaWtYZklRclVBUG54cjFVWGRCUzYyQ2h2RjdUbFNoWUpGWjRLOXl4ajFqM2thV19WZmdfQVlkQW1vMTVybkJPZ2c2THpPUmE2ci1Lb3RUWHBGVzBrTUV3?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "28/11/2026 16:51 UTC",
-    "collectedAtIso": "2026-11-28T16:51:20.909051+00:00",
-    "publishedAtIso": "2026-11-27T07:01:00+00:00"
-  },
-  {
-    "id": "osint-2026112816-8",
-    "name": "Ngoại trưởng Ấn Độ: \"Nhật Bản đóng góp vào sự ổn định của khu vực Ấn Độ Dương - Thái Bình Dương\" - Hoan nghênh hợp tác q",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Ấn Độ Dương, Thái Bình Dương (Nhật Bản)",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (ｄメニューニュース): Ngoại trưởng Ấn Độ: \"Nhật Bản đóng góp vào sự ổn định của khu vực Ấn Độ Dương - Thái Bình Dương\" - Hoan nghênh hợp tác quốc phòng - Tin tức dmenu",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "ｄメニューニュース",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDhXTFBGWnEwVVdrRGxYaHdsY2NRV1lHM3dRYVVub0ZPanR3enRsd3JZN0o3c1I4aHBYLXlxcnJkRUIydU45Wm5pSVdqRldoaDc1RFdmX19TX2dlRnNaTXA5dm5NSTE5OUJxaVNhdGl2MmlaUk9udjhpaG5ub2NtblVXX3VORXRtZVRVRklkUllVVjk0bEVB0gGXAUFVX3lxTE9QOFdMUEZacTBVV2tEbFhod2xjY1FXWUczd1FhVW5vRk9qdHd6dGx3clk3SjdzUjhocFgteXFycmRFQjJ1TjlabmlJV2pGV2hoNzVEV2ZfX1NfZ2VGc1pNcDl2bk1JMTk5QnFpU2F0aXYyaVpST252OGlobm5vY21uVVdfdU5FdG1lVFVGSWRSWVVWOTRsRUE?oc=5",
-    "articles": [
-      {
-        "title": "Ngoại trưởng Ấn Độ: \"Nhật Bản đóng góp vào sự ổn định của khu vực Ấn Độ Dương - Thái Bình Dương\" - Hoan nghênh hợp tác quốc phòng - Tin tức dmenu",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDhXTFBGWnEwVVdrRGxYaHdsY2NRV1lHM3dRYVVub0ZPanR3enRsd3JZN0o3c1I4aHBYLXlxcnJkRUIydU45Wm5pSVdqRldoaDc1RFdmX19TX2dlRnNaTXA5dm5NSTE5OUJxaVNhdGl2MmlaUk9udjhpaG5ub2NtblVXX3VORXRtZVRVRklkUllVVjk0bEVB0gGXAUFVX3lxTE9QOFdMUEZacTBVV2tEbFhod2xjY1FXWUczd1FhVW5vRk9qdHd6dGx3clk3SjdzUjhocFgteXFycmRFQjJ1TjlabmlJV2pGV2hoNzVEV2ZfX1NfZ2VGc1pNcDl2bk1JMTk5QnFpU2F0aXYyaVpST252OGlobm5vY21uVVdfdU5FdG1lVFVGSWRSWVVWOTRsRUE?oc=5",
-        "publisher": "ｄメニューニュース"
-      }
-    ],
-    "updatedAt": "28/11/2026 16:51 UTC",
-    "collectedAtIso": "2026-11-28T16:51:20.909051+00:00",
-    "publishedAtIso": "2026-11-27T06:59:00+00:00"
-  },
-  {
-    "id": "osint-2026112713-hnhnhdintpb",
-    "name": "Hình ảnh diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Thủ đô - Báo Dân Việt",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo Dân Việt): Hình ảnh diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Thủ đô - Báo Dân Việt",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Báo Dân Việt",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGdqZWl5RnVYbkRtWVkwbXY2QTY3a1JrYnRuakl3UGRrakpVc0tPWkQzRUI1M2FSeURvWFN6WVpudk51TmRZTS14ZHkxcllwNWFRbk1ZRnBHdFJWQ2kxUE5OZkxjaElpZTV6T0xzYlBkaldKOHdmczM4Z05qUUh6SlZ0dWFfbkxXS2h2bnlXS3JOYWJYQjJsbXJpSm9ub0V6MW9wOU8tOUdmR0diRXZrVVdR?oc=5",
-    "articles": [
-      {
-        "title": "Hình ảnh diễn tập bắn đạn thật tác chiến Vòm phòng không bền vững bảo vệ Thủ đô - Báo Dân Việt",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGdqZWl5RnVYbkRtWVkwbXY2QTY3a1JrYnRuakl3UGRrakpVc0tPWkQzRUI1M2FSeURvWFN6WVpudk51TmRZTS14ZHkxcllwNWFRbk1ZRnBHdFJWQ2kxUE5OZkxjaElpZTV6T0xzYlBkaldKOHdmczM4Z05qUUh6SlZ0dWFfbkxXS2h2bnlXS3JOYWJYQjJsbXJpSm9ub0V6MW9wOU8tOUdmR0diRXZrVVdR?oc=5",
-        "publisher": "Báo Dân Việt"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-27T06:42:35+00:00"
-  },
-  {
-    "id": "osint-2026112722-indiaanduaediscus",
-    "name": "Ấn Độ và UAE thảo luận về các thực tế địa chính trị mới nổi, môi trường an ninh hiện tại",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Ấn Độ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (idrw.org): Ấn Độ và UAE thảo luận về các thực tế địa chính trị mới nổi, môi trường an ninh hiện tại",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "idrw.org",
-    "sourceUrl": "https://idrw.org/india-and-uae-discuss-emerging-geopolitical-realities-prevailing-security-environment/",
-    "articles": [
-      {
-        "title": "Ấn Độ và UAE thảo luận về các thực tế địa chính trị mới nổi, môi trường an ninh hiện tại",
-        "url": "https://idrw.org/india-and-uae-discuss-emerging-geopolitical-realities-prevailing-security-environment/",
-        "publisher": "idrw.org"
-      }
-    ],
-    "updatedAt": "27/11/2026 22:40 UTC",
-    "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
-    "publishedAtIso": "2026-11-27T06:30:00+00:00"
-  },
-  {
-    "id": "osint-2026112916-6",
-    "name": "Bức thư đầu tiên kể từ Chiến tranh Lạnh gửi từ Bộ Quốc phòng Anh tới Lực lượng Dự bị Chiến lược - Tạp chí Eyes | mắt mag",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Hàn Quốc, Anh",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (아이즈매거진 | eyesmag): Bức thư đầu tiên kể từ Chiến tranh Lạnh gửi từ Bộ Quốc phòng Anh tới Lực lượng Dự bị Chiến lược - Tạp chí Eyes | mắt mag",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "아이즈매거진 | eyesmag",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCanphMXlKd0duMnZpZDFSSWFweUotMTlTdmZ2S3FtZEFzNHZnNWNQeWdPdzE2d3dod25WNmdOcHBDTFNXRktBMC1DdGZDOXNHTUJfOFJlemJGdlhyalY3RzI3WGJlX083ZFBfSUZiM3lhR2d0UWZMdGRjbw?oc=5",
-    "articles": [
-      {
-        "title": "Bức thư đầu tiên kể từ Chiến tranh Lạnh gửi từ Bộ Quốc phòng Anh tới Lực lượng Dự bị Chiến lược - Tạp chí Eyes | mắt mag",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCanphMXlKd0duMnZpZDFSSWFweUotMTlTdmZ2S3FtZEFzNHZnNWNQeWdPdzE2d3dod25WNmdOcHBDTFNXRktBMC1DdGZDOXNHTUJfOFJlemJGdlhyalY3RzI3WGJlX083ZFBfSUZiM3lhR2d0UWZMdGRjbw?oc=5",
-        "publisher": "아이즈매거진 | eyesmag"
-      }
-    ],
-    "updatedAt": "29/11/2026 16:55 UTC",
-    "collectedAtIso": "2026-11-29T16:55:41.484572+00:00",
-    "publishedAtIso": "2026-11-27T06:22:35+00:00"
-  },
-  {
-    "id": "osint-2026112907-6",
-    "name": "[Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cả",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Hoàng Hải",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (CCTV): [Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cảnh! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - CCTV",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "CCTV",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oYXQtMXU0ejVqT2hnRVRMdTlwTWFKblBsSWFwQ0xTOXZhdm1YajNzR0pnRUpneDlyRnRQVlZzb3BfTlVQdXJZV050ZDQtdl9iWm5Dbmt3N0k2RGVqWUlSSU95b184WXhpdmswR25VSmJkWVlSZ0E?oc=5",
-    "articles": [
-      {
-        "title": "[Buổi trưa các vấn đề quốc phòng và quân sự] Cục An toàn Hàng hải Hồ Lô Đảo đã ban hành cảnh báo điều hướng, cấm nhập cảnh! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - CCTV",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oYXQtMXU0ejVqT2hnRVRMdTlwTWFKblBsSWFwQ0xTOXZhdm1YajNzR0pnRUpneDlyRnRQVlZzb3BfTlVQdXJZV050ZDQtdl9iWm5Dbmt3N0k2RGVqWUlSSU95b184WXhpdmswR25VSmJkWVlSZ0E?oc=5",
-        "publisher": "CCTV"
-      }
-    ],
-    "updatedAt": "29/11/2026 07:19 UTC",
-    "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
-    "publishedAtIso": "2026-11-27T05:04:00+00:00"
-  },
-  {
-    "id": "osint-2026112807-chinesemilitarytes",
-    "name": "Quân đội Trung Quốc thử nghiệm chiến thuật đổ bộ Đài Loan mới trong các cuộc tập trận ven biển - The Japan Times",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Quân đội Trung Quốc thử nghiệm chiến thuật đổ bộ Đài Loan mới trong các cuộc tập trận ven biển - The Japan Times",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 3,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3VmNGxnTWpTaFNvRXNQeWcyTFU3SnZ6cWFfTEZ1X0daZzJxZzRpZFA5bWlQX0V2VHJIX1pDVlpfVWxxMjItbjNlYUg2UWJwR0kxVGxPUDI0RGtRZ2NoY3VJMWltWDhHbkhpU1pJdndFRUJ4c29TWHJFM09Bd2xqZ0FYY2N0dHM3MndfX0hvc0c?oc=5",
-    "articles": [
-      {
-        "title": "Quân đội Trung Quốc thử nghiệm chiến thuật đổ bộ Đài Loan mới trong các cuộc tập trận ven biển - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3VmNGxnTWpTaFNvRXNQeWcyTFU3SnZ6cWFfTEZ1X0daZzJxZzRpZFA5bWlQX0V2VHJIX1pDVlpfVWxxMjItbjNlYUg2UWJwR0kxVGxPUDI0RGtRZ2NoY3VJMWltWDhHbkhpU1pJdndFRUJ4c29TWHJFM09Bd2xqZ0FYY2N0dHM3MndfX0hvc0c?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "28/11/2026 07:41 UTC",
-    "collectedAtIso": "2026-11-28T07:41:39.173801+00:00",
-    "publishedAtIso": "2026-11-27T04:51:00+00:00"
-  },
-  {
-    "id": "osint-2026112713-10",
-    "name": "Anh Quốc, \"Lệnh báo động sẵn sàng\" cho 100.000 quân nhân dự bị... Lần đầu tiên kể từ sau Chiến tranh Lạnh - Dailyan",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (데일리안): Anh Quốc, \"Lệnh báo động sẵn sàng\" cho 100.000 quân nhân dự bị... Lần đầu tiên kể từ sau Chiến tranh Lạnh - Dailyan",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 100000,
-    "nationsCount": 0,
-    "sourceTitle": "데일리안",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM1BkUTVZZmQ5X3NybXQzQTdQRXEwQmEtU3JXckRUQ2trcEZNUEd1TENlX0IxZVFKRENWUVVpQTUxQVNWQ0YzTE9GNWtjY2cwUXlFdWZnQW9DSzR2U0dCcTJrbEtDajJQel95ZXBxeG42ZVVZdl9HR25Jc1B2Y0NVWktWTElXekExOVJKZE4yM3dGc1FRd0RpMkZONTl5UklGaU1UYngtaFd1dFpoNlZxWEtnMFBCcG5JUks2dkpSMXFUZWVvRFFFc1hLZVVSMmZXX3lRejBsaFBGRWQ4REo0eUZtQWgxakw0YURSdWdCRzZhc3YyR25fUU95d2FlVXIwcUE?oc=5",
-    "articles": [
-      {
-        "title": "Anh Quốc, \"Lệnh báo động sẵn sàng\" cho 100.000 quân nhân dự bị... Lần đầu tiên kể từ sau Chiến tranh Lạnh - Dailyan",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM1BkUTVZZmQ5X3NybXQzQTdQRXEwQmEtU3JXckRUQ2trcEZNUEd1TENlX0IxZVFKRENWUVVpQTUxQVNWQ0YzTE9GNWtjY2cwUXlFdWZnQW9DSzR2U0dCcTJrbEtDajJQel95ZXBxeG42ZVVZdl9HR25Jc1B2Y0NVWktWTElXekExOVJKZE4yM3dGc1FRd0RpMkZONTl5UklGaU1UYngtaFd1dFpoNlZxWEtnMFBCcG5JUks2dkpSMXFUZWVvRFFFc1hLZVVSMmZXX3lRejBsaFBGRWQ4REo0eUZtQWgxakw0YURSdWdCRzZhc3YyR25fUU95d2FlVXIwcUE?oc=5",
-        "publisher": "데일리안"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-27T03:00:00+00:00"
-  },
-  {
-    "id": "osint-2026112702-5",
-    "name": "Bulgaria tiến hành cuộc tập trận quân sự quy mô lớn trên Biển Đen - Vietnam.vn",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Đen",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Bulgaria tiến hành cuộc tập trận quân sự quy mô lớn trên Biển Đen - Vietnam.vn",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Vietnam.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zSkdkeDI3WXpkTGpURFlrMFprY2xDcTBaNVNpd0xGNkJVaVhVQ0diN2Zhb2EyWUp0cm1LamY5Rk5sbmZHS3RRRjFIRFJ2ZW5PampaY05yN3o3RUhDSnhmaVdyeERRcTl1c0Z4cFFjVWhsQlhlTWVz?oc=5",
-    "articles": [
-      {
-        "title": "Bulgaria tiến hành cuộc tập trận quân sự quy mô lớn trên Biển Đen - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zSkdkeDI3WXpkTGpURFlrMFprY2xDcTBaNVNpd0xGNkJVaVhVQ0diN2Zhb2EyWUp0cm1LamY5Rk5sbmZHS3RRRjFIRFJ2ZW5PampaY05yN3o3RUhDSnhmaVdyeERRcTl1c0Z4cFFjVWhsQlhlTWVz?oc=5",
-        "publisher": "Vietnam.vn"
-      }
-    ],
-    "updatedAt": "27/11/2026 02:50 UTC",
-    "collectedAtIso": "2026-11-27T02:50:23.703769+00:00",
-    "publishedAtIso": "2026-11-27T01:53:15+00:00"
   }
 ]
