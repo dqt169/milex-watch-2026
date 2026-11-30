@@ -1,5 +1,94 @@
 [
   {
+    "id": "osint-2026113000-2",
+    "name": "Trước cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không hành động hấp tấp\" - Chosun Ilbo bản Trung",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Nhật Bản, Triều Tiên",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Trước cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không hành động hấp tấp\" - Chosun Ilbo bản Trung",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTQzNTZTR25nTGFUd2NOYkRYRVNTcjdJVzd5aTNQN1NPUEpYSkJBR1pSRi1fSktEOGZfdGU1TkF5c3JaYkNlNlRSR1JQV1pfejM5NUdBaVMtMXdpUzh5MmFrbTZfMTdTY092WjEtZGtqREF5VXN3dDdVTkVfOVB3bzZkYm5pN1hWRjl3UWh3WkhnRl9sSURCQXFZb0djT09u?oc=5",
+    "articles": [
+      {
+        "title": "Trước cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không hành động hấp tấp\" - Chosun Ilbo bản Trung",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTQzNTZTR25nTGFUd2NOYkRYRVNTcjdJVzd5aTNQN1NPUEpYSkJBR1pSRi1fSktEOGZfdGU1TkF5c3JaYkNlNlRSR1JQV1pfejM5NUdBaVMtMXdpUzh5MmFrbTZfMTdTY092WjEtZGtqREF5VXN3dDdVTkVfOVB3bzZkYm5pN1hWRjl3UWh3WkhnRl9sSURCQXFZb0djT09u?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-29T22:19:30+00:00"
+  },
+  {
+    "id": "osint-2026113000-1",
+    "name": "\"Cyberdome\": IDF và Quân đội Mỹ sử dụng AI để bảo vệ trong tập trận chung - NEWSru.co.il - NEWSru.co.il",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Israel",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Tác chiến mạng",
+    "domainLabel": "Tác chiến mạng (Cyber)",
+    "purpose": "Tin tức tự động dịch & cập nhật (NEWSru.co.il): \"Cyberdome\": IDF và Quân đội Mỹ sử dụng AI để bảo vệ trong tập trận chung - NEWSru.co.il - NEWSru.co.il",
+    "drills": [
+      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "NEWSru.co.il",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PclVLZ2I1NFNoSDVBTkRqNVB5enNjdjNGUVBsLUJKQXJOZ3ptdkVoajk4Y1B5ODc2VEQtMEx1WlBwRG9DdEtTeFo4VlN3VG4zMzMtRlpKeXJOMHpuUnAycXBKWHpyX3Ayd0Y3YVhB0gF0QVVfeXFMTWFWU2xTZUNRYThCdUFOVmliS3kzQzZ2eFpLN0FGR2hMNy1YWGhaeHdFXzNySDJGSW42MmtZYXpWQjU4T1pLaEhBSTFyN2s3N092N2N4NGlEVjh4cU16cUFsVGlDTUgtb3NWRWd4MWwzWjBwQmM?oc=5",
+    "articles": [
+      {
+        "title": "\"Cyberdome\": IDF và Quân đội Mỹ sử dụng AI để bảo vệ trong tập trận chung - NEWSru.co.il - NEWSru.co.il",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PclVLZ2I1NFNoSDVBTkRqNVB5enNjdjNGUVBsLUJKQXJOZ3ptdkVoajk4Y1B5ODc2VEQtMEx1WlBwRG9DdEtTeFo4VlN3VG4zMzMtRlpKeXJOMHpuUnAycXBKWHpyX3Ayd0Y3YVhB0gF0QVVfeXFMTWFWU2xTZUNRYThCdUFOVmliS3kzQzZ2eFpLN0FGR2hMNy1YWGhaeHdFXzNySDJGSW42MmtZYXpWQjU4T1pLaEhBSTFyN2s3N092N2N4NGlEVjh4cU16cUFsVGlDTUgtb3NWRWd4MWwzWjBwQmM?oc=5",
+        "publisher": "NEWSru.co.il"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-29T17:32:28+00:00"
+  },
+  {
+    "id": "osint-2026113000-946standtallafter",
+    "name": "946 đứng vững sau trận thua Bloodline tại Survivor Series: WarGames, để lại sự hủy diệt sau lưng - Fox News",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Fox News): 946 đứng vững sau trận thua Bloodline tại Survivor Series: WarGames, để lại sự hủy diệt sau lưng - Fox News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Fox News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlpJWVYxZ3RMZ1ZhdS1jOGVDNDVxalJXa3lyMzB2WHU0cEhfZTM1ZE1lWnpEamQ1VmV3Vzg0a2c1alAza3UtWlQwSXdGQmluUllfazhxeGljWXJacjdENUt2UW9qaUpibmRjMlRuX1RURkxaZEhsNkNwclJKdkg4RUg4ZFVyQ2lTYzNVdWdWOFNWUFdMT1RBTWtqUjltQl9PZ3ZCUWw0alRodUdmdVVaTUJSOTBLWDB6OUE?oc=5",
+    "articles": [
+      {
+        "title": "946 đứng vững sau trận thua Bloodline tại Survivor Series: WarGames, để lại sự hủy diệt sau lưng - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUlpJWVYxZ3RMZ1ZhdS1jOGVDNDVxalJXa3lyMzB2WHU0cEhfZTM1ZE1lWnpEamQ1VmV3Vzg0a2c1alAza3UtWlQwSXdGQmluUllfazhxeGljWXJacjdENUt2UW9qaUpibmRjMlRuX1RURkxaZEhsNkNwclJKdkg4RUg4ZFVyQ2lTYzNVdWdWOFNWUFdMT1RBTWtqUjltQl9PZ3ZCUWw0alRodUdmdVVaTUJSOTBLWDB6OUE?oc=5",
+        "publisher": "Fox News"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-29T16:07:59+00:00"
+  },
+  {
     "id": "osint-2026112916-therockhintshisi",
     "name": "The Rock gợi ý sự nghiệp trên võ đài của anh ấy đã kết thúc với sự xuất hiện hấp dẫn tại WWE Survivor Series: WarGames -",
     "dates": "Ghi nhận: 29/11/2026",
@@ -416,6 +505,36 @@
     "updatedAt": "29/11/2026 07:19 UTC",
     "collectedAtIso": "2026-11-29T07:19:25.594234+00:00",
     "publishedAtIso": "2026-11-29T01:58:23+00:00"
+  },
+  {
+    "id": "osint-2026113000-nvidiablackwelltec",
+    "name": "Công nghệ Nvidia Blackwell được sử dụng tại trang web Trung Quốc gắn liền với Alice Huang - The Japan Times",
+    "dates": "Ghi nhận: 29/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Trung Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Công nghệ Nvidia Blackwell được sử dụng tại trang web Trung Quốc gắn liền với Alice Huang - The Japan Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem1QU0RGTHluaXlmOHY0ZkIyamxlOTlUM3BfNmtKcjFGaDBkckV2RmM4ZlA5blJMNmo2NVlTUlFnUUlhNEtLU050QUxOdEoySHRxXzhXalh3RUpJZG1yelV6VnVZb3Q0V0ZaLWNrSlZPT3lUaG1ibkJKSzJJOTFuWjFzUTVXQW1yQjBoM0ViaWs0LUdCREU5cVd3?oc=5",
+    "articles": [
+      {
+        "title": "Công nghệ Nvidia Blackwell được sử dụng tại trang web Trung Quốc gắn liền với Alice Huang - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem1QU0RGTHluaXlmOHY0ZkIyamxlOTlUM3BfNmtKcjFGaDBkckV2RmM4ZlA5blJMNmo2NVlTUlFnUUlhNEtLU050QUxOdEoySHRxXzhXalh3RUpJZG1yelV6VnVZb3Q0V0ZaLWNrSlZPT3lUaG1ibkJKSzJJOTFuWjFzUTVXQW1yQjBoM0ViaWs0LUdCREU5cVd3?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-29T00:56:00+00:00"
   },
   {
     "id": "osint-2026112907-wwesurvivorseries",
@@ -958,6 +1077,36 @@
     "publishedAtIso": "2026-11-28T06:24:50+00:00"
   },
   {
+    "id": "osint-2026113000-numberofbirthsin",
+    "name": "Số sinh ở Nhật Bản tăng lần đầu tiên sau 11 năm - Thời báo Nhật Bản",
+    "dates": "Ghi nhận: 28/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Số sinh ở Nhật Bản tăng lần đầu tiên sau 11 năm - Thời báo Nhật Bản",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTJ3NHhKSkwwck05WWs3eE12RlJoS1NFM3dNX0ZNYmUzVWc5RkRWdTlobEY0QnVmcHprcFg2akh0ejA1Z1BkQURld3o0RDlRNjc0SU9NMFRkNHRWVS1FZGRnX1lrVXJ2VE5BYnR2TG5sMlpuSmd6MkFTekllZlpScDkwbw?oc=5",
+    "articles": [
+      {
+        "title": "Số sinh ở Nhật Bản tăng lần đầu tiên sau 11 năm - Thời báo Nhật Bản",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTJ3NHhKSkwwck05WWs3eE12RlJoS1NFM3dNX0ZNYmUzVWc5RkRWdTlobEY0QnVmcHprcFg2akh0ejA1Z1BkQURld3o0RDlRNjc0SU9NMFRkNHRWVS1FZGRnX1lrVXJ2VE5BYnR2TG5sMlpuSmd6MkFTekllZlpScDkwbw?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-28T06:22:00+00:00"
+  },
+  {
     "id": "osint-2026112816-2026electionspresi",
     "name": "CỬ TRI NĂM 2026 Tổng thống Lại Thanh Đức bỏ phiếu trong cuộc bầu cử địa phương, trưng cầu dân ý về năng lượng hạt nhân -",
     "dates": "Ghi nhận: 28/11/2026",
@@ -1106,6 +1255,36 @@
     "updatedAt": "28/11/2026 07:41 UTC",
     "collectedAtIso": "2026-11-28T07:41:39.173801+00:00",
     "publishedAtIso": "2026-11-28T03:34:17+00:00"
+  },
+  {
+    "id": "osint-2026113000-113061",
+    "name": "Không được phép vào! Cảnh báo điều hướng: Từ 6 giờ đến 18 giờ ngày 30 tháng 11, các cuộc tập trận quân sự sẽ được tiến h",
+    "dates": "Ghi nhận: 28/11/2026",
+    "status": "Đang diễn ra",
+    "location": "Biển Hoàng Hải",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (川观新闻): Không được phép vào! Cảnh báo điều hướng: Từ 6 giờ đến 18 giờ ngày 30 tháng 11, các cuộc tập trận quân sự sẽ được tiến hành ở các khu vực của Hoàng Hải. - Tin tức Tứ Xuyên",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "川观新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rUmVobk9hYnY1WTBaV0xOVmFIcERPeG82U25wM0hCVWRHdEo4X0dUZEoya1pxUWxfVUpvT0lPUmpGTHlUMEQxT3hXNTN5UQ?oc=5",
+    "articles": [
+      {
+        "title": "Không được phép vào! Cảnh báo điều hướng: Từ 6 giờ đến 18 giờ ngày 30 tháng 11, các cuộc tập trận quân sự sẽ được tiến hành ở các khu vực của Hoàng Hải. - Tin tức Tứ Xuyên",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rUmVobk9hYnY1WTBaV0xOVmFIcERPeG82U25wM0hCVWRHdEo4X0dUZEoya1pxUWxfVUpvT0lPUmpGTHlUMEQxT3hXNTN5UQ?oc=5",
+        "publisher": "川观新闻"
+      }
+    ],
+    "updatedAt": "30/11/2026 00:06 UTC",
+    "collectedAtIso": "2026-11-30T00:06:57.043382+00:00",
+    "publishedAtIso": "2026-11-28T03:03:00+00:00"
   },
   {
     "id": "osint-2026112807-5",
@@ -2083,7 +2262,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 2,
+    "nationsCount": 0,
     "sourceTitle": "아이즈매거진 | eyesmag",
     "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCanphMXlKd0duMnZpZDFSSWFweUotMTlTdmZ2S3FtZEFzNHZnNWNQeWdPdzE2d3dod25WNmdOcHBDTFNXRktBMC1DdGZDOXNHTUJfOFJlemJGdlhyalY3RzI3WGJlX083ZFBfSUZiM3lhR2d0UWZMdGRjbw?oc=5",
     "articles": [
@@ -2216,185 +2395,5 @@
     "updatedAt": "27/11/2026 02:50 UTC",
     "collectedAtIso": "2026-11-27T02:50:23.703769+00:00",
     "publishedAtIso": "2026-11-27T01:53:15+00:00"
-  },
-  {
-    "id": "osint-2026112702-4",
-    "name": "Cuộc tập trận chung Nhật Bản - Pháp chống chiến tranh du kích được công khai, máy bay không người lái tấn công không đượ",
-    "dates": "Ghi nhận: 27/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản, Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Cuộc tập trận chung Nhật Bản - Pháp chống chiến tranh du kích được công khai, máy bay không người lái tấn công không được sử dụng - Báo Sanyo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "山陽新聞",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11bmlWN2VGTDFqaUpBeXFkQnYyLXcwTHNFSmItbksyUzctenQ5eXVLSlBSQjZJRFFRZ2Fyb2E4YmZaZk4yc1N5LVFWR0l2ZjZzdlFMa1B3Q0NneEVqbm9Ua2x5dG5PQQ?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc tập trận chung Nhật Bản - Pháp chống chiến tranh du kích được công khai, máy bay không người lái tấn công không được sử dụng - Báo Sanyo",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11bmlWN2VGTDFqaUpBeXFkQnYyLXcwTHNFSmItbksyUzctenQ5eXVLSlBSQjZJRFFRZ2Fyb2E4YmZaZk4yc1N5LVFWR0l2ZjZzdlFMa1B3Q0NneEVqbm9Ua2x5dG5PQQ?oc=5",
-        "publisher": "山陽新聞"
-      }
-    ],
-    "updatedAt": "27/11/2026 02:50 UTC",
-    "collectedAtIso": "2026-11-27T02:50:23.703769+00:00",
-    "publishedAtIso": "2026-11-27T00:19:25+00:00"
-  },
-  {
-    "id": "osint-2026112722-indiasrilankami",
-    "name": "Cuộc tập trận quân sự MITRA SHAKTI giữa Ấn Độ và Sri Lanka kết thúc tại Maduru Oya",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Ấn Độ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (news.webindia123.com): Cuộc tập trận quân sự MITRA SHAKTI giữa Ấn Độ và Sri Lanka kết thúc tại Maduru Oya",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "news.webindia123.com",
-    "sourceUrl": "https://news.webindia123.com/news/Articles/World/20261127/4525043.html",
-    "articles": [
-      {
-        "title": "Cuộc tập trận quân sự MITRA SHAKTI giữa Ấn Độ và Sri Lanka kết thúc tại Maduru Oya",
-        "url": "https://news.webindia123.com/news/Articles/World/20261127/4525043.html",
-        "publisher": "news.webindia123.com"
-      }
-    ],
-    "updatedAt": "27/11/2026 22:40 UTC",
-    "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
-    "publishedAtIso": "2026-11-26T22:15:00+00:00"
-  },
-  {
-    "id": "osint-2026112702-3",
-    "name": "Bulgaria đóng cửa một phần Biển Đen do diễn tập quân sự - Around Prague",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Đen",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (Around Prague): Bulgaria đóng cửa một phần Biển Đen do diễn tập quân sự - Around Prague",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Around Prague",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1NnTkFfQ3lzRDhiS2Vna3VHOE9YUXhzRGlIanB2UXVLbEFkQVo0UUFtNTlaazVEbFV0akJZeE45LTZ1N2VXeUVBSW9xcmJPSl8wWURUdC01VzRlbnc1XzN0aVlXM0dkM0N5b0ZJbGJWMjNjNG8xUzM0cWpyM3FpYUhfclFFeGJnN3NxUGs2aV8zams3LUtKbmhKcXZsRmtLa2czTUVR?oc=5",
-    "articles": [
-      {
-        "title": "Bulgaria đóng cửa một phần Biển Đen do diễn tập quân sự - Around Prague",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1NnTkFfQ3lzRDhiS2Vna3VHOE9YUXhzRGlIanB2UXVLbEFkQVo0UUFtNTlaazVEbFV0akJZeE45LTZ1N2VXeUVBSW9xcmJPSl8wWURUdC01VzRlbnc1XzN0aVlXM0dkM0N5b0ZJbGJWMjNjNG8xUzM0cWpyM3FpYUhfclFFeGJnN3NxUGs2aV8zams3LUtKbmhKcXZsRmtLa2czTUVR?oc=5",
-        "publisher": "Around Prague"
-      }
-    ],
-    "updatedAt": "27/11/2026 02:50 UTC",
-    "collectedAtIso": "2026-11-27T02:50:23.703769+00:00",
-    "publishedAtIso": "2026-11-26T22:13:36+00:00"
-  },
-  {
-    "id": "osint-2026112722-warreadinessbrit",
-    "name": "SẴN SÀNG CHIẾN ĐẤU: Anh liên lạc với 100.000 quân nhân dự bị khi quân đội tăng cường chuẩn bị trong bối cảnh căng thẳng ",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga, Anh",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (theyeshivaworld.com): SẴN SÀNG CHIẾN ĐẤU: Anh liên lạc với 100.000 quân nhân dự bị khi quân đội tăng cường chuẩn bị trong bối cảnh căng thẳng với Nga",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 100000,
-    "nationsCount": 1,
-    "sourceTitle": "theyeshivaworld.com",
-    "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2628811/war-readiness-britain-contacts-100000-reservists-as-military-steps-up-preparations-amid-russia-tensions.html",
-    "articles": [
-      {
-        "title": "SẴN SÀNG CHIẾN ĐẤU: Anh liên lạc với 100.000 quân nhân dự bị khi quân đội tăng cường chuẩn bị trong bối cảnh căng thẳng với Nga",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2628811/war-readiness-britain-contacts-100000-reservists-as-military-steps-up-preparations-amid-russia-tensions.html",
-        "publisher": "theyeshivaworld.com"
-      }
-    ],
-    "updatedAt": "27/11/2026 22:40 UTC",
-    "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
-    "publishedAtIso": "2026-11-26T19:45:00+00:00"
-  },
-  {
-    "id": "osint-2026112713-thecostofdenying",
-    "name": "Chi phí của việc từ chối trả lương công bằng cho lực lượng vũ trang - The Tribune",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Chi phí của việc từ chối trả lương công bằng cho lực lượng vũ trang - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFBhN09Dd21vRE55MGgyRF8wOERKQmFrbmNvajI0UFFRMTFoMWRWUk13XzhjUTN5RjFuMU5nUUhXbF9tZHZsRFRyeDJQWjlQM3A2NWs5Mmt2ZUVoendRME9SM2hLUDlPQTlRcXVaQTlWQzF2MkhWLTU5ZnpPZ3RuS0FRNVB0ZGtSWFQzdTk0cVBNVVnSAZcBQVVfeXFMT0F3SFF2WWJQLUR3STNQSHFEakJQMDlMTU9IOVZjRUNEcWE4RS01X3V2N2k4VzdzTTg4RmJXbU1sVW1zZGpKdmR0a0dVMGJ4OEhqUGxDb1BVZk1fSjBVQTYxM0xDVlFCVXk3UFBzbWtHY2lvSkxxZ3I1MURpZy1xX0VIME1qZzc1aHN3LUhvRDR6MURIX0lXTQ?oc=5",
-    "articles": [
-      {
-        "title": "Chi phí của việc từ chối trả lương công bằng cho lực lượng vũ trang - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFBhN09Dd21vRE55MGgyRF8wOERKQmFrbmNvajI0UFFRMTFoMWRWUk13XzhjUTN5RjFuMU5nUUhXbF9tZHZsRFRyeDJQWjlQM3A2NWs5Mmt2ZUVoendRME9SM2hLUDlPQTlRcXVaQTlWQzF2MkhWLTU5ZnpPZ3RuS0FRNVB0ZGtSWFQzdTk0cVBNVVnSAZcBQVVfeXFMT0F3SFF2WWJQLUR3STNQSHFEakJQMDlMTU9IOVZjRUNEcWE4RS01X3V2N2k4VzdzTTg4RmJXbU1sVW1zZGpKdmR0a0dVMGJ4OEhqUGxDb1BVZk1fSjBVQTYxM0xDVlFCVXk3UFBzbWtHY2lvSkxxZ3I1MURpZy1xX0VIME1qZzc1aHN3LUhvRDR6MURIX0lXTQ?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "27/11/2026 13:49 UTC",
-    "collectedAtIso": "2026-11-27T13:49:00.332869+00:00",
-    "publishedAtIso": "2026-11-26T19:34:33+00:00"
-  },
-  {
-    "id": "osint-2026112722-6",
-    "name": "Nhật Bản, Mỹ và Hàn Quốc tiến hành cuộc tập trận chung trên Biển Hoa Đông, bao gồm cả tập trận mạng, Triều Tiên phản đối",
-    "dates": "Ghi nhận: 26/11/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Hoa Đông (Mỹ, Nhật Bản, Hàn Quốc)",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Nhật Bản, Mỹ và Hàn Quốc tiến hành cuộc tập trận chung trên Biển Hoa Đông, bao gồm cả tập trận mạng, Triều Tiên phản đối - Báo Sanyo",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 4,
-    "sourceTitle": "山陽新聞",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9COE5hUGV6aFJ6bWpKYV9kQ2RUVTdCUlhKMWZySkNJR0dzWndJVXVTSkRJZi1kTnpfNHhsTVF4R19ra05DN1ZoSTBpVG0zTVU4Z0FCbEhfM0NIQQ?oc=5",
-    "articles": [
-      {
-        "title": "Nhật Bản, Mỹ và Hàn Quốc tiến hành cuộc tập trận chung trên Biển Hoa Đông, bao gồm cả tập trận mạng, Triều Tiên phản đối - Báo Sanyo",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9COE5hUGV6aFJ6bWpKYV9kQ2RUVTdCUlhKMWZySkNJR0dzWndJVXVTSkRJZi1kTnpfNHhsTVF4R19ra05DN1ZoSTBpVG0zTVU4Z0FCbEhfM0NIQQ?oc=5",
-        "publisher": "山陽新聞"
-      }
-    ],
-    "updatedAt": "27/11/2026 22:40 UTC",
-    "collectedAtIso": "2026-11-27T22:40:29.760543+00:00",
-    "publishedAtIso": "2026-11-26T19:19:51+00:00"
   }
 ]
