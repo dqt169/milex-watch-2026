@@ -1,5 +1,185 @@
 [
   {
+    "id": "osint-2026120521-homeusdepartme",
+    "name": "Trang chủ | Bộ Chiến tranh Hoa Kỳ - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Trang chủ | Bộ Chiến tranh Hoa Kỳ - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE5LU1NaTW02aHlVWDBfUXZ3NXh1a3N6cmlfMXRqdHZDZmc0UHc0bHVCMVFwLUR4bjg?oc=5",
+    "articles": [
+      {
+        "title": "Trang chủ | Bộ Chiến tranh Hoa Kỳ - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE5LU1NaTW02aHlVWDBfUXZ3NXh1a3N6cmlfMXRqdHZDZmc0UHc0bHVCMVFwLUR4bjg?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T21:04:48+00:00"
+  },
+  {
+    "id": "osint-2026120521-hipngdintpt",
+    "name": "Hiệp đồng diễn tập tiến công địch đổ bộ đường không - Vietnam.vn",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Hiệp đồng diễn tập tiến công địch đổ bộ đường không - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UXVWbVRPTmoyNGYzUHEycHhiZDZ1aFMtWWgzdE9ieEtMcC1LOXM3alIyNHFvX21Od0Z4Zk9fam96TEphZzMxS0dBWW85V29DcWY3b1JTUVVhSGhsSnk3SS1TZ2s3aUJUbmtSaTM0R1d6WUpFVmJRaUJHejV2dUU?oc=5",
+    "articles": [
+      {
+        "title": "Hiệp đồng diễn tập tiến công địch đổ bộ đường không - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UXVWbVRPTmoyNGYzUHEycHhiZDZ1aFMtWWgzdE9ieEtMcC1LOXM3alIyNHFvX21Od0Z4Zk9fam96TEphZzMxS0dBWW85V29DcWY3b1JTUVVhSGhsSnk3SS1TZ2s3aUJUbmtSaTM0R1d6WUpFVmJRaUJHejV2dUU?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T15:54:07+00:00"
+  },
+  {
+    "id": "osint-2026120521-4",
+    "name": "Latvia sẽ tổ chức các cuộc tập trận quân sự ở ba khu vực: sẽ tham gia máy bay không người lái và thiết bị quân sự - Rubr",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Latvia",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Rubryka): Latvia sẽ tổ chức các cuộc tập trận quân sự ở ba khu vực: sẽ tham gia máy bay không người lái và thiết bị quân sự - Rubryka",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Rubryka",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalRSYkpGTXBZZFRMQWdjRkJhbHk1TmlRRm9iRmpSZ2NyVjdKdmpEaF93OGhTTkp4c3dfOEZfX1pMTWN6SmN3QTAtWDdTaFgtek1iVjBSbmFkTWQyZVlYTEkwZEZOQTBJdDJnYTAwTlJRRndnRUlpYzZBbXNrMjlHX3U2OHJmR0tTSVdlQ0lIVGFNVmhPdEh6WHlRNVZqSkhSRE5FdDB1TmJ2SVIycDZ1NEdybDlUaHR4OFpSZERpZUNody1M?oc=5",
+    "articles": [
+      {
+        "title": "Latvia sẽ tổ chức các cuộc tập trận quân sự ở ba khu vực: sẽ tham gia máy bay không người lái và thiết bị quân sự - Rubryka",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalRSYkpGTXBZZFRMQWdjRkJhbHk1TmlRRm9iRmpSZ2NyVjdKdmpEaF93OGhTTkp4c3dfOEZfX1pMTWN6SmN3QTAtWDdTaFgtek1iVjBSbmFkTWQyZVlYTEkwZEZOQTBJdDJnYTAwTlJRRndnRUlpYzZBbXNrMjlHX3U2OHJmR0tTSVdlQ0lIVGFNVmhPdEh6WHlRNVZqSkhSRE5FdDB1TmJ2SVIycDZ1NEdybDlUaHR4OFpSZERpZUNody1M?oc=5",
+        "publisher": "Rubryka"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T14:52:29+00:00"
+  },
+  {
+    "id": "osint-2026120521-son5nngcaok",
+    "name": "Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - Vietnam.vn",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkI2RkN2VlpfdjFUVHFjb2hMNlVaU0pCUE11RnVMakVuNkY0UllUTmUtZGVRWjJ1bmJRR2FzeWQ2Vkl6RzFoMTQ0QWhCaklVSWRGcW53bDBkQUtCSDJMYjhfX1U0Nl9lcDlkYWlnOGg1WmtDYTZYcXZoR3M1ODV1cjlibm0tWFNPelE?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkI2RkN2VlpfdjFUVHFjb2hMNlVaU0pCUE11RnVMakVuNkY0UllUTmUtZGVRWjJ1bmJRR2FzeWQ2Vkl6RzFoMTQ0QWhCaklVSWRGcW53bDBkQUtCSDJMYjhfX1U0Nl9lcDlkYWlnOGg1WmtDYTZYcXZoR3M1ODV1cjlibm0tWFNPelE?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T14:40:38+00:00"
+  },
+  {
+    "id": "osint-2026120521-57",
+    "name": "Sư đoàn 5 (Quân khu 7) tiến hành diễn tập chung bắn đạn thật. - Việt Nam.vn",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Sư đoàn 5 (Quân khu 7) tiến hành diễn tập chung bắn đạn thật. - Việt Nam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzhROTliOTFGSlNyaEZJaDNhRWtRQjU0RWttT1NvNV9HdTk3cmo2Q1FWNDNvUUNTYkJoREJ0Y0FqQkdLdEh6U0JoRFZrUXY2MTV1aFhHTk5uMEFrYlFYd3BEYTNCU3BMdEVNSkVMbk9seGY0cDJjUENHRDBtbHNWbEVXV2djNkE?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 (Quân khu 7) tiến hành diễn tập chung bắn đạn thật. - Việt Nam.vn",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzhROTliOTFGSlNyaEZJaDNhRWtRQjU0RWttT1NvNV9HdTk3cmo2Q1FWNDNvUUNTYkJoREJ0Y0FqQkdLdEh6U0JoRFZrUXY2MTV1aFhHTk5uMEFrYlFYd3BEYTNCU3BMdEVNSkVMbk9seGY0cDJjUENHRDBtbHNWbEVXV2djNkE?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T13:47:07+00:00"
+  },
+  {
+    "id": "osint-2026120521-son5qunkhu",
+    "name": "Sư đoàn 5 (Quân khu 7) phối hợp diễn tập có bắn đạn thật - Vietnam.vn",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Sư đoàn 5 (Quân khu 7) phối hợp diễn tập có bắn đạn thật - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2U1eXV6amJEX3N1b1dkQWZEbTE3NjdLeEdUSHVLcTFaMFlQSTZ5RVpiX0I0cmxXNjlIbTlaOFVXMVdOU2ZFOEV1OVcyRlZqeXZ0VzVpYzRkYTdBSTk0NXl5REtqNWQwNVZBTExER1p3WEFZWE8tNS1mdWk2S2ExMklSaw?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 (Quân khu 7) phối hợp diễn tập có bắn đạn thật - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2U1eXV6amJEX3N1b1dkQWZEbTE3NjdLeEdUSHVLcTFaMFlQSTZ5RVpiX0I0cmxXNjlIbTlaOFVXMVdOU2ZFOEV1OVcyRlZqeXZ0VzVpYzRkYTdBSTk0NXl5REtqNWQwNVZBTExER1p3WEFZWE8tNS1mdWk2S2ExMklSaw?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T12:54:54+00:00"
+  },
+  {
     "id": "osint-2026120513-4",
     "name": "Diễn tập quân sự ở ba vùng của Latvia: người dân được cảnh báo về tiếng ồn và sự di chuyển của thiết bị - BB.LV",
     "dates": "Ghi nhận: 05/12/2026",
@@ -88,6 +268,36 @@
     "updatedAt": "05/12/2026 13:16 UTC",
     "collectedAtIso": "2026-12-05T13:16:11.863150+00:00",
     "publishedAtIso": "2026-12-05T08:31:00+00:00"
+  },
+  {
+    "id": "osint-2026120521-wwesmackdownwinner",
+    "name": "Người chiến thắng WWE SmackDown, Điểm trực tiếp, Phản ứng và Điểm nổi bật sau WarGames Series Survivor 2026 - Bleacher R",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Bleacher Report): Người chiến thắng WWE SmackDown, Điểm trực tiếp, Phản ứng và Điểm nổi bật sau WarGames Series Survivor 2026 - Bleacher Report",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Bleacher Report",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxxaGZZcE1adUdITGY2R1pzOTBhTF9uRWVkZXpJSG9ORVMwNUU0c1d4S0Zoc1ZhSFozRGJoRzI4dHY4d0JhYUpNYUU4RmJVLUl1eklEdklfU0NaY3pGUlJQRjd6cmsxR0xselJ2bXBXWkg0MjUxSUFhVkxqYmlORkVONDIzTURzV004cFJHS1BpdWJPZ3hWV0Vnbm9EU0lMc1puOUZlbWx1UXZ6VWZaT284akdyX09nNklFMXJEMlJhU0xkR3RCVjVBei1SQk16SkluSg?oc=5",
+    "articles": [
+      {
+        "title": "Người chiến thắng WWE SmackDown, Điểm trực tiếp, Phản ứng và Điểm nổi bật sau WarGames Series Survivor 2026 - Bleacher Report",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxxaGZZcE1adUdITGY2R1pzOTBhTF9uRWVkZXpJSG9ORVMwNUU0c1d4S0Zoc1ZhSFozRGJoRzI4dHY4d0JhYUpNYUU4RmJVLUl1eklEdklfU0NaY3pGUlJQRjd6cmsxR0xselJ2bXBXWkg0MjUxSUFhVkxqYmlORkVONDIzTURzV004cFJHS1BpdWJPZ3hWV0Vnbm9EU0lMc1puOUZlbWx1UXZ6VWZaT284akdyX09nNklFMXJEMlJhU0xkR3RCVjVBei1SQk16SkluSg?oc=5",
+        "publisher": "Bleacher Report"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-05T03:38:08+00:00"
   },
   {
     "id": "osint-2026120513-fatalinfluenceswa",
@@ -328,6 +538,36 @@
     "updatedAt": "04/12/2026 19:01 UTC",
     "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
     "publishedAtIso": "2026-12-04T16:13:00+00:00"
+  },
+  {
+    "id": "osint-2026120521-6",
+    "name": "Giả định là ``các đặc vụ có vũ trang sẽ xâm chiếm tỉnh.'' Chuẩn bị cho những trường hợp khẩn cấp mà cảnh sát không thể g",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Yahoo!ニュース): Giả định là ``các đặc vụ có vũ trang sẽ xâm chiếm tỉnh.'' Chuẩn bị cho những trường hợp khẩn cấp mà cảnh sát không thể giải quyết một mình... Sự hợp tác được xác nhận thông qua huấn luyện chung với Lực lượng Phòng vệ Thành phố Akita - Yahoo! Tin tức",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Yahoo!ニュース",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYTl3RDJRazg1UTYzdlBRQlhLeWIxd3ZUdndGcjRUQ2VyU2VXQ25OSjgxcGFObWhablpnMkhDaHJOdVhjOUVnUmozSlc0RG05bGpXLUxNeW1SaGlOS1luanhHalZoMjlFamdyN3NET0wwTWVoTVhNTEkyVW5qOXc?oc=5",
+    "articles": [
+      {
+        "title": "Giả định là ``các đặc vụ có vũ trang sẽ xâm chiếm tỉnh.'' Chuẩn bị cho những trường hợp khẩn cấp mà cảnh sát không thể giải quyết một mình... Sự hợp tác được xác nhận thông qua huấn luyện chung với Lực lượng Phòng vệ Thành phố Akita - Yahoo! Tin tức",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYTl3RDJRazg1UTYzdlBRQlhLeWIxd3ZUdndGcjRUQ2VyU2VXQ25OSjgxcGFObWhablpnMkhDaHJOdVhjOUVnUmozSlc0RG05bGpXLUxNeW1SaGlOS1luanhHalZoMjlFamdyN3NET0wwTWVoTVhNTEkyVW5qOXc?oc=5",
+        "publisher": "Yahoo!ニュース"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-04T15:01:00+00:00"
   },
   {
     "id": "osint-2026120419-5",
@@ -1136,6 +1376,36 @@
     "updatedAt": "04/12/2026 19:01 UTC",
     "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
     "publishedAtIso": "2026-12-03T21:49:04+00:00"
+  },
+  {
+    "id": "osint-2026120521-usfkchiefnameschi",
+    "name": "Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
+    "dates": "Ghi nhận: 03/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Trung Quốc, Nga",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rWXNYRXVmLUEtMEswWHM5cVphRDR6V2hOSVp4U19DcHVJb1lQYkRYMGRCaHRReTdPeVpTYWN5eF83RElubWtZZ0FFMGlQYmpnWjBMUF9Ibw?oc=5",
+    "articles": [
+      {
+        "title": "Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rWXNYRXVmLUEtMEswWHM5cVphRDR6V2hOSVp4U19DcHVJb1lQYkRYMGRCaHRReTdPeVpTYWN5eF83RElubWtZZ0FFMGlQYmpnWjBMUF9Ibw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "05/12/2026 21:52 UTC",
+    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
+    "publishedAtIso": "2026-12-03T21:00:00+00:00"
   },
   {
     "id": "osint-2026120408-inauguraluasspecia",
@@ -2115,125 +2385,5 @@
     "updatedAt": "04/12/2026 08:55 UTC",
     "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
     "publishedAtIso": "2026-12-03T01:39:59+00:00"
-  },
-  {
-    "id": "osint-2026120513-10",
-    "name": "Trò chuyện với Zhai Yongming｜Tôi đứng vững, con đường luôn rẽ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (baijiahao.baidu.com): Trò chuyện với Zhai Yongming｜Tôi đứng vững, con đường luôn rẽ",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "baijiahao.baidu.com",
-    "sourceUrl": "https://baijiahao.baidu.com/s?id=1883508132376897587",
-    "articles": [
-      {
-        "title": "Trò chuyện với Zhai Yongming｜Tôi đứng vững, con đường luôn rẽ",
-        "url": "https://baijiahao.baidu.com/s?id=1883508132376897587",
-        "publisher": "baijiahao.baidu.com"
-      }
-    ],
-    "updatedAt": "05/12/2026 13:16 UTC",
-    "collectedAtIso": "2026-12-05T13:16:11.863150+00:00",
-    "publishedAtIso": "2026-12-03T01:30:00+00:00"
-  },
-  {
-    "id": "osint-2026120315-contractsfordec2",
-    "name": "Hợp đồng ngày 2 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "dates": "Ghi nhận: 02/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Hợp đồng ngày 2 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "U.S. Department of War (.gov)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOThZY3hsczV1emlabmF0Z2RoSVVpTFBHYUNrSEotaHAwRUx2Z0VDNzVmbzIwNVVidU1lWE5YdjJ2bTdsZG5WSEUzdUltQmhKOTk1amFzT1Nwc0R1UC11cWZROU5JQjd4aW82V0JLRWZzNVlMMDloQjNBR1ZsV3NNdW03Wk1nVW9yV0VGR0Nn?oc=5",
-    "articles": [
-      {
-        "title": "Hợp đồng ngày 2 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOThZY3hsczV1emlabmF0Z2RoSVVpTFBHYUNrSEotaHAwRUx2Z0VDNzVmbzIwNVVidU1lWE5YdjJ2bTdsZG5WSEUzdUltQmhKOTk1amFzT1Nwc0R1UC11cWZROU5JQjd4aW82V0JLRWZzNVlMMDloQjNBR1ZsV3NNdW03Wk1nVW9yV0VGR0Nn?oc=5",
-        "publisher": "U.S. Department of War (.gov)"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-02T22:12:36+00:00"
-  },
-  {
-    "id": "osint-2026120502-7",
-    "name": "Trung Quốc không thể phớt lờ Philippines, Nhật Bản, Mỹ, Australia và Philippines sẽ thành lập \"trung tâm điều phối\" - JB",
-    "dates": "Ghi nhận: 02/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Philippines, Mỹ, Trung Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (JBpress): Trung Quốc không thể phớt lờ Philippines, Nhật Bản, Mỹ, Australia và Philippines sẽ thành lập \"trung tâm điều phối\" - JBpress",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 5,
-    "sourceTitle": "JBpress",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRWZJYmxtaExCY1ZzRzRBd2YyOHFVSThpaXJDaFQ0R2dVUW1JT1E3TmM3T182QXRCU0x5eHB6Y3ZCc21jVnBWemJaZko5X0NKN241MFlB?oc=5",
-    "articles": [
-      {
-        "title": "Trung Quốc không thể phớt lờ Philippines, Nhật Bản, Mỹ, Australia và Philippines sẽ thành lập \"trung tâm điều phối\" - JBpress",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HRWZJYmxtaExCY1ZzRzRBd2YyOHFVSThpaXJDaFQ0R2dVUW1JT1E3TmM3T182QXRCU0x5eHB6Y3ZCc21jVnBWemJaZko5X0NKN241MFlB?oc=5",
-        "publisher": "JBpress"
-      }
-    ],
-    "updatedAt": "05/12/2026 02:25 UTC",
-    "collectedAtIso": "2026-12-05T02:25:26.337993+00:00",
-    "publishedAtIso": "2026-12-02T21:00:00+00:00"
-  },
-  {
-    "id": "osint-2026120315-15",
-    "name": "Lực lượng Bắc Cực mới của NATO lần đầu tiên tập trận chung với Phần Lan để tăng cường tuyến phòng thủ - Đại Kỷ Nguyên",
-    "dates": "Ghi nhận: 02/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Bắc Cực (Phần Lan)",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (大紀元): Lực lượng Bắc Cực mới của NATO lần đầu tiên tập trận chung với Phần Lan để tăng cường tuyến phòng thủ - Đại Kỷ Nguyên",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "大紀元",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTDdPRUxyTjQwRENvenhGOThQXzdUVnBucnJkRVZmWWVHd281S2liZE5WbVI5N3NvYlFjUm52WkJmbUNXemFReW1XT3Z6aHZDeVRBdnRuZVJQUG8ycERqV2ZWVzJoZ9IBZkFVX3lxTE1yTDdPRUxyTjQwRENvenhGOThQXzdUVnBucnJkRVZmWWVHd281S2liZE5WbVI5N3NvYlFjUm52WkJmbUNXemFReW1XT3Z6aHZDeVRBdnRuZVJQUG8ycERqV2ZWVzJoZw?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng Bắc Cực mới của NATO lần đầu tiên tập trận chung với Phần Lan để tăng cường tuyến phòng thủ - Đại Kỷ Nguyên",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTDdPRUxyTjQwRENvenhGOThQXzdUVnBucnJkRVZmWWVHd281S2liZE5WbVI5N3NvYlFjUm52WkJmbUNXemFReW1XT3Z6aHZDeVRBdnRuZVJQUG8ycERqV2ZWVzJoZ9IBZkFVX3lxTE1yTDdPRUxyTjQwRENvenhGOThQXzdUVnBucnJkRVZmWWVHd281S2liZE5WbVI5N3NvYlFjUm52WkJmbUNXemFReW1XT3Z6aHZDeVRBdnRuZVJQUG8ycERqV2ZWVzJoZw?oc=5",
-        "publisher": "大紀元"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-02T13:49:00+00:00"
   }
 ]
