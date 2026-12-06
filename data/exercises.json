@@ -1,5 +1,35 @@
 [
   {
+    "id": "osint-2026120603-son5vbtl",
+    "name": "Sư đoàn 5 và Bộ Tư lệnh TPHCM diễn tập tiến công địch đổ bộ đường không - VOH",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (VOH): Sư đoàn 5 và Bộ Tư lệnh TPHCM diễn tập tiến công địch đổ bộ đường không - VOH",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "VOH",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFE2STRXcGJkbmttVG5qU0FFV3RXRldzeW9YdUFKbzVPZG4xallIUTc1cFg2RkprYnBxTU4xRjFpb1BJWlQyVl9XS2NWRk81SFF3bFRVOGIxdjA1VGtwTGVaTVlkNi1vU0J6a1EyYnpIZXp2UFpvaTQtYlF4bVE4UUZBd0FqeDlyTXRwNWZwb1ZPMmZCbTM2NVREM0taR2NNN1AzSFNsclFkalhOWDIyMk9adWFSNHVZOGxSY1NB?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 và Bộ Tư lệnh TPHCM diễn tập tiến công địch đổ bộ đường không - VOH",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFE2STRXcGJkbmttVG5qU0FFV3RXRldzeW9YdUFKbzVPZG4xallIUTc1cFg2RkprYnBxTU4xRjFpb1BJWlQyVl9XS2NWRk81SFF3bFRVOGIxdjA1VGtwTGVaTVlkNi1vU0J6a1EyYnpIZXp2UFpvaTQtYlF4bVE4UUZBd0FqeDlyTXRwNWZwb1ZPMmZCbTM2NVREM0taR2NNN1AzSFNsclFkalhOWDIyMk9adWFSNHVZOGxSY1NB?oc=5",
+        "publisher": "VOH"
+      }
+    ],
+    "updatedAt": "06/12/2026 03:13 UTC",
+    "collectedAtIso": "2026-12-06T03:13:30.078234+00:00",
+    "publishedAtIso": "2026-12-06T01:54:10+00:00"
+  },
+  {
     "id": "osint-2026120521-homeusdepartme",
     "name": "Trang chủ | Bộ Chiến tranh Hoa Kỳ - Bộ Chiến tranh Hoa Kỳ (.gov)",
     "dates": "Ghi nhận: 05/12/2026",
@@ -45,7 +75,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Vietnam.vn",
     "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UXVWbVRPTmoyNGYzUHEycHhiZDZ1aFMtWWgzdE9ieEtMcC1LOXM3alIyNHFvX21Od0Z4Zk9fam96TEphZzMxS0dBWW85V29DcWY3b1JTUVVhSGhsSnk3SS1TZ2s3aUJUbmtSaTM0R1d6WUpFVmJRaUJHejV2dUU?oc=5",
     "articles": [
@@ -90,6 +120,36 @@
     "publishedAtIso": "2026-12-05T14:52:29+00:00"
   },
   {
+    "id": "osint-2026120603-son5nngcaok",
+    "name": "Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - dangcongsan.vn",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (dangcongsan.vn): Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - dangcongsan.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "dangcongsan.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUks4dXpLNkNMRzRzVVNoa055T1dNN1BXT09iVVZMVmt2dnNETklEd1FhWU1WVXBfTTZtaHgzN01hZG5ERzV3U1NrVVk5eUMwdjl0YVRBNTNneXlvdmlEeW8td3V3WWZXbVNFVnZJNDNKWlBfNS0yejhJWVM0TjZjbmlyMDlKdUp2dVVpd1NqWGtXeFRsb0JUM3lvSS1RT2JqdTJ1d2FWQjgxN0R6QU5FSlNfbw?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - dangcongsan.vn",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUks4dXpLNkNMRzRzVVNoa055T1dNN1BXT09iVVZMVmt2dnNETklEd1FhWU1WVXBfTTZtaHgzN01hZG5ERzV3U1NrVVk5eUMwdjl0YVRBNTNneXlvdmlEeW8td3V3WWZXbVNFVnZJNDNKWlBfNS0yejhJWVM0TjZjbmlyMDlKdUp2dVVpd1NqWGtXeFRsb0JUM3lvSS1RT2JqdTJ1d2FWQjgxN0R6QU5FSlNfbw?oc=5",
+        "publisher": "dangcongsan.vn"
+      }
+    ],
+    "updatedAt": "06/12/2026 03:13 UTC",
+    "collectedAtIso": "2026-12-06T03:13:30.078234+00:00",
+    "publishedAtIso": "2026-12-05T14:50:17+00:00"
+  },
+  {
     "id": "osint-2026120521-son5nngcaok",
     "name": "Sư đoàn 5 nâng cao khả năng sẵn sàng chiến đấu qua diễn tập - Vietnam.vn",
     "dates": "Ghi nhận: 05/12/2026",
@@ -105,7 +165,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Vietnam.vn",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkI2RkN2VlpfdjFUVHFjb2hMNlVaU0pCUE11RnVMakVuNkY0UllUTmUtZGVRWjJ1bmJRR2FzeWQ2Vkl6RzFoMTQ0QWhCaklVSWRGcW53bDBkQUtCSDJMYjhfX1U0Nl9lcDlkYWlnOGg1WmtDYTZYcXZoR3M1ODV1cjlibm0tWFNPelE?oc=5",
     "articles": [
@@ -1168,6 +1228,36 @@
     "publishedAtIso": "2026-12-04T03:18:00+00:00"
   },
   {
+    "id": "osint-2026120603-jcschiefnomineesa",
+    "name": "Ứng cử viên trưởng JCS nói rằng các cuộc tập trận chung với Mỹ sẽ phản ánh bối cảnh an ninh đang thay đổi - The Korea He",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Ứng cử viên trưởng JCS nói rằng các cuộc tập trận chung với Mỹ sẽ phản ánh bối cảnh an ninh đang thay đổi - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5RUJ5SGYzZmpmSGpfMDFDOERRcGxIcy04TjdzdWtNTVhnZzlub0ZoUUlieFMxaVp0cnNjVnVycHA2UjNkcVlCYmZ5UEFrdWFNMklmaVJNYw?oc=5",
+    "articles": [
+      {
+        "title": "Ứng cử viên trưởng JCS nói rằng các cuộc tập trận chung với Mỹ sẽ phản ánh bối cảnh an ninh đang thay đổi - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5RUJ5SGYzZmpmSGpfMDFDOERRcGxIcy04TjdzdWtNTVhnZzlub0ZoUUlieFMxaVp0cnNjVnVycHA2UjNkcVlCYmZ5UEFrdWFNMklmaVJNYw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "06/12/2026 03:13 UTC",
+    "collectedAtIso": "2026-12-06T03:13:30.078234+00:00",
+    "publishedAtIso": "2026-12-04T01:45:31+00:00"
+  },
+  {
     "id": "osint-2026120513-6",
     "name": "Truyền thông nước ngoài: Syria xác nhận chỉ huy hải quân thiệt mạng ở Saudi Arabia, lực lượng Houthi nhận trách nhiệm về",
     "dates": "Ghi nhận: 04/12/2026",
@@ -2057,6 +2147,36 @@
     "publishedAtIso": "2026-12-03T11:13:11+00:00"
   },
   {
+    "id": "osint-2026120603-kentex",
+    "name": "JSDF SOLAR, dòng đồng hồ dùng năng lượng mặt trời hiệu suất cao của Lực lượng Phòng vệ được phát triển bởi nhà sản xuất ",
+    "dates": "Ghi nhận: 03/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ニコニコニュース): JSDF SOLAR, dòng đồng hồ dùng năng lượng mặt trời hiệu suất cao của Lực lượng Phòng vệ được phát triển bởi nhà sản xuất đồng hồ trong nước KENTEX - Nico Nico News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "ニコニコニュース",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rOXRILTIwTGZueGhlbVlmR0hKTU9NMm01SGxOSkRBZTNSTUlYYmxRZFlMdGdyRFA1R09La3FucTkteDliNXM0R2RKbUhsSmhyWU1NMjB0cFI2aDdCVUVYcHhqaDdNdjB5UW4xOWJqLVRIUkNvdWxqSQ?oc=5",
+    "articles": [
+      {
+        "title": "JSDF SOLAR, dòng đồng hồ dùng năng lượng mặt trời hiệu suất cao của Lực lượng Phòng vệ được phát triển bởi nhà sản xuất đồng hồ trong nước KENTEX - Nico Nico News",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rOXRILTIwTGZueGhlbVlmR0hKTU9NMm01SGxOSkRBZTNSTUlYYmxRZFlMdGdyRFA1R09La3FucTkteDliNXM0R2RKbUhsSmhyWU1NMjB0cFI2aDdCVUVYcHhqaDdNdjB5UW4xOWJqLVRIUkNvdWxqSQ?oc=5",
+        "publisher": "ニコニコニュース"
+      }
+    ],
+    "updatedAt": "06/12/2026 03:13 UTC",
+    "collectedAtIso": "2026-12-06T03:13:30.078234+00:00",
+    "publishedAtIso": "2026-12-03T11:00:29+00:00"
+  },
+  {
     "id": "osint-2026120513-kentex",
     "name": "JSDF SOLAR, dòng đồng hồ dùng năng lượng mặt trời hiệu suất cao của Lực lượng Phòng vệ được phát triển bởi nhà sản xuất ",
     "dates": "Ghi nhận: 03/12/2026",
@@ -2147,6 +2267,36 @@
     "publishedAtIso": "2026-12-03T08:33:41+00:00"
   },
   {
+    "id": "osint-2026120603-infirstreactionm",
+    "name": "Trong phản ứng đầu tiên, Malvinder Kang bảo vệ cuộc bỏ phiếu về Dự luật Phân định, gợi ý vạch trần các nhà lãnh đạo AAP ",
+    "dates": "Ghi nhận: 03/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Pháp",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Trong phản ứng đầu tiên, Malvinder Kang bảo vệ cuộc bỏ phiếu về Dự luật Phân định, gợi ý vạch trần các nhà lãnh đạo AAP về các giao dịch khai thác và đất đai bất hợp pháp - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNODMwd29rV3JyZUhjV3FqWmtYRFZRRE5nZmQ0MzhJazVTQ2RIdkhkLUdyWUtrMjlDd2Ixckg0VzJ3a29GakhmalRQel96MUFScDBHbmhtMjVzSHN3WDJkLTZqZ1p2aHJILWx4VGF1Zy0zcGNkZVc2QklDUWpsb2FtM2ZSdTlEanZyLVZkLXo1VUZTVnBsUk16TW5lVVo3SUtZZ1dCOTF4Y1h2eS1MbzJ3RUpSZTNaaTROZUJXeV9JbWtTWFpQLUVONGNlM3I5TzdnVV9IQ2R4UGtUZV9VWmpoR1VYQkVvNHdXWkZSQUo5dm05cXN6N1o0VTJR0gH-AUFVX3lxTE9QelNuak1ZWmhiYW1KSlNfT3RsaE1aeURDcVYyQXoyMldZdTJaaFJiVmpvLU9pT0NSa3BoWXpZRG1YazhuN2xWekQ2TmJsV2ZOUm5VMVd0TVV6RVhDbDZ6b1I0VlVYMGZDLVRVRnB5SkpVOWlITnI1bzZmSUNEMlFLc0VqRXNqb3Y4ZlE1SDUyb1dVVVhjeG5saTVZZDRVeVdrbi1fdWh1WFdIa2R0UHlWbGpEYUw3aV80UXpMVDNGM1drQl9iSWRlOWlpQklRNTc2bTNUTjVyOVlYNlBtYTBRNWdUdXAtT2llTThWM0ZXa1k5b1ZaSWNEa2M5aVpB?oc=5",
+    "articles": [
+      {
+        "title": "Trong phản ứng đầu tiên, Malvinder Kang bảo vệ cuộc bỏ phiếu về Dự luật Phân định, gợi ý vạch trần các nhà lãnh đạo AAP về các giao dịch khai thác và đất đai bất hợp pháp - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNODMwd29rV3JyZUhjV3FqWmtYRFZRRE5nZmQ0MzhJazVTQ2RIdkhkLUdyWUtrMjlDd2Ixckg0VzJ3a29GakhmalRQel96MUFScDBHbmhtMjVzSHN3WDJkLTZqZ1p2aHJILWx4VGF1Zy0zcGNkZVc2QklDUWpsb2FtM2ZSdTlEanZyLVZkLXo1VUZTVnBsUk16TW5lVVo3SUtZZ1dCOTF4Y1h2eS1MbzJ3RUpSZTNaaTROZUJXeV9JbWtTWFpQLUVONGNlM3I5TzdnVV9IQ2R4UGtUZV9VWmpoR1VYQkVvNHdXWkZSQUo5dm05cXN6N1o0VTJR0gH-AUFVX3lxTE9QelNuak1ZWmhiYW1KSlNfT3RsaE1aeURDcVYyQXoyMldZdTJaaFJiVmpvLU9pT0NSa3BoWXpZRG1YazhuN2xWekQ2TmJsV2ZOUm5VMVd0TVV6RVhDbDZ6b1I0VlVYMGZDLVRVRnB5SkpVOWlITnI1bzZmSUNEMlFLc0VqRXNqb3Y4ZlE1SDUyb1dVVVhjeG5saTVZZDRVeVdrbi1fdWh1WFdIa2R0UHlWbGpEYUw3aV80UXpMVDNGM1drQl9iSWRlOWlpQklRNTc2bTNUTjVyOVlYNlBtYTBRNWdUdXAtT2llTThWM0ZXa1k5b1ZaSWNEa2M5aVpB?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "06/12/2026 03:13 UTC",
+    "collectedAtIso": "2026-12-06T03:13:30.078234+00:00",
+    "publishedAtIso": "2026-12-03T07:14:13+00:00"
+  },
+  {
     "id": "osint-2026120315-hcvinphngkhng",
     "name": "Học viện Phòng không - Không quân tổ chức diễn tập chỉ huy - cơ quan trên bản đồ - Vietnam.vn",
     "dates": "Ghi nhận: 03/12/2026",
@@ -2235,155 +2385,5 @@
     "updatedAt": "05/12/2026 02:25 UTC",
     "collectedAtIso": "2026-12-05T02:25:26.337993+00:00",
     "publishedAtIso": "2026-12-03T06:02:26+00:00"
-  },
-  {
-    "id": "osint-2026120502-seouldeniessacrifi",
-    "name": "Seoul phủ nhận hy sinh quyền chỉ huy thống nhất để chuyển giao OPCON nhanh hơn - The Korea Herald",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Seoul phủ nhận hy sinh quyền chỉ huy thống nhất để chuyển giao OPCON nhanh hơn - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JUjhoNUxhTXBoRExZdDVNWDJTZms4NnZwS0xUaWFzMmh2Rl9NSDlQM3ZRdHJnTGJyenJBRlVnSDFXc09HZEVhbFlyLWU4dDY3TUp3U250TQ?oc=5",
-    "articles": [
-      {
-        "title": "Seoul phủ nhận hy sinh quyền chỉ huy thống nhất để chuyển giao OPCON nhanh hơn - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JUjhoNUxhTXBoRExZdDVNWDJTZms4NnZwS0xUaWFzMmh2Rl9NSDlQM3ZRdHJnTGJyenJBRlVnSDFXc09HZEVhbFlyLWU4dDY3TUp3U250TQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "05/12/2026 02:25 UTC",
-    "collectedAtIso": "2026-12-05T02:25:26.337993+00:00",
-    "publishedAtIso": "2026-12-03T05:39:47+00:00"
-  },
-  {
-    "id": "osint-2026120315-trungqucvcampuc",
-    "name": "Trung Quốc và Campuchia diễn tập quân sự Rồng Vàng 2026 - Trung tâm Nội dung số và Truyền thông",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Trung tâm Nội dung số và Truyền thông): Trung Quốc và Campuchia diễn tập quân sự Rồng Vàng 2026 - Trung tâm Nội dung số và Truyền thông",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Trung tâm Nội dung số và Truyền thông",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa21KOXRIaUhaQ2ZIcjRhOUZKVy1PU2duX3YwYmp5SWF4bUNaMGpFWHpUMXNKem9nMi1SZGx1UFJEeXF4d0JFeXpNdDVqN1k1TkhxbnFJVXpyUFdCR0VUWllVckg5a1EtN0ExUU15UjExcVVrb2k0dlh1T3BDTGtsUDc3LWpCcUhxVDFUdGMyYjc1VWpBaVF2RTBlVHZJWVJrQjc5bnJR?oc=5",
-    "articles": [
-      {
-        "title": "Trung Quốc và Campuchia diễn tập quân sự Rồng Vàng 2026 - Trung tâm Nội dung số và Truyền thông",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa21KOXRIaUhaQ2ZIcjRhOUZKVy1PU2duX3YwYmp5SWF4bUNaMGpFWHpUMXNKem9nMi1SZGx1UFJEeXF4d0JFeXpNdDVqN1k1TkhxbnFJVXpyUFdCR0VUWllVckg5a1EtN0ExUU15UjExcVVrb2k0dlh1T3BDTGtsUDc3LWpCcUhxVDFUdGMyYjc1VWpBaVF2RTBlVHZJWVJrQjc5bnJR?oc=5",
-        "publisher": "Trung tâm Nội dung số và Truyền thông"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T03:52:34+00:00"
-  },
-  {
-    "id": "osint-2026120408-whenaiwritesthet",
-    "name": "Khi AI viết luận văn, bằng cấp chứng minh điều gì? - The Korea Herald",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Khi AI viết luận văn, bằng cấp chứng minh điều gì? - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pLXVwQThmMTBSMkVqLXZvZXMyblF6bDBLbkR3LUlKWm84YmxOZU1PN0ZGTFpIeDktMHFoR3pLQ2NYQXR2RklScngxZ0NfYlBIaXRoVThuOA?oc=5",
-    "articles": [
-      {
-        "title": "Khi AI viết luận văn, bằng cấp chứng minh điều gì? - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pLXVwQThmMTBSMkVqLXZvZXMyblF6bDBLbkR3LUlKWm84YmxOZU1PN0ZGTFpIeDktMHFoR3pLQ2NYQXR2RklScngxZ0NfYlBIaXRoVThuOA?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T02:48:44+00:00"
-  },
-  {
-    "id": "osint-2026120513-twoyearsaftermart",
-    "name": "Hai năm sau thiết quân luật: 10 vụ án hình sự của Yoon Suk Yeol - The Korea Herald",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Hai năm sau thiết quân luật: 10 vụ án hình sự của Yoon Suk Yeol - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83bU1sYzlQWHFqc21sXzdaQ0t0NXJFRk9jdEo4a0Y4bnpIRVJGT0QtdFBWRDJQdlJTZzJIaHlCei1mUlZCV05ubUVYaEhyelZtRTV6MFo2TQ?oc=5",
-    "articles": [
-      {
-        "title": "Hai năm sau thiết quân luật: 10 vụ án hình sự của Yoon Suk Yeol - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83bU1sYzlQWHFqc21sXzdaQ0t0NXJFRk9jdEo4a0Y4bnpIRVJGT0QtdFBWRDJQdlJTZzJIaHlCei1mUlZCV05ubUVYaEhyelZtRTV6MFo2TQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "05/12/2026 13:16 UTC",
-    "collectedAtIso": "2026-12-05T13:16:11.863150+00:00",
-    "publishedAtIso": "2026-12-03T02:00:48+00:00"
-  },
-  {
-    "id": "osint-2026120408-726",
-    "name": "Ngân sách quốc phòng năm tới được xác định là 72,6 nghìn tỷ KRW... 50 nghìn tỷ KRW cho hoạt động quân sự và 22 nghìn tỷ ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (SPN 서울평양뉴스): Ngân sách quốc phòng năm tới được xác định là 72,6 nghìn tỷ KRW... 50 nghìn tỷ KRW cho hoạt động quân sự và 22 nghìn tỷ KRW cho cải thiện năng lực quốc phòng - SPN Seoul Pyongyang News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "SPN 서울평양뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RZ2hHOGZmemRuYVFjcWlnRlJtNzBRT0I0VXJySW4wZFZOaktYbXBLVzNELXk5SktTUHlWQkExNHFmdE05WWl3blZ6M0xnd1BHYjFwSy01OURfX01idEw1ZTRlYXgydXFwYVFj?oc=5",
-    "articles": [
-      {
-        "title": "Ngân sách quốc phòng năm tới được xác định là 72,6 nghìn tỷ KRW... 50 nghìn tỷ KRW cho hoạt động quân sự và 22 nghìn tỷ KRW cho cải thiện năng lực quốc phòng - SPN Seoul Pyongyang News",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RZ2hHOGZmemRuYVFjcWlnRlJtNzBRT0I0VXJySW4wZFZOaktYbXBLVzNELXk5SktTUHlWQkExNHFmdE05WWl3blZ6M0xnd1BHYjFwSy01OURfX01idEw1ZTRlYXgydXFwYVFj?oc=5",
-        "publisher": "SPN 서울평양뉴스"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T01:39:59+00:00"
   }
 ]
