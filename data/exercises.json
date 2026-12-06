@@ -1,5 +1,155 @@
 [
   {
+    "id": "osint-2026120621-7",
+    "name": "Pháp và Đức sẽ tổ chức tập trận chung với Lithuania gần biên giới Belarus - Thông tấn xã Kokshetau Châu Á",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Belarus, Pháp, Đức",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ИА Кокшетау Азия): Pháp và Đức sẽ tổ chức tập trận chung với Lithuania gần biên giới Belarus - Thông tấn xã Kokshetau Châu Á",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 4,
+    "sourceTitle": "ИА Кокшетау Азия",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWdScHBaaXAzTVk5R2VMWGdBX2NVTXN1WTcyZFRGOVRZcmZ5QU9IUEo3OFFIejBQZFNCRG03RmZBbndBWTEwd0xPQWFnZVAzaWtIa0FvNHQ5bWtXTmU0dENnM0s1b0VkNTJjSW9UaXU3MnJISVdnM3VEY3ItV0pqMTVOcEpESHNVM1JFcUFNWFBwVmxITEFYdE1LZm9tQmFNZEFQaEVGR0JtUlZSS3JYRXJiM0lhV1ZTYTFHc0o5Z2M?oc=5",
+    "articles": [
+      {
+        "title": "Pháp và Đức sẽ tổ chức tập trận chung với Lithuania gần biên giới Belarus - Thông tấn xã Kokshetau Châu Á",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWdScHBaaXAzTVk5R2VMWGdBX2NVTXN1WTcyZFRGOVRZcmZ5QU9IUEo3OFFIejBQZFNCRG03RmZBbndBWTEwd0xPQWFnZVAzaWtIa0FvNHQ5bWtXTmU0dENnM0s1b0VkNTJjSW9UaXU3MnJISVdnM3VEY3ItV0pqMTVOcEpESHNVM1JFcUFNWFBwVmxITEFYdE1LZm9tQmFNZEFQaEVGR0JtUlZSS3JYRXJiM0lhV1ZTYTFHc0o5Z2M?oc=5",
+        "publisher": "ИА Кокшетау Азия"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T21:06:12+00:00"
+  },
+  {
+    "id": "osint-2026120621-9",
+    "name": "Cuộc tập trận quân sự chung Mỹ-Nhật-Philippines Cuộc tập trận quân sự chung giữa Hoa Kỳ, Nhật Bản, Philippines và bảy qu",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Philippines, Mỹ, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (网易新闻客户端): Cuộc tập trận quân sự chung Mỹ-Nhật-Philippines Cuộc tập trận quân sự chung giữa Hoa Kỳ, Nhật Bản, Philippines và bảy quốc gia khác - NetEase News Client",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "网易新闻客户端",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93VkdjaUJyd2o2bnhUV0FmZ2xTbjBhNWJLRTczYlo2NXR6SmNFYldXNjdFcWlSVl9zaFRYSjdDd2dYN0dndXV6b0piQXdwQVFiT1NMWjNwQnFPckJLeDRWbUhWWFk?oc=5",
+    "articles": [
+      {
+        "title": "Cuộc tập trận quân sự chung Mỹ-Nhật-Philippines Cuộc tập trận quân sự chung giữa Hoa Kỳ, Nhật Bản, Philippines và bảy quốc gia khác - NetEase News Client",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93VkdjaUJyd2o2bnhUV0FmZ2xTbjBhNWJLRTczYlo2NXR6SmNFYldXNjdFcWlSVl9zaFRYSjdDd2dYN0dndXV6b0piQXdwQVFiT1NMWjNwQnFPckJLeDRWbUhWWFk?oc=5",
+        "publisher": "网易新闻客户端"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T15:24:25+00:00"
+  },
+  {
+    "id": "osint-2026120621-6",
+    "name": "Pháp, Đức và Litva đang chuẩn bị tập trận gần biên giới Belarus - Minval Politika",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Belarus, Pháp, Đức",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Minval Politika): Pháp, Đức và Litva đang chuẩn bị tập trận gần biên giới Belarus - Minval Politika",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 4,
+    "sourceTitle": "Minval Politika",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ROWhhdi1nWFk5ak5VbkpJQlVsbVY0Z1Z4TkJrbDVGbUs4UkRwZVFLbi1JYWdNYXEwNThMX1daZnIwMUdhSGtN?oc=5",
+    "articles": [
+      {
+        "title": "Pháp, Đức và Litva đang chuẩn bị tập trận gần biên giới Belarus - Minval Politika",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ROWhhdi1nWFk5ak5VbkpJQlVsbVY0Z1Z4TkJrbDVGbUs4UkRwZVFLbi1JYWdNYXEwNThMX1daZnIwMUdhSGtN?oc=5",
+        "publisher": "Minval Politika"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T15:13:32+00:00"
+  },
+  {
+    "id": "osint-2026120621-renewalofcambodia",
+    "name": "Đổi mới Campuchia-Mỹ diễn tập quân sự củng cố cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-Thái Bình Dương",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Thái Bình Dương (Mỹ, Ấn Độ)",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Indo-Pacific Defense FORUM): Đổi mới Campuchia-Mỹ diễn tập quân sự củng cố cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-Thái Bình Dương",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Indo-Pacific Defense FORUM",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY25MOWlZaUNrX0NQcHRzU2FvYS1GWExEZVJaaGVFZEUxNG5TeDdzZ0tRSWZoVDlXMzhrVzNnWWx3V2VEcUVzeVUzQVMxOEhnbTh2NlpLczF1Q3ROTUNDUEF2dzBxVmNSX0R6N09vald1TmZwbExtdUZzUlltTi12QmFSVGZUWGFDeFdmZlY5THR3d1k5N0o5ekxwNU9SbVlZSE1EUHdfa3I2aDgtMHVYRmwxM1FiUQ?oc=5",
+    "articles": [
+      {
+        "title": "Đổi mới Campuchia-Mỹ diễn tập quân sự củng cố cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-Thái Bình Dương",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY25MOWlZaUNrX0NQcHRzU2FvYS1GWExEZVJaaGVFZEUxNG5TeDdzZ0tRSWZoVDlXMzhrVzNnWWx3V2VEcUVzeVUzQVMxOEhnbTh2NlpLczF1Q3ROTUNDUEF2dzBxVmNSX0R6N09vald1TmZwbExtdUZzUlltTi12QmFSVGZUWGFDeFdmZlY5THR3d1k5N0o5ekxwNU9SbVlZSE1EUHdfa3I2aDgtMHVYRmwxM1FiUQ?oc=5",
+        "publisher": "Indo-Pacific Defense FORUM"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T14:00:36+00:00"
+  },
+  {
+    "id": "osint-2026120621-8",
+    "name": "Campuchia và Mỹ nối lại các cuộc tập trận chung nhằm tăng cường cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Thái Bình Dương (Mỹ, Ấn Độ)",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Indo-Pacific Defense FORUM): Campuchia và Mỹ nối lại các cuộc tập trận chung nhằm tăng cường cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-Thái Bình Dương",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Indo-Pacific Defense FORUM",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQLXdkZllYTWNHWXNrNHdCWF9uM05XUWZyM00xb3ZDaURWbHoxQWFLUnB2VXVjWjVIdjNCTmZWdjlQNWFsdENfdG5ldHlFR24yemZNZy1OTmdVSjRuTVpfdlhoU29VeUl4cWxjRDAzdVhRa1pyNVhtcTZmdnNnNDBKZUF0WlJhcDJUTHROVDRGWWFrUVVzaWpoazNDOXFHVWxUNkZUQVZNaUptTlh2bGxtSHNOTUNNWUg4R0Q2ZXVCNm8zM00xYnlrZW9xR1o1ZUVmSURIWnZjSDkyWWp5dm5JM0FaX1hEQVUwVzh5VmNmM1FnWWgtejZEV1BTVmVjS1lNQjN1MVdqakdhMjNHd0g4ZEdfd1J6aThhWkFQVGdQTzRuTU82N2lRRVN1N3hEdVVhNEJVTUJiQlE5U1Yzc0l3Q1ZZeGt6Z0NTOU9SaDRELVdYRHM?oc=5",
+    "articles": [
+      {
+        "title": "Campuchia và Mỹ nối lại các cuộc tập trận chung nhằm tăng cường cam kết quốc phòng song phương - FORUM Quốc phòng Ấn Độ-Thái Bình Dương",
+        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQLXdkZllYTWNHWXNrNHdCWF9uM05XUWZyM00xb3ZDaURWbHoxQWFLUnB2VXVjWjVIdjNCTmZWdjlQNWFsdENfdG5ldHlFR24yemZNZy1OTmdVSjRuTVpfdlhoU29VeUl4cWxjRDAzdVhRa1pyNVhtcTZmdnNnNDBKZUF0WlJhcDJUTHROVDRGWWFrUVVzaWpoazNDOXFHVWxUNkZUQVZNaUptTlh2bGxtSHNOTUNNWUg4R0Q2ZXVCNm8zM00xYnlrZW9xR1o1ZUVmSURIWnZjSDkyWWp5dm5JM0FaX1hEQVUwVzh5VmNmM1FnWWgtejZEV1BTVmVjS1lNQjN1MVdqakdhMjNHd0g4ZEdfd1J6aThhWkFQVGdQTzRuTU82N2lRRVN1N3hEdVVhNEJVTUJiQlE5U1Yzc0l3Q1ZZeGt6Z0NTOU9SaDRELVdYRHM?oc=5",
+        "publisher": "Indo-Pacific Defense FORUM"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T14:00:25+00:00"
+  },
+  {
     "id": "osint-2026120613-0",
     "name": "Ba nước NATO sẽ tiến hành tập trận quân sự gần biên giới Belarus - Nezavisimaya Gazeta",
     "dates": "Ghi nhận: 06/12/2026",
@@ -180,6 +330,36 @@
     "publishedAtIso": "2026-12-06T07:58:00+00:00"
   },
   {
+    "id": "osint-2026120621-cnganxakiaho",
+    "name": "Công an xã Đa Kia hoàn thành tốt nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Công an thành phố Đồng Nai",
+    "dates": "Ghi nhận: 06/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Công an thành phố Đồng Nai): Công an xã Đa Kia hoàn thành tốt nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Công an thành phố Đồng Nai",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Công an thành phố Đồng Nai",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYnN2ZjhUVUVjQ3RZeHptcEd3U01iOC1ZWHdJYllSeDJOWjhuaHdYVHRzY1pDcXFYV3Rrd2lndmVNN1lGdC05OHZsRG9TOVNuZHo1WGJ5eE9vNWJxU1N0TEc4cDlmSllxSTlxcll6RG1zejZGbmx2VHAxa0tlZm8?oc=5",
+    "articles": [
+      {
+        "title": "Công an xã Đa Kia hoàn thành tốt nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Công an thành phố Đồng Nai",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tYnN2ZjhUVUVjQ3RZeHptcEd3U01iOC1ZWHdJYllSeDJOWjhuaHdYVHRzY1pDcXFYV3Rrd2lndmVNN1lGdC05OHZsRG9TOVNuZHo1WGJ5eE9vNWJxU1N0TEc4cDlmSllxSTlxcll6RG1zejZGbmx2VHAxa0tlZm8?oc=5",
+        "publisher": "Công an thành phố Đồng Nai"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-06T06:39:26+00:00"
+  },
+  {
     "id": "osint-2026120613-2",
     "name": "Cuộc tập trận chung giữa lực lượng cứu hộ Smolensk và Bộ Tình huống Khẩn cấp “Mỏng băng” đã diễn ra trên Dnieper · EIA -",
     "dates": "Ghi nhận: 06/12/2026",
@@ -298,6 +478,36 @@
     "updatedAt": "05/12/2026 21:52 UTC",
     "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
     "publishedAtIso": "2026-12-05T21:04:48+00:00"
+  },
+  {
+    "id": "osint-2026120621-2usservicemembers",
+    "name": "2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Vid",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ABC News - Breaking News, Latest News and Videos): 2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Videos",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "ABC News - Breaking News, Latest News and Videos",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnluUU84aHI0VU1SdHE2M1hGRjRnYkxUZ19sX3NaMjNQQlBtNFNlY3RyYnN6WmI4WkRrd1pxTW9adjRrQ1Zid29tRFQ1YXY1a2NXTzFqM1F4b1RzV3hWOGE2V0xIQ2N4OUQ0NnlwcVU4eWpOT2ZxYnowcWE2dC1GYnFYUzF2N0JYXzNHY1ZtS21uOUpCZlRrWkY3VUp5bVk0VENlVDIxRzBra25PbVlDek9B0gG3AUFVX3lxTE9ETmF2TEM0YmR2dkxRc0wzUGIxTzJzTm9kUFRPaVJMNnlLdzlHWUV6TEhRcW5uZ054c24yOWc0bUg2bXlZdkJwek9YVFVjOVVjTzlkUVl3R1AyNjMyRVZyX09CcXpIcTlZWnowRFhUdERNQVI1LXVhSjUtWUF1SF92QUo2UTQ2UHQ5TUlvTFNxYy1kYU45ckNZTnpaRk14cTZFeC1ucG1YY0VpUWhMSUpOM041WHRSTQ?oc=5",
+    "articles": [
+      {
+        "title": "2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnluUU84aHI0VU1SdHE2M1hGRjRnYkxUZ19sX3NaMjNQQlBtNFNlY3RyYnN6WmI4WkRrd1pxTW9adjRrQ1Zid29tRFQ1YXY1a2NXTzFqM1F4b1RzV3hWOGE2V0xIQ2N4OUQ0NnlwcVU4eWpOT2ZxYnowcWE2dC1GYnFYUzF2N0JYXzNHY1ZtS21uOUpCZlRrWkY3VUp5bVk0VENlVDIxRzBra25PbVlDek9B0gG3AUFVX3lxTE9ETmF2TEM0YmR2dkxRc0wzUGIxTzJzTm9kUFRPaVJMNnlLdzlHWUV6TEhRcW5uZ054c24yOWc0bUg2bXlZdkJwek9YVFVjOVVjTzlkUVl3R1AyNjMyRVZyX09CcXpIcTlZWnowRFhUdERNQVI1LXVhSjUtWUF1SF92QUo2UTQ2UHQ5TUlvTFNxYy1kYU45ckNZTnpaRk14cTZFeC1ucG1YY0VpUWhMSUpOM041WHRSTQ?oc=5",
+        "publisher": "ABC News - Breaking News, Latest News and Videos"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-05T16:06:59+00:00"
   },
   {
     "id": "osint-2026120521-hipngdintpt",
@@ -570,6 +780,36 @@
     "publishedAtIso": "2026-12-05T08:31:00+00:00"
   },
   {
+    "id": "osint-2026120621-son5phihpv",
+    "name": "Sư đoàn 5 phối hợp với các đơn vị, địa phương hoàn thành tốt nhiệm vụ diễn tập năm 2026 - Quân Khu 7 Online",
+    "dates": "Ghi nhận: 05/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Quân Khu 7 Online): Sư đoàn 5 phối hợp với các đơn vị, địa phương hoàn thành tốt nhiệm vụ diễn tập năm 2026 - Quân Khu 7 Online",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Quân Khu 7 Online",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2NqVjFBbWFUemh3RGZxUWp2NDQzMkNjc2d1OURhdHMxaFdJUE1UMVNKd1NFV1hxcHdRRlFfNHRrZmhhWTZQYkVJQ0dQYzJ4el9QYjhOV1g5d0g5T185OVNRSlZ4TTg4RE1GYy03ZnJJdjZ3Vm00RldTa2RpamFNZ0pWaDRTRDFVWWJhRkNzbUk1VW12andsWC1DeGRFTGVLbmllOXZMMWptT3NXVmVHVFA3VjhyY1BnZThKVE1kbWotOWRLc25Vc2FPSDF6OENfS3c?oc=5",
+    "articles": [
+      {
+        "title": "Sư đoàn 5 phối hợp với các đơn vị, địa phương hoàn thành tốt nhiệm vụ diễn tập năm 2026 - Quân Khu 7 Online",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2NqVjFBbWFUemh3RGZxUWp2NDQzMkNjc2d1OURhdHMxaFdJUE1UMVNKd1NFV1hxcHdRRlFfNHRrZmhhWTZQYkVJQ0dQYzJ4el9QYjhOV1g5d0g5T185OVNRSlZ4TTg4RE1GYy03ZnJJdjZ3Vm00RldTa2RpamFNZ0pWaDRTRDFVWWJhRkNzbUk1VW12andsWC1DeGRFTGVLbmllOXZMMWptT3NXVmVHVFA3VjhyY1BnZThKVE1kbWotOWRLc25Vc2FPSDF6OENfS3c?oc=5",
+        "publisher": "Quân Khu 7 Online"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-05T07:17:00+00:00"
+  },
+  {
     "id": "osint-2026120613-whatcanartteachu",
     "name": "Nghệ thuật có thể dạy chúng ta điều gì trong thời điểm bất ổn? - Báo Hàn Quốc",
     "dates": "Ghi nhận: 05/12/2026",
@@ -720,6 +960,36 @@
     "publishedAtIso": "2026-12-04T23:17:26+00:00"
   },
   {
+    "id": "osint-2026120621-contractsfordec4",
+    "name": "Hợp đồng cho ngày 4 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Hợp đồng cho ngày 4 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWW9qZHotenpBU250eTJmbnkyQUNiS2tmUHlMdkktalhIV0c0Y2xpRkZtNkV3dzdoMHBtYjhPQW5OUzBqbE51TFdpVFhRSXV6RlpLVmhjT2hxVkJCSlljazZRSVpmajU2ZXRZYlU2aG4yWkJTQzR4T3BIQXRDOUJtQVplTmdPUlJjWUx6azRB?oc=5",
+    "articles": [
+      {
+        "title": "Hợp đồng cho ngày 4 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWW9qZHotenpBU250eTJmbnkyQUNiS2tmUHlMdkktalhIV0c0Y2xpRkZtNkV3dzdoMHBtYjhPQW5OUzBqbE51TFdpVFhRSXV6RlpLVmhjT2hxVkJCSlljazZRSVpmajU2ZXRZYlU2aG4yWkJTQzR4T3BIQXRDOUJtQVplTmdPUlJjWUx6azRB?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T22:18:38+00:00"
+  },
+  {
     "id": "osint-2026120513-wwesurvivorseries",
     "name": "WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
     "dates": "Ghi nhận: 04/12/2026",
@@ -808,6 +1078,36 @@
     "updatedAt": "05/12/2026 02:25 UTC",
     "collectedAtIso": "2026-12-05T02:25:26.337993+00:00",
     "publishedAtIso": "2026-12-04T20:18:22+00:00"
+  },
+  {
+    "id": "osint-2026120621-10",
+    "name": "Liên minh do Saudi dẫn đầu đánh chặn tên lửa của phiến quân Houthi nhắm vào Riyadh - trang web tiếng Hàn của VOA",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Ả Rập Xê Út",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (VOA 한국어 홈페이지): Liên minh do Saudi dẫn đầu đánh chặn tên lửa của phiến quân Houthi nhắm vào Riyadh - trang web tiếng Hàn của VOA",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "VOA 한국어 홈페이지",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NbmxxMFA4TllqTllHNmJpWFFvbzlTZ0IxNmNrWmRGNVFOQ3czRTZabnZ2T2xfbmFPNVBDMEpVelRtQlpCQjlqNS1fQWVkTHVsUGJJ0gFTQVVfeXFMTk1ubHEwUDhOWWpOWUc2YmlYUW9vOVNnQjE2Y2taZEY1UU5DdzNFNlpudnZPbF9uYU81UEMwSlV6VG1CWkJCOWo1LV9BZWRMdWxQYkk?oc=5",
+    "articles": [
+      {
+        "title": "Liên minh do Saudi dẫn đầu đánh chặn tên lửa của phiến quân Houthi nhắm vào Riyadh - trang web tiếng Hàn của VOA",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NbmxxMFA4TllqTllHNmJpWFFvbzlTZ0IxNmNrWmRGNVFOQ3czRTZabnZ2T2xfbmFPNVBDMEpVelRtQlpCQjlqNS1fQWVkTHVsUGJJ0gFTQVVfeXFMTk1ubHEwUDhOWWpOWUc2YmlYUW9vOVNnQjE2Y2taZEY1UU5DdzNFNlpudnZPbF9uYU81UEMwSlV6VG1CWkJCOWo1LV9BZWRMdWxQYkk?oc=5",
+        "publisher": "VOA 한국어 홈페이지"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T19:01:19+00:00"
   },
   {
     "id": "osint-2026120513-5",
@@ -1228,6 +1528,36 @@
     "publishedAtIso": "2026-12-04T08:40:56+00:00"
   },
   {
+    "id": "osint-2026120621-trungqucdintp",
+    "name": "Trung Quốc diễn tập phong tỏa đảo Đài Loan - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Trung Quốc, Đài Loan",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Cổng thông tin điện tử tỉnh Hà Tĩnh): Trung Quốc diễn tập phong tỏa đảo Đài Loan - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcEVFTG5tWWh1Zi0yU2E1RVROS3RJZ3JtMDh6VGhmRHhYbWJoc3lqMkVCVGR6ZVNqVU00a21zQkxkMnNrZ1pfM3VxeXZMN0VuSnY5b3h3VnQ1X2hOSU5IYklSRkF4UnpDc0djTTNucUxqOG94b1JGR2ZYQ2F5dzBNeW9B?oc=5",
+    "articles": [
+      {
+        "title": "Trung Quốc diễn tập phong tỏa đảo Đài Loan - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcEVFTG5tWWh1Zi0yU2E1RVROS3RJZ3JtMDh6VGhmRHhYbWJoc3lqMkVCVGR6ZVNqVU00a21zQkxkMnNrZ1pfM3VxeXZMN0VuSnY5b3h3VnQ1X2hOSU5IYklSRkF4UnpDc0djTTNucUxqOG94b1JGR2ZYQ2F5dzBNeW9B?oc=5",
+        "publisher": "Cổng thông tin điện tử tỉnh Hà Tĩnh"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T08:00:00+00:00"
+  },
+  {
     "id": "osint-2026120408-stephanievaquermak",
     "name": "Stephanie Vaquer xuất hiện đặc biệt tại WWE vài ngày sau chiến thắng tại WarGames - NDTV Sports",
     "dates": "Ghi nhận: 04/12/2026",
@@ -1468,6 +1798,35 @@
     "publishedAtIso": "2026-12-04T05:11:41+00:00"
   },
   {
+    "id": "osint-2026120621-foursyriansoldiers",
+    "name": "Bốn binh sĩ Syria thiệt mạng trong 'cuộc tập trận quân sự' ở Ả Rập Saudi - Al Jazeera",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Ả Rập Xê Út",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Tác chiến mạng",
+    "domainLabel": "Tác chiến mạng (Cyber)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Al Jazeera): Bốn binh sĩ Syria thiệt mạng trong 'cuộc tập trận quân sự' ở Ả Rập Saudi - Al Jazeera",
+    "drills": [
+      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Al Jazeera",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5",
+    "articles": [
+      {
+        "title": "Bốn binh sĩ Syria thiệt mạng trong 'cuộc tập trận quân sự' ở Ả Rập Saudi - Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5",
+        "publisher": "Al Jazeera"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T05:10:47+00:00"
+  },
+  {
     "id": "osint-2026120613-6",
     "name": "Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo S",
     "dates": "Ghi nhận: 04/12/2026",
@@ -1526,6 +1885,66 @@
     "updatedAt": "04/12/2026 19:01 UTC",
     "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
     "publishedAtIso": "2026-12-04T03:18:00+00:00"
+  },
+  {
+    "id": "osint-2026120621-btsjindonatesw30",
+    "name": "Jin của BTS quyên góp W300 triệu cho các bệnh viện - The Korea Herald",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Jin của BTS quyên góp W300 triệu cho các bệnh viện - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQZDhUWHdnaW53aVB6MnRYMlNYeG94QWVqQkVGRkZfTE1venNrTDFEaWZIMmlPX0txUXZBUFp0R1VsSld2OXRpbldZakRHTG9UajRBMGdvZw?oc=5",
+    "articles": [
+      {
+        "title": "Jin của BTS quyên góp W300 triệu cho các bệnh viện - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQZDhUWHdnaW53aVB6MnRYMlNYeG94QWVqQkVGRkZfTE1venNrTDFEaWZIMmlPX0txUXZBUFp0R1VsSld2OXRpbldZakRHTG9UajRBMGdvZw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T02:23:09+00:00"
+  },
+  {
+    "id": "osint-2026120621-11",
+    "name": "Chỉ huy hải quân Syria chết ở Ả Rập Saudi không rõ nguyên nhân... Houthi \"Chúng tôi đang tấn công\" - Newsis",
+    "dates": "Ghi nhận: 04/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Ả Rập Xê Út",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (뉴시스): Chỉ huy hải quân Syria chết ở Ả Rập Saudi không rõ nguyên nhân... Houthi \"Chúng tôi đang tấn công\" - Newsis",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "뉴시스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbmZINkM0SmRnaG5NTENYcVR0QmRKTEE0UHF5WEd2UE4wZlY5S2hnOXB3YWJSNExCMEstbHBDeTl3NmRzcUY0U3lkbmcwOW9oWHdVdXdzejhkRk5acEZES9IBeEFVX3lxTE1naUJtSkJaN09TZ1JyODdsOTY3WDFZTTE3QzVUVnI3cGYtYnB5UEpVbGx0aGVmUFNwZEtva0VTanNEaGFLMklYbUctVVpySWVSbVdYYS1tWmMtbDFERGtNS0ZkVEpZQUJyZHlVclVvX3FWaHNlMnlPag?oc=5",
+    "articles": [
+      {
+        "title": "Chỉ huy hải quân Syria chết ở Ả Rập Saudi không rõ nguyên nhân... Houthi \"Chúng tôi đang tấn công\" - Newsis",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCbmZINkM0SmRnaG5NTENYcVR0QmRKTEE0UHF5WEd2UE4wZlY5S2hnOXB3YWJSNExCMEstbHBDeTl3NmRzcUY0U3lkbmcwOW9oWHdVdXdzejhkRk5acEZES9IBeEFVX3lxTE1naUJtSkJaN09TZ1JyODdsOTY3WDFZTTE3QzVUVnI3cGYtYnB5UEpVbGx0aGVmUFNwZEtva0VTanNEaGFLMklYbUctVVpySWVSbVdYYS1tWmMtbDFERGtNS0ZkVEpZQUJyZHlVclVvX3FWaHNlMnlPag?oc=5",
+        "publisher": "뉴시스"
+      }
+    ],
+    "updatedAt": "06/12/2026 21:49 UTC",
+    "collectedAtIso": "2026-12-06T21:49:46.397828+00:00",
+    "publishedAtIso": "2026-12-04T02:11:42+00:00"
   },
   {
     "id": "osint-2026120603-jcschiefnomineesa",
@@ -1736,597 +2155,5 @@
     "updatedAt": "04/12/2026 08:55 UTC",
     "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
     "publishedAtIso": "2026-12-03T22:11:08+00:00"
-  },
-  {
-    "id": "osint-2026120419-13",
-    "name": "Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý củ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Thái Bình Dương (Mỹ, Trung Quốc, Nhật Bản)",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý của Trung Quốc, nhằm tăng cường hợp tác Bộ tứ - Sanyo Shimbun",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 5,
-    "sourceTitle": "山陽新聞",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVlZROXRuZzZLYWIzY0ZjajVpVjMwdVFpcUxpSnNqSW1OUHpYRElNSVhybW9mR3RheWJ5d3J6LWQ1V05NZU9CUjJDaFloMVVOOUU1UDZhSGhvMkUxTERKcm1DZ29zcVE?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý của Trung Quốc, nhằm tăng cường hợp tác Bộ tứ - Sanyo Shimbun",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lVlZROXRuZzZLYWIzY0ZjajVpVjMwdVFpcUxpSnNqSW1OUHpYRElNSVhybW9mR3RheWJ5d3J6LWQ1V05NZU9CUjJDaFloMVVOOUU1UDZhSGhvMkUxTERKcm1DZ29zcVE?oc=5",
-        "publisher": "山陽新聞"
-      }
-    ],
-    "updatedAt": "04/12/2026 19:01 UTC",
-    "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
-    "publishedAtIso": "2026-12-03T21:49:04+00:00"
-  },
-  {
-    "id": "osint-2026120521-usfkchiefnameschi",
-    "name": "Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Nga",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rWXNYRXVmLUEtMEswWHM5cVphRDR6V2hOSVp4U19DcHVJb1lQYkRYMGRCaHRReTdPeVpTYWN5eF83RElubWtZZ0FFMGlQYmpnWjBMUF9Ibw?oc=5",
-    "articles": [
-      {
-        "title": "Tư lệnh USFK nêu tên Trung Quốc, Nga trong kế hoạch quốc phòng - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rWXNYRXVmLUEtMEswWHM5cVphRDR6V2hOSVp4U19DcHVJb1lQYkRYMGRCaHRReTdPeVpTYWN5eF83RElubWtZZ0FFMGlQYmpnWjBMUF9Ibw?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "05/12/2026 21:52 UTC",
-    "collectedAtIso": "2026-12-05T21:52:38.203696+00:00",
-    "publishedAtIso": "2026-12-03T21:00:00+00:00"
-  },
-  {
-    "id": "osint-2026120408-inauguraluasspecia",
-    "name": "Lễ tốt nghiệp khóa học Chuyên gia UAS đầu tiên - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Lễ tốt nghiệp khóa học Chuyên gia UAS đầu tiên - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "U.S. Department of War (.gov)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXkycHhlTnZXc1doNHBJZk1udE56WkR1ejhTMVRDTTZhN1BubjV4M1FZZ2ZiMkpBOG5vQ2J3dFNKbmlWVWc5Qms0RW9IN3UxYjhUVXp5YnBOdGVEVTYxZGVVak9Db0ZrQ3gwNmViaUN3XzNIQ1JjSl9QZTNXUEVqS1A0NEVYOEkwbl9tUTNDUGNrbm0temRfeEswZnZrVXA4SUstejdB?oc=5",
-    "articles": [
-      {
-        "title": "Lễ tốt nghiệp khóa học Chuyên gia UAS đầu tiên - Bộ Chiến tranh Hoa Kỳ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXkycHhlTnZXc1doNHBJZk1udE56WkR1ejhTMVRDTTZhN1BubjV4M1FZZ2ZiMkpBOG5vQ2J3dFNKbmlWVWc5Qms0RW9IN3UxYjhUVXp5YnBOdGVEVTYxZGVVak9Db0ZrQ3gwNmViaUN3XzNIQ1JjSl9QZTNXUEVqS1A0NEVYOEkwbl9tUTNDUGNrbm0temRfeEswZnZrVXA4SUstejdB?oc=5",
-        "publisher": "U.S. Department of War (.gov)"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T19:37:58+00:00"
-  },
-  {
-    "id": "osint-2026120408-8",
-    "name": "Tư lệnh Hải quân Syria và những người khác bị sát hại ở Ả Rập Xê Út: Những điều bạn cần biết - Al-Monitor",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (Al-Monitor): Tư lệnh Hải quân Syria và những người khác bị sát hại ở Ả Rập Xê Út: Những điều bạn cần biết - Al-Monitor",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Al-Monitor",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM29KR1U4eTc2aFYzS0JQY2QtRWFVZmlTczJQM1pVQXY0anZIRWdCWEtLdzU1RDNSUVJVaklDWHo0SjNpXzNpT3RjSF9XNnlaeDlJOVlmbWlrb1MzUUtRSEpNRktNTGhfTzg1RGtJelByTjhpZnhwZ3RSSG96SThwS1lqcGVZNnNYalNBN2llQm1oVDh3SWdBcXQxNGdGWFhCMzlyQWhyMVMxQ3ZUZnQzY3VDZWFaVEliSnc?oc=5",
-    "articles": [
-      {
-        "title": "Tư lệnh Hải quân Syria và những người khác bị sát hại ở Ả Rập Xê Út: Những điều bạn cần biết - Al-Monitor",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM29KR1U4eTc2aFYzS0JQY2QtRWFVZmlTczJQM1pVQXY0anZIRWdCWEtLdzU1RDNSUVJVaklDWHo0SjNpXzNpT3RjSF9XNnlaeDlJOVlmbWlrb1MzUUtRSEpNRktNTGhfTzg1RGtJelByTjhpZnhwZ3RSSG96SThwS1lqcGVZNnNYalNBN2llQm1oVDh3SWdBcXQxNGdGWFhCMzlyQWhyMVMxQ3ZUZnQzY3VDZWFaVEliSnc?oc=5",
-        "publisher": "Al-Monitor"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T18:23:39+00:00"
-  },
-  {
-    "id": "osint-2026120408-15",
-    "name": "Houthi tuyên bố \"tấn công các cơ sở quân sự của Ả Rập Xê Út... Tư lệnh Hải quân Syria và những người khác thiệt mạng\" - ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (뉴스1): Houthi tuyên bố \"tấn công các cơ sở quân sự của Ả Rập Xê Út... Tư lệnh Hải quân Syria và những người khác thiệt mạng\" - News1",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "뉴스1",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWktjSW04N25KYzFEOHFFT28xUVpyeEh4cUJ2RGxTVlR0QlIxWnZQaVVpOEU5cmQ0eVl3ZXJ4YWFlM3FZc3RsNVpycU92ZXFBUjdfR0dUclhGT201SlJiajFB?oc=5",
-    "articles": [
-      {
-        "title": "Houthi tuyên bố \"tấn công các cơ sở quân sự của Ả Rập Xê Út... Tư lệnh Hải quân Syria và những người khác thiệt mạng\" - News1",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFWktjSW04N25KYzFEOHFFT28xUVpyeEh4cUJ2RGxTVlR0QlIxWnZQaVVpOEU5cmQ0eVl3ZXJ4YWFlM3FZc3RsNVpycU92ZXFBUjdfR0dUclhGT201SlJiajFB?oc=5",
-        "publisher": "뉴스1"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T18:18:39+00:00"
-  },
-  {
-    "id": "osint-2026120408-4",
-    "name": "Quân đội Syria thiệt mạng do cuộc tấn công của Houthi ở Ả Rập Xê Út - Interfax",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Интерфакс): Quân đội Syria thiệt mạng do cuộc tấn công của Houthi ở Ả Rập Xê Út - Interfax",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Интерфакс",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03UnNWYVNXZV9IOWd4SzNuYWI2SXltbGpNRFFralMtUm5hcUhva09vUUJvOENPNVhFdGx6UGx0dHBDbkpmWEVOLVpXZ9IBS0FVX3lxTE03UnNWYVNXZV9IOWd4SzNuYWI2SXltbGpNRFFralMtUm5hcUhva09vUUJvOENPNVhFdGx6UGx0dHBDbkpmWEVOLVpXZw?oc=5",
-    "articles": [
-      {
-        "title": "Quân đội Syria thiệt mạng do cuộc tấn công của Houthi ở Ả Rập Xê Út - Interfax",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03UnNWYVNXZV9IOWd4SzNuYWI2SXltbGpNRFFralMtUm5hcUhva09vUUJvOENPNVhFdGx6UGx0dHBDbkpmWEVOLVpXZ9IBS0FVX3lxTE03UnNWYVNXZV9IOWd4SzNuYWI2SXltbGpNRFFralMtUm5hcUhva09vUUJvOENPNVhFdGx6UGx0dHBDbkpmWEVOLVpXZw?oc=5",
-        "publisher": "Интерфакс"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T16:43:00+00:00"
-  },
-  {
-    "id": "osint-2026120419-4",
-    "name": "Bốn sĩ quan quân đội Syria thiệt mạng ở Ả Rập Saudi... “Tai nạn huấn luyện” và “cuộc tấn công của Houthi” - Segye Ilbo",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (세계일보): Bốn sĩ quan quân đội Syria thiệt mạng ở Ả Rập Saudi... “Tai nạn huấn luyện” và “cuộc tấn công của Houthi” - Segye Ilbo",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "세계일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWmZwTV9DZ2RFa3B6Mk9YcC15QnVIVG1Fd01YNC01VGxjbF9mM2pfVkVoMnVqNXY1YVlVMGNJRUZtbU9ZRXhYaGtrNVdocE83T0lGdVJHMmzSAVRBVV95cUxQd3BhR3QzSk5JRVZrZFg3UmliYVZEaHczcGh1b0V5V2dxY1hlWGtvWnU3cm9MYzNHLWs1WjBJTmpUTEo5SXlmMS1tZzF6VG9IYW9TTjE?oc=5",
-    "articles": [
-      {
-        "title": "Bốn sĩ quan quân đội Syria thiệt mạng ở Ả Rập Saudi... “Tai nạn huấn luyện” và “cuộc tấn công của Houthi” - Segye Ilbo",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWmZwTV9DZ2RFa3B6Mk9YcC15QnVIVG1Fd01YNC01VGxjbF9mM2pfVkVoMnVqNXY1YVlVMGNJRUZtbU9ZRXhYaGtrNVdocE83T0lGdVJHMmzSAVRBVV95cUxQd3BhR3QzSk5JRVZrZFg3UmliYVZEaHczcGh1b0V5V2dxY1hlWGtvWnU3cm9MYzNHLWs1WjBJTmpUTEo5SXlmMS1tZzF6VG9IYW9TTjE?oc=5",
-        "publisher": "세계일보"
-      }
-    ],
-    "updatedAt": "04/12/2026 19:01 UTC",
-    "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
-    "publishedAtIso": "2026-12-03T15:50:51+00:00"
-  },
-  {
-    "id": "osint-2026120408-4",
-    "name": "4 sĩ quan quân đội Syria thiệt mạng ở Ả Rập Xê Út… “Tai nạn huấn luyện” so với “Tấn công của Houthi” - Thế giới nhật báo",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (세계일보): 4 sĩ quan quân đội Syria thiệt mạng ở Ả Rập Xê Út… “Tai nạn huấn luyện” so với “Tấn công của Houthi” - Thế giới nhật báo",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "세계일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3cGFHdDNKTklFVmtkWDdSaWJhVkRodzNwaHVvRXlXZ3FjWGVYa29adTdyb0xjM0ctazVaMElOalRMSjlJeWYxLW1nMXpUb0hhb1NOMdIBVEFVX3lxTFB3cGFHdDNKTklFVmtkWDdSaWJhVkRodzNwaHVvRXlXZ3FjWGVYa29adTdyb0xjM0ctazVaMElOalRMSjlJeWYxLW1nMXpUb0hhb1NOMQ?oc=5",
-    "articles": [
-      {
-        "title": "4 sĩ quan quân đội Syria thiệt mạng ở Ả Rập Xê Út… “Tai nạn huấn luyện” so với “Tấn công của Houthi” - Thế giới nhật báo",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3cGFHdDNKTklFVmtkWDdSaWJhVkRodzNwaHVvRXlXZ3FjWGVYa29adTdyb0xjM0ctazVaMElOalRMSjlJeWYxLW1nMXpUb0hhb1NOMdIBVEFVX3lxTFB3cGFHdDNKTklFVmtkWDdSaWJhVkRodzNwaHVvRXlXZ3FjWGVYa29adTdyb0xjM0ctazVaMElOalRMSjlJeWYxLW1nMXpUb0hhb1NOMQ?oc=5",
-        "publisher": "세계일보"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T15:50:51+00:00"
-  },
-  {
-    "id": "osint-2026120502-5",
-    "name": "Tai nạn xảy ra tại trại hải quân Saudi Arabia, nhiều sĩ quan quân đội Syria đến thăm thiệt mạng - Sina News_Sina Mobile",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (新浪新闻_手机新浪网): Tai nạn xảy ra tại trại hải quân Saudi Arabia, nhiều sĩ quan quân đội Syria đến thăm thiệt mạng - Sina News_Sina Mobile",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "新浪新闻_手机新浪网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qU2o0dEFGQ015WDFMdnlyVl9pMUVqWVZNRndfVTJvQUQtTzlzUkdFQUxndXhVNHlBRVp4OEx1alpQUUZTcXpxdXpMdk1tdGw0aHNJNDM1S1RaU2NTUG1RUl95Y0FfOXkyZHBWMjdGR1NPNEU5WjVzRQ?oc=5",
-    "articles": [
-      {
-        "title": "Tai nạn xảy ra tại trại hải quân Saudi Arabia, nhiều sĩ quan quân đội Syria đến thăm thiệt mạng - Sina News_Sina Mobile",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qU2o0dEFGQ015WDFMdnlyVl9pMUVqWVZNRndfVTJvQUQtTzlzUkdFQUxndXhVNHlBRVp4OEx1alpQUUZTcXpxdXpMdk1tdGw0aHNJNDM1S1RaU2NTUG1RUl95Y0FfOXkyZHBWMjdGR1NPNEU5WjVzRQ?oc=5",
-        "publisher": "新浪新闻_手机新浪网"
-      }
-    ],
-    "updatedAt": "05/12/2026 02:25 UTC",
-    "collectedAtIso": "2026-12-05T02:25:26.337993+00:00",
-    "publishedAtIso": "2026-12-03T15:00:00+00:00"
-  },
-  {
-    "id": "osint-2026120419-4",
-    "name": "Bốn sĩ quan quân đội Syria đóng tại Ả Rập Saudi thiệt mạng... “Cuộc tấn công của Houthi là nguyên nhân” (toàn diện) - Yo",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): Bốn sĩ quan quân đội Syria đóng tại Ả Rập Saudi thiệt mạng... “Cuộc tấn công của Houthi là nguyên nhân” (toàn diện) - Yonhap News",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "연합뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByNWR1ajByTnZ5NGlKeng5RW5aSFZCcnpteEJoc01CT2lJc2xfZkliOUNUSHZqbnNBenhCR1JERXpOUFB2UEFVbnBmamc0MVVNNGpwUUUwRzhaZnfSAWBBVV95cUxPcjR6V0hVcVZTZ1N4UV82bE1RWnViU0ZudEYyVVNmc0Npc0k3cEZETTJfbjh1ek55cXF2cU5ibTFyZ3E0NEtCcVRPZzJCQXVKaUpWWmNUTjlldkNtU1ZGbi0?oc=5",
-    "articles": [
-      {
-        "title": "Bốn sĩ quan quân đội Syria đóng tại Ả Rập Saudi thiệt mạng... “Cuộc tấn công của Houthi là nguyên nhân” (toàn diện) - Yonhap News",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByNWR1ajByTnZ5NGlKeng5RW5aSFZCcnpteEJoc01CT2lJc2xfZkliOUNUSHZqbnNBenhCR1JERXpOUFB2UEFVbnBmamc0MVVNNGpwUUUwRzhaZnfSAWBBVV95cUxPcjR6V0hVcVZTZ1N4UV82bE1RWnViU0ZudEYyVVNmc0Npc0k3cEZETTJfbjh1ek55cXF2cU5ibTFyZ3E0NEtCcVRPZzJCQXVKaUpWWmNUTjlldkNtU1ZGbi0?oc=5",
-        "publisher": "연합뉴스"
-      }
-    ],
-    "updatedAt": "04/12/2026 19:01 UTC",
-    "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
-    "publishedAtIso": "2026-12-03T14:57:51+00:00"
-  },
-  {
-    "id": "osint-2026120408-4",
-    "name": "4 sĩ quan quân đội Syria đồn trú tại Ả Rập Xê Út thiệt mạng...\"Nguyên nhân là do cuộc tấn công của Houthi\" (Tổng hợp) - ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): 4 sĩ quan quân đội Syria đồn trú tại Ả Rập Xê Út thiệt mạng...\"Nguyên nhân là do cuộc tấn công của Houthi\" (Tổng hợp) - Yonhap News",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "연합뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yNHpXSFVxVlNnU3hRXzZsTVFadWJTRm50RjJVU2ZzQ2lzSTdwRkRNMl9uOHV6TnlxcXZxTmJtMXJncTQ0S0JxVE9nMkJBdUppSlZaY1ROOWV2Q21TVkZuLdIBYEFVX3lxTE9yNHpXSFVxVlNnU3hRXzZsTVFadWJTRm50RjJVU2ZzQ2lzSTdwRkRNMl9uOHV6TnlxcXZxTmJtMXJncTQ0S0JxVE9nMkJBdUppSlZaY1ROOWV2Q21TVkZuLQ?oc=5",
-    "articles": [
-      {
-        "title": "4 sĩ quan quân đội Syria đồn trú tại Ả Rập Xê Út thiệt mạng...\"Nguyên nhân là do cuộc tấn công của Houthi\" (Tổng hợp) - Yonhap News",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yNHpXSFVxVlNnU3hRXzZsTVFadWJTRm50RjJVU2ZzQ2lzSTdwRkRNMl9uOHV6TnlxcXZxTmJtMXJncTQ0S0JxVE9nMkJBdUppSlZaY1ROOWV2Q21TVkZuLdIBYEFVX3lxTE9yNHpXSFVxVlNnU3hRXzZsTVFadWJTRm50RjJVU2ZzQ2lzSTdwRkRNMl9uOHV6TnlxcXZxTmJtMXJncTQ0S0JxVE9nMkJBdUppSlZaY1ROOWV2Q21TVkZuLQ?oc=5",
-        "publisher": "연합뉴스"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T14:57:51+00:00"
-  },
-  {
-    "id": "osint-2026120408-2",
-    "name": "Azerbaijan tiến hành các cuộc tập trận phòng không - Report.az",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (Report.az): Azerbaijan tiến hành các cuộc tập trận phòng không - Report.az",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Report.az",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFFQTJNRlgwbE0wTWh1UGRadm11VjUyM1JubWxUd0JGOG5nOGlFUk51UkZ4SGtkOXpKN3hPMGV2RjdQelhHREloTERURE9FUTBJc1U3aGV3bzRHRVluRG91TklSek1MSWpZQVg0ejc2Z2lsd2QwTURWNVMzQ0dtTmxEdVJSS1QzOE9MQjBWY0hGY3RSclg1WDlqZkVJeWxC?oc=5",
-    "articles": [
-      {
-        "title": "Azerbaijan tiến hành các cuộc tập trận phòng không - Report.az",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWFFQTJNRlgwbE0wTWh1UGRadm11VjUyM1JubWxUd0JGOG5nOGlFUk51UkZ4SGtkOXpKN3hPMGV2RjdQelhHREloTERURE9FUTBJc1U3aGV3bzRHRVluRG91TklSek1MSWpZQVg0ejc2Z2lsd2QwTURWNVMzQ0dtTmxEdVJSS1QzOE9MQjBWY0hGY3RSclg1WDlqZkVJeWxC?oc=5",
-        "publisher": "Report.az"
-      }
-    ],
-    "updatedAt": "04/12/2026 08:55 UTC",
-    "collectedAtIso": "2026-12-04T08:55:55.242476+00:00",
-    "publishedAtIso": "2026-12-03T14:49:30+00:00"
-  },
-  {
-    "id": "osint-2026120315-ap",
-    "name": "Theo hãng tin AP, 4 sĩ quan cấp cao của Syria, trong đó có Tư lệnh Hải quân Syria và Tham mưu trưởng của ông, đã thiệt m",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (新浪网): Theo hãng tin AP, 4 sĩ quan cấp cao của Syria, trong đó có Tư lệnh Hải quân Syria và Tham mưu trưởng của ông, đã thiệt mạng trong một vụ tấn công tên lửa của lực lượng Houthi vào căn cứ hải quân của Ả Rập Xê Út. Hai đại tá khác cũng nằm trong danh sách các nạn nhân, và một số người khác bị thương. Tuy nhiên, Bộ Quốc phòng Syria cho biết các sĩ quan hải quân cấp cao này đã thiệt mạng \"trong một cuộc tập trận quân sự chung\". Theo báo cáo, những người thiệt mạng - Sina.com",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "新浪网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rLXJzRmVSbUdrY0VHMzM4ODVyZWRIMXFHeFRhUjI4SlF6aEh5TC05eUE5YlR6ck9ZODg1UTY5d0I4TWxIZWJZZ0xGTDZsYlJRSTRieWxwVldrTHVBQ2pVRXN0RQ?oc=5",
-    "articles": [
-      {
-        "title": "Theo hãng tin AP, 4 sĩ quan cấp cao của Syria, trong đó có Tư lệnh Hải quân Syria và Tham mưu trưởng của ông, đã thiệt mạng trong một vụ tấn công tên lửa của lực lượng Houthi vào căn cứ hải quân của Ả Rập Xê Út. Hai đại tá khác cũng nằm trong danh sách các nạn nhân, và một số người khác bị thương. Tuy nhiên, Bộ Quốc phòng Syria cho biết các sĩ quan hải quân cấp cao này đã thiệt mạng \"trong một cuộc tập trận quân sự chung\". Theo báo cáo, những người thiệt mạng - Sina.com",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rLXJzRmVSbUdrY0VHMzM4ODVyZWRIMXFHeFRhUjI4SlF6aEh5TC05eUE5YlR6ck9ZODg1UTY5d0I4TWxIZWJZZ0xGTDZsYlJRSTRieWxwVldrTHVBQ2pVRXN0RQ?oc=5",
-        "publisher": "新浪网"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T14:32:00+00:00"
-  },
-  {
-    "id": "osint-2026120315-16",
-    "name": "Nhiều sĩ quan quân đội Syria thiệt mạng trong một cuộc tập trận ở Ả Rập Xê Út - Informat.ro",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Informat.ro): Nhiều sĩ quan quân đội Syria thiệt mạng trong một cuộc tập trận ở Ả Rập Xê Út - Informat.ro",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Informat.ro",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVA3T2pyTXUxUkpFc0RKQjJ3NmFCbjFNNGpzZ3JpWHd5Nk44NlZTMzdfWXh6SlpMc3NJNkFrM2xlcENwM0huTTFJX1BZQTBoaVRxcmExRDJKLXJjQ3I1VFVtMmZRc19vNVpPOEhuMG5MNHliNUxTUm9FNjZBX3FyS2tNM3JCZlNpOE5fLVJKZ0ZrSXl2SE92bDBRVWp1dHdwNXhGRmNXYmgxUjFEMkE?oc=5",
-    "articles": [
-      {
-        "title": "Nhiều sĩ quan quân đội Syria thiệt mạng trong một cuộc tập trận ở Ả Rập Xê Út - Informat.ro",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVA3T2pyTXUxUkpFc0RKQjJ3NmFCbjFNNGpzZ3JpWHd5Nk44NlZTMzdfWXh6SlpMc3NJNkFrM2xlcENwM0huTTFJX1BZQTBoaVRxcmExRDJKLXJjQ3I1VFVtMmZRc19vNVpPOEhuMG5MNHliNUxTUm9FNjZBX3FyS2tNM3JCZlNpOE5fLVJKZ0ZrSXl2SE92bDBRVWp1dHdwNXhGRmNXYmgxUjFEMkE?oc=5",
-        "publisher": "Informat.ro"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T14:27:28+00:00"
-  },
-  {
-    "id": "osint-2026120315-severalsyriansoldi",
-    "name": "Nhiều binh sĩ Syria thiệt mạng trong ‘cuộc tập trận’ ở Ả Rập Xê Út - Al Jazeera",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Al Jazeera): Nhiều binh sĩ Syria thiệt mạng trong ‘cuộc tập trận’ ở Ả Rập Xê Út - Al Jazeera",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Al Jazeera",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5",
-    "articles": [
-      {
-        "title": "Nhiều binh sĩ Syria thiệt mạng trong ‘cuộc tập trận’ ở Ả Rập Xê Út - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOek9VYk0wbGY0ZE9HWWFHZU53aU5jZlAxZmdaSEw4dWZ6WVdyZnpTZVA5NFppNE9nQTdmcGFNXy16LUxPQ2dac2FJcTdSVjk3RGs2eFRtM1A2bWM2M3pfM3BDZ1Jvb3B5UlZraUJUaW5VNVNSQTNfb1dzNW9VU19SRldTTV9oX3dSOWdCcmRYanhLTWZYUWoxVl8zdnpfWE5aYVJVY0twTUVJSnV20gGyAUFVX3lxTE56SWVUaVBVT3pRWlp4UUlPNVRZa3g3T2tTQnFxYnphTHVWZ05oYzM3VzRZeEo3Y1lKZU0xamswSmZPVGtJaXZPUDljTmhXbmdmZXRQa3hvRVU0YmJsb1g5UWh1NkFMWG5GRG5sUHE5Z28zQVNOQzVWT0xFenZkeVdxOWlUMGp2azNKQ2paLUpRQUgtenFfaXNSemZfa1hJOWlaU2V1eHNLODNhT3ZOdjk3b2c?oc=5",
-        "publisher": "Al Jazeera"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T13:57:07+00:00"
-  },
-  {
-    "id": "osint-2026120315-9",
-    "name": "Tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út – Truyền thông – https://saomos.news/",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (https://saomos.news/): Tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út – Truyền thông – https://saomos.news/",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "https://saomos.news/",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzZLOTFJMFI4Z1JOMlVrTE1DQmVROF9EVEtwOGJlVTN4OHZDSW9FdTQ0TTFaaUUwb0N2ZWFfNHNNenhnY05uUlRPVUk5QzRpZ0FKZ3FqUG0xS2pVa3F2RERkbzllNEJTaWRaWmhhWF9GYm1aa3pxeGgtWUduTENaemNPdklIV2l6bXVCZDMtUWRkUWZvM3NCbk5nS3pNOVQzQkpHY2Jadw?oc=5",
-    "articles": [
-      {
-        "title": "Tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út – Truyền thông – https://saomos.news/",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdzZLOTFJMFI4Z1JOMlVrTE1DQmVROF9EVEtwOGJlVTN4OHZDSW9FdTQ0TTFaaUUwb0N2ZWFfNHNNenhnY05uUlRPVUk5QzRpZ0FKZ3FqUG0xS2pVa3F2RERkbzllNEJTaWRaWmhhWF9GYm1aa3pxeGgtWUduTENaemNPdklIV2l6bXVCZDMtUWRkUWZvM3NCbk5nS3pNOVQzQkpHY2Jadw?oc=5",
-        "publisher": "https://saomos.news/"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T13:50:30+00:00"
-  },
-  {
-    "id": "osint-2026120315-11",
-    "name": "Tổng tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út - Vesti.az",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vesti.az): Tổng tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út - Vesti.az",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Vesti.az",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0t2YU9wcGhuZVJPNDVoblNCVC04dWpkdXlvbVZpcnZzcXNtUEY4THdHWmVOWHZhZmphM2MyYmRkdEVRYS1QaVo1eG53bzJCY3dVcFo2a1Z3dWVZQUQ1cVhwUFJ2SnBUSnE0VkZaTGVNU3RVM3JhRmZGeF94NGwyOFNSR2FSOXl3bVBZLUlNUlQzYWR2RXNydFZHdFhFcHdW?oc=5",
-    "articles": [
-      {
-        "title": "Tổng tư lệnh Hải quân Syria thiệt mạng trong cuộc tập trận ở Ả Rập Xê Út - Vesti.az",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0t2YU9wcGhuZVJPNDVoblNCVC04dWpkdXlvbVZpcnZzcXNtUEY4THdHWmVOWHZhZmphM2MyYmRkdEVRYS1QaVo1eG53bzJCY3dVcFo2a1Z3dWVZQUQ1cVhwUFJ2SnBUSnE0VkZaTGVNU3RVM3JhRmZGeF94NGwyOFNSR2FSOXl3bVBZLUlNUlQzYWR2RXNydFZHdFhFcHdW?oc=5",
-        "publisher": "Vesti.az"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T13:42:00+00:00"
-  },
-  {
-    "id": "osint-2026120315-10",
-    "name": "Estonia bắt đầu các cuộc tập trận quân sự bổ sung với lực lượng dự bị - CTV.by",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Estonia",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (CTV.by): Estonia bắt đầu các cuộc tập trận quân sự bổ sung với lực lượng dự bị - CTV.by",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "CTV.by",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSl9Yc3RBLUxORTV0V3A5VWN4Z3dZX2l6ck1xbDVxUnR1ei1Wa2tSY3lFQTdKOWNiNmMtQ2FXV0RlZlFKaVlqT3FTam9fRFhkN2FBakVSdno0Vm40X0RFYk5BeXU4NnN5aFQ3bHBnQnhCQTM0R29XbmlpQUJoNWNGUWhVRXlhUVJsbEZ2cUtuN0tzcmRRYmNxSQ?oc=5",
-    "articles": [
-      {
-        "title": "Estonia bắt đầu các cuộc tập trận quân sự bổ sung với lực lượng dự bị - CTV.by",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSl9Yc3RBLUxORTV0V3A5VWN4Z3dZX2l6ck1xbDVxUnR1ei1Wa2tSY3lFQTdKOWNiNmMtQ2FXV0RlZlFKaVlqT3FTam9fRFhkN2FBakVSdno0Vm40X0RFYk5BeXU4NnN5aFQ3bHBnQnhCQTM0R29XbmlpQUJoNWNGUWhVRXlhUVJsbEZ2cUtuN0tzcmRRYmNxSQ?oc=5",
-        "publisher": "CTV.by"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T13:37:00+00:00"
-  },
-  {
-    "id": "osint-2026120315-syrianofficerskill",
-    "name": "Các sĩ quan Syria thiệt mạng trong vụ tai nạn diễn ra trong cuộc tập trận của quân đội Ả Rập Xê Út giữa lúc căng thẳng v",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Times of Israel): Các sĩ quan Syria thiệt mạng trong vụ tai nạn diễn ra trong cuộc tập trận của quân đội Ả Rập Xê Út giữa lúc căng thẳng với lực lượng Houthi - The Times of Israel",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Times of Israel",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTFSTXItckhFOGpSU2pkMlQ2c0dSNFZ4Q2R3SEZBNEUzRkdDbktxRzVuWVRNc2pIM3JjSW5MUXRKMEdsNHd2UGx4LW44V2hvc1VZaFFqdUM2QXhmYnJ0Q0NLb0ZMbTNZcnQ5MUFzYTBweV9LX0V3SXRmV3dHaEdLQWcxWGNhSGs2akZQMHNEcVp4ODduS3RwaG1wR0dabDZkZjZfcjVzU1NPaGtlUjMzekJLUdIBuAFBVV95cUxPSmQyR3M4bjR3RkRlRXNnLWp0TUFDZkRGOW9OVGFUSnlqdGo5X1IycVpOZG5iU0RWTnV5OFNBZXZhYzQyR0lycWtRWjU2Vi1FUEljdmp5YjZvMXlGSzFpSGI3NjdXLXBCVkduUFhpTlJ3VVBsTGh4RDRTd0taeTU2TjlVVlI5Z3diTWpvZy1rSEFNeG9aYjZVaDlERE5mM3hYdmgtN3dtOTdpTWsxYXdSN1hMVC1wOVlR?oc=5",
-    "articles": [
-      {
-        "title": "Các sĩ quan Syria thiệt mạng trong vụ tai nạn diễn ra trong cuộc tập trận của quân đội Ả Rập Xê Út giữa lúc căng thẳng với lực lượng Houthi - The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTFSTXItckhFOGpSU2pkMlQ2c0dSNFZ4Q2R3SEZBNEUzRkdDbktxRzVuWVRNc2pIM3JjSW5MUXRKMEdsNHd2UGx4LW44V2hvc1VZaFFqdUM2QXhmYnJ0Q0NLb0ZMbTNZcnQ5MUFzYTBweV9LX0V3SXRmV3dHaEdLQWcxWGNhSGs2akZQMHNEcVp4ODduS3RwaG1wR0dabDZkZjZfcjVzU1NPaGtlUjMzekJLUdIBuAFBVV95cUxPSmQyR3M4bjR3RkRlRXNnLWp0TUFDZkRGOW9OVGFUSnlqdGo5X1IycVpOZG5iU0RWTnV5OFNBZXZhYzQyR0lycWtRWjU2Vi1FUEljdmp5YjZvMXlGSzFpSGI3NjdXLXBCVkduUFhpTlJ3VVBsTGh4RDRTd0taeTU2TjlVVlI5Z3diTWpvZy1rSEFNeG9aYjZVaDlERE5mM3hYdmgtN3dtOTdpTWsxYXdSN1hMVC1wOVlR?oc=5",
-        "publisher": "The Times of Israel"
-      }
-    ],
-    "updatedAt": "03/12/2026 15:02 UTC",
-    "collectedAtIso": "2026-12-03T15:02:15.582891+00:00",
-    "publishedAtIso": "2026-12-03T13:36:10+00:00"
-  },
-  {
-    "id": "osint-2026120419-10",
-    "name": "Tai nạn xảy ra trong cuộc tập trận quân sự tại doanh trại hải quân Saudi Arabia, khiến nhiều sĩ quan quân đội Syria đến ",
-    "dates": "Ghi nhận: 03/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ả Rập Xê Út",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (凤凰网): Tai nạn xảy ra trong cuộc tập trận quân sự tại doanh trại hải quân Saudi Arabia, khiến nhiều sĩ quan quân đội Syria đến thăm thiệt mạng - Ifeng.com",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "凤凰网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BQlBURUVhblhUQkFDci12VmhjUk5Zb3hQYmJrSC1nQ1ZIbERnUkNvNkJGWnRZVkg2ME1TeGdIMEtWRDdUcHpsdGJRTkM?oc=5",
-    "articles": [
-      {
-        "title": "Tai nạn xảy ra trong cuộc tập trận quân sự tại doanh trại hải quân Saudi Arabia, khiến nhiều sĩ quan quân đội Syria đến thăm thiệt mạng - Ifeng.com",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BQlBURUVhblhUQkFDci12VmhjUk5Zb3hQYmJrSC1nQ1ZIbERnUkNvNkJGWnRZVkg2ME1TeGdIMEtWRDdUcHpsdGJRTkM?oc=5",
-        "publisher": "凤凰网"
-      }
-    ],
-    "updatedAt": "04/12/2026 19:01 UTC",
-    "collectedAtIso": "2026-12-04T19:01:44.952869+00:00",
-    "publishedAtIso": "2026-12-03T13:29:56+00:00"
   }
 ]
