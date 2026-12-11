@@ -1,14 +1,343 @@
 [
   {
+    "id": "osint-2026121118-7",
+    "name": "Các cuộc tập trận quân sự sử dụng máy bay không người lái đang được tổ chức ở ba vùng Latgale - Gorod.lv: Daugavpils New",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Gorod.lv: Новости Даугавпилса): Các cuộc tập trận quân sự sử dụng máy bay không người lái đang được tổ chức ở ba vùng Latgale - Gorod.lv: Daugavpils News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Gorod.lv: Новости Даугавпилса",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFdpT24zNklobkhyazZIMUIxbjg4cUlSSlRmam9XdnphRHR3aW1oLWdFc0MwZ0N5dXphem1CM3dLRjU0UzFxNDYxeXlSMElkbWtab2IxY0ZfUEFJaEc4NkliZ01mMEF1Zl84cUlpb3YxMmdUZGdmQjV1V1FDUlFfcVc1WXVubXJBOVVFZGVKVkxMTHI5ZEZZWE9QYW1tMkNkYThmcjJHQ3o3VE1yb3VqdEFORkk?oc=5",
+    "articles": [
+      {
+        "title": "Các cuộc tập trận quân sự sử dụng máy bay không người lái đang được tổ chức ở ba vùng Latgale - Gorod.lv: Daugavpils News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFdpT24zNklobkhyazZIMUIxbjg4cUlSSlRmam9XdnphRHR3aW1oLWdFc0MwZ0N5dXphem1CM3dLRjU0UzFxNDYxeXlSMElkbWtab2IxY0ZfUEFJaEc4NkliZ01mMEF1Zl84cUlpb3YxMmdUZGdmQjV1V1FDUlFfcVc1WXVubXJBOVVFZGVKVkxMTHI5ZEZZWE9QYW1tMkNkYThmcjJHQ3o3VE1yb3VqdEFORkk?oc=5",
+        "publisher": "Gorod.lv: Новости Даугавпилса"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T15:30:00+00:00"
+  },
+  {
+    "id": "osint-2026121118-8",
+    "name": "Diễn tập quân sự đang diễn ra ở ba khu vực: Người dân được cảnh báo về việc di chuyển thiết bị và máy bay không người lá",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Grani.lv): Diễn tập quân sự đang diễn ra ở ba khu vực: Người dân được cảnh báo về việc di chuyển thiết bị và máy bay không người lái - Grani.lv",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Grani.lv",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS28zYjdXQzQ3eHhkel9rNHF6blVoblh5WGtMam9JLWw3WjloNHYzakhWTXh0bFBHbmZvazZIZHl2UTdsV2NyLWFiOGpIVzh6RzVObGNRMy14SEZvRWduYnEycEh3WWc4NzNucXVNcGpkRlkzZGJwLVJzZFJPSmlmb0xja2wwWElfckxZU1hPQkxOSGV1Vjd5WGpuTTA3ZGRvd21ZTG9Vck1zbWdxcVhkNTN1TGZwNktvMVZBM2RPdXk3NXNjdjVVSktKaGxOQVV6V05iMXRyQ3doNHVLUWhj?oc=5",
+    "articles": [
+      {
+        "title": "Diễn tập quân sự đang diễn ra ở ba khu vực: Người dân được cảnh báo về việc di chuyển thiết bị và máy bay không người lái - Grani.lv",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS28zYjdXQzQ3eHhkel9rNHF6blVoblh5WGtMam9JLWw3WjloNHYzakhWTXh0bFBHbmZvazZIZHl2UTdsV2NyLWFiOGpIVzh6RzVObGNRMy14SEZvRWduYnEycEh3WWc4NzNucXVNcGpkRlkzZGJwLVJzZFJPSmlmb0xja2wwWElfckxZU1hPQkxOSGV1Vjd5WGpuTTA3ZGRvd21ZTG9Vck1zbWdxcVhkNTN1TGZwNktvMVZBM2RPdXk3NXNjdjVVSktKaGxOQVV6V05iMXRyQ3doNHVLUWhj?oc=5",
+        "publisher": "Grani.lv"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T13:52:21+00:00"
+  },
+  {
+    "id": "osint-2026121118-10",
+    "name": "Cảnh báo điều hướng! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - Mạng tin tức Bắc Kinh",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Biển Hoàng Hải",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Tác chiến mạng",
+    "domainLabel": "Tác chiến mạng (Cyber)",
+    "purpose": "Tin tức tự động dịch & cập nhật (京报网): Cảnh báo điều hướng! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - Mạng tin tức Bắc Kinh",
+    "drills": [
+      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "京报网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtM3BJZVdGLVNYNUlpcUVxalNuOGtaRTl4bEpDOUk5NjJObVJUbTdRMWF4bmVBNVFnQlNKOFFaMDJ4TExOLU9WbHhPTnZ4ZkdvejVnTjRiSzlwLUtuTHc?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh báo điều hướng! Cuộc tập trận quân sự được tổ chức ở các khu vực của Hoàng Hải - Mạng tin tức Bắc Kinh",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtM3BJZVdGLVNYNUlpcUVxalNuOGtaRTl4bEpDOUk5NjJObVJUbTdRMWF4bmVBNVFnQlNKOFFaMDJ4TExOLU9WbHhPTnZ4ZkdvejVnTjRiSzlwLUtuTHc?oc=5",
+        "publisher": "京报网"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T13:44:47+00:00"
+  },
+  {
+    "id": "osint-2026121118-9",
+    "name": "Cảnh báo điều hướng: Các cuộc tập trận quân sự được tổ chức ở các vùng của Hoàng Hải - Jiemian.com",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Biển Hoàng Hải",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Jiemian.com): Cảnh báo điều hướng: Các cuộc tập trận quân sự được tổ chức ở các vùng của Hoàng Hải - Jiemian.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Jiemian.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QazY2U2VEdEd1STNaSmVFYW1ZOF9rQjdwSWc3c01JZXJ3LVo5N3E5VTdlc0lzdGJycWhtWS00QnNRT0FWU0VBVlB2THQyeG1SeHNTVEFFdlE?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh báo điều hướng: Các cuộc tập trận quân sự được tổ chức ở các vùng của Hoàng Hải - Jiemian.com",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QazY2U2VEdEd1STNaSmVFYW1ZOF9rQjdwSWc3c01JZXJ3LVo5N3E5VTdlc0lzdGJycWhtWS00QnNRT0FWU0VBVlB2THQyeG1SeHNTVEFFdlE?oc=5",
+        "publisher": "Jiemian.com"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T13:38:08+00:00"
+  },
+  {
+    "id": "osint-2026121118-12",
+    "name": "Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (防衛省): Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "防衛省",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aFU0TzRRVWJDaUxhZHRWVVVYZjZMMWp1eGNBUDZnRFo0aEFpaG1PdkxnMGpfWllTeEFNenNZSFRydjFlT3UtOTh1endRSnZrMmhBMmVPVDl2eDVheE9CNW93?oc=5",
+    "articles": [
+      {
+        "title": "Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aFU0TzRRVWJDaUxhZHRWVVVYZjZMMWp1eGNBUDZnRFo0aEFpaG1PdkxnMGpfWllTeEFNenNZSFRydjFlT3UtOTh1endRSnZrMmhBMmVPVDl2eDVheE9CNW93?oc=5",
+        "publisher": "防衛省"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T11:38:25+00:00"
+  },
+  {
+    "id": "osint-2026121118-6",
+    "name": "Các cuộc tập trận quân sự sẽ được tổ chức ở miền bắc Israel với sự tham gia của Hải quân và Không quân - NEWSru.co.il - ",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Israel",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (NEWSru.co.il): Các cuộc tập trận quân sự sẽ được tổ chức ở miền bắc Israel với sự tham gia của Hải quân và Không quân - NEWSru.co.il - NEWSru.co.il",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "NEWSru.co.il",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSS1iZDBVN3Y3WTFrUk9lSHU3WDhrMEMxbFlTbW9Qc2lkTmI1UDQzaWVISFR0Y1B3TC16djI1Qk9YT1d0WENTVEZlN3JSNkxNdkVIbVFDODktQWdkeWpFcDRzc9IBakFVX3lxTE54el9Da3BXNHI3Wlhnd1p2WVIzV09GNkozNjZ6QzJEUjU0QmFkMHNIWnVWamFNZkN0RkhSWVJNNHFYMUFvUklzZGNERWFqNkRSNTNKT09jQzRmRnUxTWViWlZ6Nk90ZDItN0E?oc=5",
+    "articles": [
+      {
+        "title": "Các cuộc tập trận quân sự sẽ được tổ chức ở miền bắc Israel với sự tham gia của Hải quân và Không quân - NEWSru.co.il - NEWSru.co.il",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oSS1iZDBVN3Y3WTFrUk9lSHU3WDhrMEMxbFlTbW9Qc2lkTmI1UDQzaWVISFR0Y1B3TC16djI1Qk9YT1d0WENTVEZlN3JSNkxNdkVIbVFDODktQWdkeWpFcDRzc9IBakFVX3lxTE54el9Da3BXNHI3Wlhnd1p2WVIzV09GNkozNjZ6QzJEUjU0QmFkMHNIWnVWamFNZkN0RkhSWVJNNHFYMUFvUklzZGNERWFqNkRSNTNKT09jQzRmRnUxTWViWlZ6Nk90ZDItN0E?oc=5",
+        "publisher": "NEWSru.co.il"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T10:44:29+00:00"
+  },
+  {
+    "id": "osint-2026121118-qunkhu2giaonhi",
+    "name": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Báo Quân đội nhân dân",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Báo Quân đội nhân dân): Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Báo Quân đội nhân dân",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Báo Quân đội nhân dân",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLUp1cmx2dEpYeG81SUJ0U0tZUDFwZDhvRzBRZnBka2pfQkk5R0ZfMHhLX3ZYMnJZdFVUeVl0TFQ4WTlIQVhrNWx5NWExRXlzanRVZkxWbFNLcjZEaEdNVEFXamV3VUdQa2Nxb1drZFUweU5KUWp5Y0Zzc1VPVEVobjUyRGwwUU9SaVBDVXVzMm9KRHNjS3FGUko0SU5TbmpzYmhxYVdkaGxUN2lKdV95YzFJTlpYTUd5b1JRaDZOT28zN2VBS3pR?oc=5",
+    "articles": [
+      {
+        "title": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Báo Quân đội nhân dân",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLUp1cmx2dEpYeG81SUJ0U0tZUDFwZDhvRzBRZnBka2pfQkk5R0ZfMHhLX3ZYMnJZdFVUeVl0TFQ4WTlIQVhrNWx5NWExRXlzanRVZkxWbFNLcjZEaEdNVEFXamV3VUdQa2Nxb1drZFUweU5KUWp5Y0Zzc1VPVEVobjUyRGwwUU9SaVBDVXVzMm9KRHNjS3FGUko0SU5TbmpzYmhxYVdkaGxUN2lKdV95YzFJTlpYTUd5b1JRaDZOT28zN2VBS3pR?oc=5",
+        "publisher": "Báo Quân đội nhân dân"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T10:04:23+00:00"
+  },
+  {
+    "id": "osint-2026121118-qunkhu2giaonhi",
+    "name": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Vietnam.vn",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZyT0RtQXZhWEJUeFl2c2xVOEh2N29BVWhxR3ZENHFvUFhfQTNNbTVMdnFXZ19IbzN0aDVkWk5ZempfYkE2TFRVYjlRLWxFSDFfTFVjMWZnd1VBNUN5bF9uQS1ELVVZVUhOZEpjOEd6UnEyXy16VHpMcFBhUTNDeTVYOG1XWFNjQU1xNktHMUQ0Z1dadk5pRGhjNGc?oc=5",
+    "articles": [
+      {
+        "title": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZyT0RtQXZhWEJUeFl2c2xVOEh2N29BVWhxR3ZENHFvUFhfQTNNbTVMdnFXZ19IbzN0aDVkWk5ZempfYkE2TFRVYjlRLWxFSDFfTFVjMWZnd1VBNUN5bF9uQS1ELVVZVUhOZEpjOEd6UnEyXy16VHpMcFBhUTNDeTVYOG1XWFNjQU1xNktHMUQ0Z1dadk5pRGhjNGc?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T08:24:12+00:00"
+  },
+  {
+    "id": "osint-2026121118-qunkhu2giaonhi",
+    "name": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - dangcongsan.vn",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (dangcongsan.vn): Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - dangcongsan.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "dangcongsan.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHpOX3ZPaFhPcjhvMGd0WkJHVGd0b0dKMl9ZQzJvRHhldmotY1QwNHc0SHo5SVJkY29TR05XU2Qtc3dhY01KUGI4ZlRmSEd0RGVpSF9QbGpyVzV1ZHRDa0NvNGhtN2VGOFhWdXdMTnR0RjRSenk4RHpiQzJZU3BlR1o1Wl91emkwNkdGTG4xbzk0X2JHQk5Hd2piNklhUHNwU25tUGRFTUh5U1g2NmU5M240ZTVEQXlXbDR6LXNwREs3Sjdz?oc=5",
+    "articles": [
+      {
+        "title": "Quân khu 2 giao nhiệm vụ diễn tập khu vực phòng thủ tỉnh Lào Cai năm 2027 - dangcongsan.vn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHpOX3ZPaFhPcjhvMGd0WkJHVGd0b0dKMl9ZQzJvRHhldmotY1QwNHc0SHo5SVJkY29TR05XU2Qtc3dhY01KUGI4ZlRmSEd0RGVpSF9QbGpyVzV1ZHRDa0NvNGhtN2VGOFhWdXdMTnR0RjRSenk4RHpiQzJZU3BlR1o1Wl91emkwNkdGTG4xbzk0X2JHQk5Hd2piNklhUHNwU25tUGRFTUh5U1g2NmU5M240ZTVEQXlXbDR6LXNwREs3Sjdz?oc=5",
+        "publisher": "dangcongsan.vn"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T07:38:18+00:00"
+  },
+  {
+    "id": "osint-2026121118-gsdfofficerwhodie",
+    "name": "Sĩ quan GSDF chết trong 'huấn luyện riêng' có thể đã bị đánh khi bị khống chế - The Japan Times",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Sĩ quan GSDF chết trong 'huấn luyện riêng' có thể đã bị đánh khi bị khống chế - The Japan Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDBlMWl1a0M3U0JPbC1OSG01SlM3MGViS1VUeUZsMUo5MWQtc2haUWVBcDBqNVVHZ1BuY0dFNTdvbU5TT3V2ZGpvcmRKY19OdHVDSTV1WkVldEdUMi1PWEk0eEpncDkxVjdpRnJaR19SR2I3bzlJajVPczVWSmVGWGNWQzIyQQ?oc=5",
+    "articles": [
+      {
+        "title": "Sĩ quan GSDF chết trong 'huấn luyện riêng' có thể đã bị đánh khi bị khống chế - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDBlMWl1a0M3U0JPbC1OSG01SlM3MGViS1VUeUZsMUo5MWQtc2haUWVBcDBqNVVHZ1BuY0dFNTdvbU5TT3V2ZGpvcmRKY19OdHVDSTV1WkVldEdUMi1PWEk0eEpncDkxVjdpRnJaR19SR2I3bzlJajVPczVWSmVGWGNWQzIyQQ?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T05:54:00+00:00"
+  },
+  {
+    "id": "osint-2026121118-11",
+    "name": "Chú ý ăn sáng丨Cục An toàn Hàng hải Nhật Chiếu đưa ra cảnh báo điều hướng! Diễn tập quân sự cấm vào - ifeng.com",
+    "dates": "Ghi nhận: 11/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (凤凰网): Chú ý ăn sáng丨Cục An toàn Hàng hải Nhật Chiếu đưa ra cảnh báo điều hướng! Diễn tập quân sự cấm vào - ifeng.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZcGFCTExhNTk3T19WdmZKQnA2S0trZnlrSnhsbUduYzUwYWw3UFJEeWZ3ZV9LN0dsdWp0UW9reEludVNlMHRmRmNTbk8?oc=5",
+    "articles": [
+      {
+        "title": "Chú ý ăn sáng丨Cục An toàn Hàng hải Nhật Chiếu đưa ra cảnh báo điều hướng! Diễn tập quân sự cấm vào - ifeng.com",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZcGFCTExhNTk3T19WdmZKQnA2S0trZnlrSnhsbUduYzUwYWw3UFJEeWZ3ZV9LN0dsdWp0UW9reEludVNlMHRmRmNTbk8?oc=5",
+        "publisher": "凤凰网"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-11T00:30:15+00:00"
+  },
+  {
     "id": "osint-2026121101-6",
-    "name": "Tin tức buổi sáng 丨 Cục Hàng hải Nhật Chiếu phát đi cảnh báo hàng hải! Tập trận quân sự, cấm đi vào - ThePaper.cn",
+    "name": "Tập trận quân sự, cấm đi vào - ThePaper.cn",
     "dates": "Ghi nhận: 10/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (ThePaper.cn): Tin tức buổi sáng 丨 Cục Hàng hải Nhật Chiếu phát đi cảnh báo hàng hải! Tập trận quân sự, cấm đi vào - ThePaper.cn",
+    "purpose": "Tin tức tự động dịch & cập nhật (ThePaper.cn): Tập trận quân sự, cấm đi vào - ThePaper.cn",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -20,7 +349,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84UmN1b0dhcFgzVkVKRmVMMXNkeS1IMWlwUDQxbHV6QW1fMWpKQWM2bnlqT2ZmRlE0dU5rbks1Rmh6RHVieXA5X0dLcHFiY3VvUGJGcWJnVUxURTVhTlR0aw?oc=5",
     "articles": [
       {
-        "title": "Tin tức buổi sáng 丨 Cục Hàng hải Nhật Chiếu phát đi cảnh báo hàng hải! Tập trận quân sự, cấm đi vào - ThePaper.cn",
+        "title": "Tập trận quân sự, cấm đi vào - ThePaper.cn",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84UmN1b0dhcFgzVkVKRmVMMXNkeS1IMWlwUDQxbHV6QW1fMWpKQWM2bnlqT2ZmRlE0dU5rbks1Rmh6RHVieXA5X0dLcHFiY3VvUGJGcWJnVUxURTVhTlR0aw?oc=5",
         "publisher": "ThePaper.cn"
       }
@@ -60,6 +389,66 @@
     "publishedAtIso": "2026-12-10T22:51:15+00:00"
   },
   {
+    "id": "osint-2026121118-contractsfordec1",
+    "name": "Hợp đồng cho ngày 10 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 10/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Hợp đồng cho ngày 10 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkFOUTlBN0pNMm9MeE02MUxTdnVTTERLYmctVU4tOHMtV2tjdi13aFBOUGMwb0lxTFdxS09TNXBIQTNETGJiYjV2Z2lqQ0Jvc3p1R0JHa29TeERjYnlJVlFFQ0xDMlh0SXlvY2R0dUJqcExkZEZFV2FqTHdYSEQ2Q1RzcWFqWnJkajNZS3QwYw?oc=5",
+    "articles": [
+      {
+        "title": "Hợp đồng cho ngày 10 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkFOUTlBN0pNMm9MeE02MUxTdnVTTERLYmctVU4tOHMtV2tjdi13aFBOUGMwb0lxTFdxS09TNXBIQTNETGJiYjV2Z2lqQ0Jvc3p1R0JHa29TeERjYnlJVlFFQ0xDMlh0SXlvY2R0dUJqcExkZEZFV2FqTHdYSEQ2Q1RzcWFqWnJkajNZS3QwYw?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-10T22:37:56+00:00"
+  },
+  {
+    "id": "osint-2026121118-14",
+    "name": "\"Áo thông qua việc gia hạn nghĩa vụ quân sự thêm 3 tháng để chuẩn bị cho chiến tranh\"--Bộ trưởng Bộ Quốc phòng - Newsis",
+    "dates": "Ghi nhận: 10/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (뉴시스): \"Áo thông qua việc gia hạn nghĩa vụ quân sự thêm 3 tháng để chuẩn bị cho chiến tranh\"--Bộ trưởng Bộ Quốc phòng - Newsis",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "뉴시스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MdFFsRnppRFYwOF9Nak1GckxUYm1mbTF5blRVZUJ2aTlpOEpZRGZsbENXNWw0SncxaFBaOFpXaE1sLXhGcTM3VXFsanNqT1YxcWg2dlJDbWk0b2U5VFVBdNIBeEFVX3lxTE9pdUctU2JUV1ZPNWhDV0F5NnZVcHhhaEozTS1xUFJJVm5VbEMtQm9oaTkybHFFcTFCVHpVR2UtWVdVSW9RaGFaUk16Nnl2aXptcEJIZ29yYXhMeTRDU29JRVRuUEVNUXJaQlJMay15ZDBTeUF5UVJ1YQ?oc=5",
+    "articles": [
+      {
+        "title": "\"Áo thông qua việc gia hạn nghĩa vụ quân sự thêm 3 tháng để chuẩn bị cho chiến tranh\"--Bộ trưởng Bộ Quốc phòng - Newsis",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MdFFsRnppRFYwOF9Nak1GckxUYm1mbTF5blRVZUJ2aTlpOEpZRGZsbENXNWw0SncxaFBaOFpXaE1sLXhGcTM3VXFsanNqT1YxcWg2dlJDbWk0b2U5VFVBdNIBeEFVX3lxTE9pdUctU2JUV1ZPNWhDV0F5NnZVcHhhaEozTS1xUFJJVm5VbEMtQm9oaTkybHFFcTFCVHpVR2UtWVdVSW9RaGFaUk16Nnl2aXptcEJIZ29yYXhMeTRDU29JRVRuUEVNUXJaQlJMay15ZDBTeUF5UVJ1YQ?oc=5",
+        "publisher": "뉴시스"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-10T22:18:47+00:00"
+  },
+  {
     "id": "osint-2026121101-7",
     "name": "Kim Jong-un: Hàn Quốc thúc đẩy việc sở hữu tàu ngầm hạt nhân, các cuộc tập trận quân sự làm trầm trọng thêm tình hình...",
     "dates": "Ghi nhận: 10/12/2026",
@@ -88,6 +477,36 @@
     "updatedAt": "11/12/2026 01:31 UTC",
     "collectedAtIso": "2026-12-11T01:31:00.112199+00:00",
     "publishedAtIso": "2026-12-10T19:59:01+00:00"
+  },
+  {
+    "id": "osint-2026121118-wwesurvivorseries",
+    "name": "WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+    "dates": "Ghi nhận: 10/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "TicketNews",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+    "articles": [
+      {
+        "title": "WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+        "publisher": "TicketNews"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-10T19:13:30+00:00"
   },
   {
     "id": "osint-2026121101-japaneseofficerdie",
@@ -270,6 +689,36 @@
     "publishedAtIso": "2026-12-10T06:25:18+00:00"
   },
   {
+    "id": "osint-2026121118-16",
+    "name": "Đáp lại lệnh cấm của Lầu Năm Góc... Bắt đầu tách chuỗi cung ứng pin Mỹ-Trung - Yonhap News",
+    "dates": "Ghi nhận: 10/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): Đáp lại lệnh cấm của Lầu Năm Góc... Bắt đầu tách chuỗi cung ứng pin Mỹ-Trung - Yonhap News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "연합뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YV3Z5MTltRFpNQlRqc0lidHM0LWRNb19VQTVtTENCNGdrcV82cW5LY1F2Y0d4ZTBkRlZVSE8wYldUTm8xQ0ZTSG13VHNidUx2WTFYQ2tnYzBaQnPSAWBBVV95cUxONXVMX0hpWl9nLWw0VG5kUFMxTXdTbElKS0FhbXJLNHFHS0NpV21NbFEzWWdkUjVEbHdweEw0RXlUMkp5aDd3UU54Q0Q3ZnFTUDh5alZUOXBVLWNlalZfZ0U?oc=5",
+    "articles": [
+      {
+        "title": "Đáp lại lệnh cấm của Lầu Năm Góc... Bắt đầu tách chuỗi cung ứng pin Mỹ-Trung - Yonhap News",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YV3Z5MTltRFpNQlRqc0lidHM0LWRNb19VQTVtTENCNGdrcV82cW5LY1F2Y0d4ZTBkRlZVSE8wYldUTm8xQ0ZTSG13VHNidUx2WTFYQ2tnYzBaQnPSAWBBVV95cUxONXVMX0hpWl9nLWw0VG5kUFMxTXdTbElKS0FhbXJLNHFHS0NpV21NbFEzWWdkUjVEbHdweEw0RXlUMkp5aDd3UU54Q0Q3ZnFTUDh5alZUOXBVLWNlalZfZ0U?oc=5",
+        "publisher": "연합뉴스"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-10T06:17:06+00:00"
+  },
+  {
     "id": "osint-2026121101-tuitrqunkhur",
     "name": "Tuổi trẻ Quân khu rèn chí, luyện tài trên thao trường - Quân Khu 7 Online",
     "dates": "Ghi nhận: 10/12/2026",
@@ -285,7 +734,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Quân Khu 7 Online",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalN3dTVlejE2aVJqLVZwbk53MWEzNFdBMjhlN1FKZjZaRUVEVUZDczlJREZzbUh1SVVlbjZYNWNaTnJlbHVXc2JZU0FUWVNDaEFBZjlOanY3NHhYa0RRc1JJZktHU1JFTk1wbGZJc2ZxT2gwN3Z6LUxTd1JRdm0xbkotN1RFRVNZM1JscjhwODFqMTlNN054Y18talJVNVNWWWRR?oc=5",
     "articles": [
@@ -420,6 +869,36 @@
     "publishedAtIso": "2026-12-10T02:27:32+00:00"
   },
   {
+    "id": "osint-2026121118-qunkhu5snsng",
+    "name": "Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
+    "dates": "Ghi nhận: 10/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Báo điện tử Quân khu 5): Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Báo điện tử Quân khu 5",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlVPdjBWbEl0Um1FUTV5eFlicER5ekNuUV9aTzctcnFtS0RCVkh3cFJ1VktYYnBhcFFKczFzcFoxLW5qNUJaMGJidGstdmk1UDRzNnNaX3E0UHRHU0QwNk1wbXdOcGlqTHkzTWNFeENFSFVPUENZWWRkaDVudHlBZERGZnJvdnpXV0F4RFlhTS15cDJ2?oc=5",
+    "articles": [
+      {
+        "title": "Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlVPdjBWbEl0Um1FUTV5eFlicER5ekNuUV9aTzctcnFtS0RCVkh3cFJ1VktYYnBhcFFKczFzcFoxLW5qNUJaMGJidGstdmk1UDRzNnNaX3E0UHRHU0QwNk1wbXdOcGlqTHkzTWNFeENFSFVPUENZWWRkaDVudHlBZERGZnJvdnpXV0F4RFlhTS15cDJ2?oc=5",
+        "publisher": "Báo điện tử Quân khu 5"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-10T01:49:09+00:00"
+  },
+  {
     "id": "osint-2026121007-wargamesatlantic",
     "name": "Wargames Atlantic – Mở hộp mô hình các nhà sư chiến binh - YouTube",
     "dates": "Ghi nhận: 10/12/2026",
@@ -525,7 +1004,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Báo điện tử Quân khu 5",
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEE4Y0FTV2ljRExSd2FuUUQtbXJmSVBxdFZNUWtzdHlpcWZobDRReGRHVzJwSW9SLXY0aHp3SXZTUzlOckI1d1hWcGdhcjhTOHh2UW1qbmI0amVONHhFTVFLQUlJRzBoNVNNYzhfaVREbXlBdDdMbUlFZmZqUkxHMQ?oc=5",
     "articles": [
@@ -690,6 +1169,36 @@
     "publishedAtIso": "2026-12-09T18:56:00+00:00"
   },
   {
+    "id": "osint-2026121118-bullyrayspeculates",
+    "name": "Bully Ray suy đoán ngôi sao WWE đang ở 'Chế độ thiết lập lại' sau WarGames Series Survivor - Yahoo Sports",
+    "dates": "Ghi nhận: 09/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Yahoo Sports): Bully Ray suy đoán ngôi sao WWE đang ở 'Chế độ thiết lập lại' sau WarGames Series Survivor - Yahoo Sports",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Yahoo Sports",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1FIblRUd24wME5lUWhJZFpueG9GcGJWSmxPWjdULVNXMEhfdFlDQ2lXNWNmOVJ2OXV3cEpJa2x3MXZKeVpSaXhVV3daLUlfWTg3ekFYYXBzUDJzXzJ4QUVzRzRXYThsSlRwMFhIQ1NvcUZZTnRtQUpzT1RRYmJ6UEQtZE5QMjc1VUhubnhCZ2EzQQ?oc=5",
+    "articles": [
+      {
+        "title": "Bully Ray suy đoán ngôi sao WWE đang ở 'Chế độ thiết lập lại' sau WarGames Series Survivor - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1FIblRUd24wME5lUWhJZFpueG9GcGJWSmxPWjdULVNXMEhfdFlDQ2lXNWNmOVJ2OXV3cEpJa2x3MXZKeVpSaXhVV3daLUlfWTg3ekFYYXBzUDJzXzJ4QUVzRzRXYThsSlRwMFhIQ1NvcUZZTnRtQUpzT1RRYmJ6UEQtZE5QMjc1VUhubnhCZ2EzQQ?oc=5",
+        "publisher": "Yahoo Sports"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-09T17:30:00+00:00"
+  },
+  {
     "id": "osint-2026121007-qungninhtrinkha",
     "name": "Quảng Ninh triển khai đồng bộ, toàn diện công tác quốc phòng, quân sự địa phương - Vietnam.vn",
     "dates": "Ghi nhận: 09/12/2026",
@@ -748,6 +1257,36 @@
     "updatedAt": "09/12/2026 17:52 UTC",
     "collectedAtIso": "2026-12-09T17:52:59.993339+00:00",
     "publishedAtIso": "2026-12-09T11:22:20+00:00"
+  },
+  {
+    "id": "osint-2026121118-15",
+    "name": "Kang Geum-sil: “Việc giảm hoặc đình chỉ các cuộc tập trận chung Hàn-Mỹ là có thể… Vũ khí hạt nhân của Triều Tiên là phươ",
+    "dates": "Ghi nhận: 09/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Triều Tiên",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (동아일보): Kang Geum-sil: “Việc giảm hoặc đình chỉ các cuộc tập trận chung Hàn-Mỹ là có thể… Vũ khí hạt nhân của Triều Tiên là phương tiện sinh tồn của chế độ” - Dong-A Ilbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "동아일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tVUtZSERXMHoyNXo0SllVbUJmMUpkbmtJY3pFaEhSSnNHOWJ5Mmc2VzFhbXZGbWkwVzNTaDZYUGp6c0tlckZoMEZmSnhGMndXRDR3d2Nxb3pocS1MMEJZY2I0dU5fTU5aM1FPd1JaVHpCc0lDTVRr0gFmQVVfeXFMTTZaM293Z1VvbWExNzVjYUxZSVA5TlpJQVBOYUlETE9NRS1lakR5NGFxOFJmSy1lb3dYcGFCNUF0aU1yVWRWV2pJTjNJTjVSNGducDNuM2FaUXp6S25yb0YwakJXRGF3?oc=5",
+    "articles": [
+      {
+        "title": "Kang Geum-sil: “Việc giảm hoặc đình chỉ các cuộc tập trận chung Hàn-Mỹ là có thể… Vũ khí hạt nhân của Triều Tiên là phương tiện sinh tồn của chế độ” - Dong-A Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tVUtZSERXMHoyNXo0SllVbUJmMUpkbmtJY3pFaEhSSnNHOWJ5Mmc2VzFhbXZGbWkwVzNTaDZYUGp6c0tlckZoMEZmSnhGMndXRDR3d2Nxb3pocS1MMEJZY2I0dU5fTU5aM1FPd1JaVHpCc0lDTVRr0gFmQVVfeXFMTTZaM293Z1VvbWExNzVjYUxZSVA5TlpJQVBOYUlETE9NRS1lakR5NGFxOFJmSy1lb3dYcGFCNUF0aU1yVWRWV2pJTjNJTjVSNGducDNuM2FaUXp6S25yb0YwakJXRGF3?oc=5",
+        "publisher": "동아일보"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-09T11:06:00+00:00"
   },
   {
     "id": "osint-2026121007-6",
@@ -928,6 +1467,36 @@
     "updatedAt": "09/12/2026 17:52 UTC",
     "collectedAtIso": "2026-12-09T17:52:59.993339+00:00",
     "publishedAtIso": "2026-12-09T08:13:03+00:00"
+  },
+  {
+    "id": "osint-2026121118-17",
+    "name": "Hàn Quốc-ASEAN mở rộng hợp tác quốc phòng và công nghiệp quốc phòng... Nỗ lực chung vì hòa bình và ổn định trong khu vực",
+    "dates": "Ghi nhận: 09/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Hàn Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (신아일보): Hàn Quốc-ASEAN mở rộng hợp tác quốc phòng và công nghiệp quốc phòng... Nỗ lực chung vì hòa bình và ổn định trong khu vực - Shina Ilbo",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "신아일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CQkZHdEFtRmhfUGpnQlIxVF94aTZlV20wYkJWNExmVXkxbFdqYXk3dnlEeE9DcVJTeGJhRHUxVlNPeGJfbmhoYnhzY3FOWDFzVmIwUHFqNEd4VHZQeGs2b2lSRVlvUGdSNlhzYXQwSWk?oc=5",
+    "articles": [
+      {
+        "title": "Hàn Quốc-ASEAN mở rộng hợp tác quốc phòng và công nghiệp quốc phòng... Nỗ lực chung vì hòa bình và ổn định trong khu vực - Shina Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CQkZHdEFtRmhfUGpnQlIxVF94aTZlV20wYkJWNExmVXkxbFdqYXk3dnlEeE9DcVJTeGJhRHUxVlNPeGJfbmhoYnhzY3FOWDFzVmIwUHFqNEd4VHZQeGs2b2lSRVlvUGdSNlhzYXQwSWk?oc=5",
+        "publisher": "신아일보"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-09T07:30:21+00:00"
   },
   {
     "id": "osint-2026120917-2026",
@@ -1200,6 +1769,36 @@
     "publishedAtIso": "2026-12-09T00:54:00+00:00"
   },
   {
+    "id": "osint-2026121118-13",
+    "name": "Cảnh sát tỉnh Yamaguchi và Lực lượng phòng vệ mặt đất tiến hành huấn luyện chung đề phòng \"điều động an ninh\" Xác nhận h",
+    "dates": "Ghi nhận: 09/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TVer): Cảnh sát tỉnh Yamaguchi và Lực lượng phòng vệ mặt đất tiến hành huấn luyện chung đề phòng \"điều động an ninh\" Xác nhận hợp tác chuẩn bị khủng bố quy mô lớn hoặc đổ bộ của các nhóm vũ trang - TVer",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "TVer",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XUXhmZEtuV09ka1gxSE10MjZHalVKUUNWQkVoQ2hhUERZV2VPV0JnRGM2cnNXekpaNlUtQUFwZ1g1VGdKR0c3dkhtdw?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh sát tỉnh Yamaguchi và Lực lượng phòng vệ mặt đất tiến hành huấn luyện chung đề phòng \"điều động an ninh\" Xác nhận hợp tác chuẩn bị khủng bố quy mô lớn hoặc đổ bộ của các nhóm vũ trang - TVer",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XUXhmZEtuV09ka1gxSE10MjZHalVKUUNWQkVoQ2hhUERZV2VPV0JnRGM2cnNXekpaNlUtQUFwZ1g1VGdKR0c3dkhtdw?oc=5",
+        "publisher": "TVer"
+      }
+    ],
+    "updatedAt": "11/12/2026 18:05 UTC",
+    "collectedAtIso": "2026-12-11T18:05:04.211631+00:00",
+    "publishedAtIso": "2026-12-09T00:35:11+00:00"
+  },
+  {
     "id": "osint-2026120903-unexpertvoicescon",
     "name": "Chuyên gia LHQ lên tiếng lo ngại việc luận tội Chánh án Hàn Quốc đe dọa sự độc lập tư pháp - The Korea Herald",
     "dates": "Ghi nhận: 09/12/2026",
@@ -1318,1084 +1917,5 @@
     "updatedAt": "09/12/2026 03:45 UTC",
     "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
     "publishedAtIso": "2026-12-08T21:00:00+00:00"
-  },
-  {
-    "id": "osint-2026120903-oldmilitaryexercis",
-    "name": "Video diễn tập quân sự cũ được chia sẻ với tuyên bố sai sự thật cho thấy Iran tấn công tàu Mỹ - Sự thật đầy đủ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Iran",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Full Fact): Video diễn tập quân sự cũ được chia sẻ với tuyên bố sai sự thật cho thấy Iran tấn công tàu Mỹ - Sự thật đầy đủ",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Full Fact",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGFRNU9ldU1rOHhnaEt5aFp6dUJUbTVWSVJPRGZ3Q2Vhc3lYOEtCT3dMVk9JODQ4SXlQWkh6U2JzLXFyekVWM203dzVYb0czQ055Zll1Yi1OVElmcWRQVE00UlFNdmJleHJvX19hYnotaWQ2Z1pFdVRlQUFpTlVpYzZQNzQ3akpzTENvYlJuRXd1aVVqdkdDNEdoRQ?oc=5",
-    "articles": [
-      {
-        "title": "Video diễn tập quân sự cũ được chia sẻ với tuyên bố sai sự thật cho thấy Iran tấn công tàu Mỹ - Sự thật đầy đủ",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGFRNU9ldU1rOHhnaEt5aFp6dUJUbTVWSVJPRGZ3Q2Vhc3lYOEtCT3dMVk9JODQ4SXlQWkh6U2JzLXFyekVWM203dzVYb0czQ055Zll1Yi1OVElmcWRQVE00UlFNdmJleHJvX19hYnotaWQ2Z1pFdVRlQUFpTlVpYzZQNzQ3akpzTENvYlJuRXd1aVVqdkdDNEdoRQ?oc=5",
-        "publisher": "Full Fact"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T16:25:32+00:00"
-  },
-  {
-    "id": "osint-2026120917-nguqunstnh",
-    "name": "Đảng uỷ Quân sự tỉnh Nghệ An ra nghị quyết lãnh đạo thực hiện nhiệm vụ năm 2027 - Đảng bộ tỉnh Nghệ An",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Đảng bộ tỉnh Nghệ An): Đảng uỷ Quân sự tỉnh Nghệ An ra nghị quyết lãnh đạo thực hiện nhiệm vụ năm 2027 - Đảng bộ tỉnh Nghệ An",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Đảng bộ tỉnh Nghệ An",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHl6ODNtSElnXzYwdnEwUHNUbzhRNEJZdkxVRHkxWkZaOVhBTXMzSkFWanVLSV81amdXandUWTlNck5hMTlQcWFrbFRaaFJoS3BjT0xlSTFMSjhJTkxMSjltYmFqUUJjUS1Pak1oUGJBTUVYbEtmazM2bnBVeDcxakkxNWhGT3YyT2JCTkg5bFg5WEVYdG1pdmc3WVdDYUZ3a2xRdVdDLTFxWU9INTc2VmE3c0h2TjZ6TXFDRG53Z2I5anpmRWNQcGFvVGI?oc=5",
-    "articles": [
-      {
-        "title": "Đảng uỷ Quân sự tỉnh Nghệ An ra nghị quyết lãnh đạo thực hiện nhiệm vụ năm 2027 - Đảng bộ tỉnh Nghệ An",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHl6ODNtSElnXzYwdnEwUHNUbzhRNEJZdkxVRHkxWkZaOVhBTXMzSkFWanVLSV81amdXandUWTlNck5hMTlQcWFrbFRaaFJoS3BjT0xlSTFMSjhJTkxMSjltYmFqUUJjUS1Pak1oUGJBTUVYbEtmazM2bnBVeDcxakkxNWhGT3YyT2JCTkg5bFg5WEVYdG1pdmc3WVdDYUZ3a2xRdVdDLTFxWU9INTc2VmE3c0h2TjZ6TXFDRG53Z2I5anpmRWNQcGFvVGI?oc=5",
-        "publisher": "Đảng bộ tỉnh Nghệ An"
-      }
-    ],
-    "updatedAt": "09/12/2026 17:52 UTC",
-    "collectedAtIso": "2026-12-09T17:52:59.993339+00:00",
-    "publishedAtIso": "2026-12-08T16:00:05+00:00"
-  },
-  {
-    "id": "osint-2026120903-4",
-    "name": "Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ - NYT - Versions.com",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Версии.сом): Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ - NYT - Versions.com",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Версии.сом",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSk8yajJEN3dHdDYya3BwNUl1U3lyRkE4aExkN1NnOWxkZVFNc3llWWkxdXNKaDFDaWNXd2hDZWw5dHNrRnoxdnljME9oT3Z1RkZobUpTbGdwc1Zwb1RyVGNveGd0eHhoUV8ydUtfQzNHaUR4VVFpcHdXbkpjWXA0OVYtMkxDZXM1TE1tSFc3R002TndFSS1uQ1JB?oc=5",
-    "articles": [
-      {
-        "title": "Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ - NYT - Versions.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSk8yajJEN3dHdDYya3BwNUl1U3lyRkE4aExkN1NnOWxkZVFNc3llWWkxdXNKaDFDaWNXd2hDZWw5dHNrRnoxdnljME9oT3Z1RkZobUpTbGdwc1Zwb1RyVGNveGd0eHhoUV8ydUtfQzNHaUR4VVFpcHdXbkpjWXA0OVYtMkxDZXM1TE1tSFc3R002TndFSS1uQ1JB?oc=5",
-        "publisher": "Версии.сом"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T15:32:00+00:00"
-  },
-  {
-    "id": "osint-2026120903-perplexitycantsha",
-    "name": "Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (MediaPost): Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "MediaPost",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OREYwSHFPaHpzY2NfclMtVzJ4TE1DV216bEVIT3pRc1NvdURaUGNVT2FvcDBkX0JONXJxSW1rTUNZemtXcnpGcTlDdTl3SDBkTGFKcHFNLURYX1hBU3NwdGRnR1Y?oc=5",
-    "articles": [
-      {
-        "title": "Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OREYwSHFPaHpzY2NfclMtVzJ4TE1DV216bEVIT3pRc1NvdURaUGNVT2FvcDBkX0JONXJxSW1rTUNZemtXcnpGcTlDdTl3SDBkTGFKcHFNLURYX1hBU3NwdGRnR1Y?oc=5",
-        "publisher": "MediaPost"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T14:50:42+00:00"
-  },
-  {
-    "id": "osint-2026120818-12",
-    "name": "Đối mặt với cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không được hành động thiếu suy nghĩ\" - Chosun ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Nhật Bản, Triều Tiên",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Đối mặt với cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không được hành động thiếu suy nghĩ\" - Chosun Ilbo bản tiếng Trung",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 3,
-    "sourceTitle": "朝鮮日報中文版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTQzNTZTR25nTGFUd2NOYkRYRVNTcjdJVzd5aTNQN1NPUEpYSkJBR1pSRi1fSktEOGZfdGU1TkF5c3JaYkNlNlRSR1JQV1pfejM5NUdBaVMtMXdpUzh5MmFrbTZfMTdTY092WjEtZGtqREF5VXN3dDdVTkVfOVB3bzZkYm5pN1hWRjl3UWh3WkhnRl9sSURCQXFZb0djT09u?oc=5",
-    "articles": [
-      {
-        "title": "Đối mặt với cuộc tập trận chung Mỹ-Nhật, Triều Tiên chỉ yêu cầu Nhật Bản \"không được hành động thiếu suy nghĩ\" - Chosun Ilbo bản tiếng Trung",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTQzNTZTR25nTGFUd2NOYkRYRVNTcjdJVzd5aTNQN1NPUEpYSkJBR1pSRi1fSktEOGZfdGU1TkF5c3JaYkNlNlRSR1JQV1pfejM5NUdBaVMtMXdpUzh5MmFrbTZfMTdTY092WjEtZGtqREF5VXN3dDdVTkVfOVB3bzZkYm5pN1hWRjl3UWh3WkhnRl9sSURCQXFZb0djT09u?oc=5",
-        "publisher": "朝鮮日報中文版"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T13:54:07+00:00"
-  },
-  {
-    "id": "osint-2026120917-5",
-    "name": "Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ: thông tin chi tiết từ NYT - UNIAN",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (УНИАН): Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ: thông tin chi tiết từ NYT - UNIAN",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "УНИАН",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVpyeW5RYmNTY0VUeHJwOVM4RnVBeUlhRmJkZXhEZUljOHI5cGVFdXlUN254bDVWWHliUm9wUFM3RTU3TDlYeURjektId3MzdG5ZZlJOd0xmYjFGSDcwNjFWakNhelo4dEYtajJ4bFJKZnVNWWkxQ2RRb1I0Z1pTbUNEWkFYM1Flb0t1c1NrWTNXeURfU1NWNUdXSkNwNFRQOTJYQTlFcHlSX0VhZXJjUDk0UGtRbUxp0gHPAUFVX3lxTFBUM2ctc05QS1RZTUNnYmliWUtDOHhldV9HRjdzVnNDQnM1b1cxMGh1alcwdWRSOHktNmlMYlY4bFJ3R2FESmt1VDIwVm5CdlFFUGNNaTk4RG9UMjh0aXF0dFFXekxsQjNSRm90ZUxqZG1jTENldzJja2h5Ym9NS0M5bVRmNlF6MC04RzdCUVBtMEs1NkdtZ19uRW9XNGVydXRPc0t1aWllZEk1YmRTX0VQbE9oOVJKLWQtSXE5Y0M5VjVuVTNvSmlJLWl6TmpPVQ?oc=5",
-    "articles": [
-      {
-        "title": "Canada có thể bị đình chỉ tham gia một phần cuộc tập trận của quân đội Mỹ: thông tin chi tiết từ NYT - UNIAN",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVpyeW5RYmNTY0VUeHJwOVM4RnVBeUlhRmJkZXhEZUljOHI5cGVFdXlUN254bDVWWHliUm9wUFM3RTU3TDlYeURjektId3MzdG5ZZlJOd0xmYjFGSDcwNjFWakNhelo4dEYtajJ4bFJKZnVNWWkxQ2RRb1I0Z1pTbUNEWkFYM1Flb0t1c1NrWTNXeURfU1NWNUdXSkNwNFRQOTJYQTlFcHlSX0VhZXJjUDk0UGtRbUxp0gHPAUFVX3lxTFBUM2ctc05QS1RZTUNnYmliWUtDOHhldV9HRjdzVnNDQnM1b1cxMGh1alcwdWRSOHktNmlMYlY4bFJ3R2FESmt1VDIwVm5CdlFFUGNNaTk4RG9UMjh0aXF0dFFXekxsQjNSRm90ZUxqZG1jTENldzJja2h5Ym9NS0M5bVRmNlF6MC04RzdCUVBtMEs1NkdtZ19uRW9XNGVydXRPc0t1aWllZEk1YmRTX0VQbE9oOVJKLWQtSXE5Y0M5VjVuVTNvSmlJLWl6TmpPVQ?oc=5",
-        "publisher": "УНИАН"
-      }
-    ],
-    "updatedAt": "09/12/2026 17:52 UTC",
-    "collectedAtIso": "2026-12-09T17:52:59.993339+00:00",
-    "publishedAtIso": "2026-12-08T12:24:00+00:00"
-  },
-  {
-    "id": "osint-2026120917-10",
-    "name": "Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (防衛省): Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "防衛省",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vbEd3ejRKa19uLWdNdmhWWjZnMG05SE90ekhDV2t1YW8xUndKRWpaUjJxdUxzS0V6al9XZ3p2VldkT25Zd1lfWlE3d3ZzcVY3T0dzbVBZemtqQUEzeURPUTBYTmU?oc=5",
-    "articles": [
-      {
-        "title": "Về việc triển khai tập trận chung Mỹ - Nhật - Bộ Quốc phòng",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vbEd3ejRKa19uLWdNdmhWWjZnMG05SE90ekhDV2t1YW8xUndKRWpaUjJxdUxzS0V6al9XZ3p2VldkT25Zd1lfWlE3d3ZzcVY3T0dzbVBZemtqQUEzeURPUTBYTmU?oc=5",
-        "publisher": "防衛省"
-      }
-    ],
-    "updatedAt": "09/12/2026 17:52 UTC",
-    "collectedAtIso": "2026-12-09T17:52:59.993339+00:00",
-    "publishedAtIso": "2026-12-08T11:30:14+00:00"
-  },
-  {
-    "id": "osint-2026120818-18",
-    "name": "Món quà Giáng sinh tuyệt vời từ Hạm đội 7 của Hải quân Hoa Kỳ - Bộ Quốc phòng",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (防衛省): Món quà Giáng sinh tuyệt vời từ Hạm đội 7 của Hải quân Hoa Kỳ - Bộ Quốc phòng",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "防衛省",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84NWppcElMNGFrR25yeUJ4Ums4VVRWWnRrR3ZlQTJpcC1HSDlyUkRsaV9uZGtFRUxvSjlvbFNlNzBEaGhVLVNlOWg1SkQzSXI1ZE0xUkgtWGlmNmxsTzF3dWxFZGw?oc=5",
-    "articles": [
-      {
-        "title": "Món quà Giáng sinh tuyệt vời từ Hạm đội 7 của Hải quân Hoa Kỳ - Bộ Quốc phòng",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84NWppcElMNGFrR25yeUJ4Ums4VVRWWnRrR3ZlQTJpcC1HSDlyUkRsaV9uZGtFRUxvSjlvbFNlNzBEaGhVLVNlOWg1SkQzSXI1ZE0xUkgtWGlmNmxsTzF3dWxFZGw?oc=5",
-        "publisher": "防衛省"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T11:30:14+00:00"
-  },
-  {
-    "id": "osint-2026120818-14",
-    "name": "Giai đoạn 2 của cuộc diễn tập thực chiến ứng phó và xử lý sự cố an ninh mạng. - Vietnam.vn",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Tác chiến mạng",
-    "domainLabel": "Tác chiến mạng (Cyber)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Giai đoạn 2 của cuộc diễn tập thực chiến ứng phó và xử lý sự cố an ninh mạng. - Vietnam.vn",
-    "drills": [
-      "Bảo vệ hạ tầng chỉ huy và ứng phó tấn công mạng"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Vietnam.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVA3aDZRTGdnQUxNajJmb2FXRDNQOEVDU0tORGtTaFJtVGNTSGkwelAxMUZqS0h0Z0lSS21HblI3NjYtNXNSbHN6SkpMOHZzbGhyc0N0Z0c2WllvdmM5cG82a3hseU9RNXRkQXdJV1ZoNzhRVldfdUhDZDR0NEhNWTR6X0VOTWo3ZVc3dTNnTFU?oc=5",
-    "articles": [
-      {
-        "title": "Giai đoạn 2 của cuộc diễn tập thực chiến ứng phó và xử lý sự cố an ninh mạng. - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVA3aDZRTGdnQUxNajJmb2FXRDNQOEVDU0tORGtTaFJtVGNTSGkwelAxMUZqS0h0Z0lSS21HblI3NjYtNXNSbHN6SkpMOHZzbGhyc0N0Z0c2WllvdmM5cG82a3hseU9RNXRkQXdJV1ZoNzhRVldfdUhDZDR0NEhNWTR6X0VOTWo3ZVc3dTNnTFU?oc=5",
-        "publisher": "Vietnam.vn"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T11:05:15+00:00"
-  },
-  {
-    "id": "osint-2026120903-3",
-    "name": "Sức mạnh không quân của Nhật Bản hiện đứng thứ 3 trên thế giới - Lực lượng phòng vệ trên không đang thay đổi khi tăng cư",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (ニューズウィーク日本版): Sức mạnh không quân của Nhật Bản hiện đứng thứ 3 trên thế giới - Lực lượng phòng vệ trên không đang thay đổi khi tăng cường khả năng phòng thủ | Trang web chính thức của Newsweek Japan Edition - Newsweek Japan Edition",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "ニューズウィーク日本版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UT0hsQ29GVTl6c3FjSThPWi1EWVM4Rm1mNlVTWjB6bkJnS05kUmd0MGkwOC1JQ1kyNHg5bkpsdjdSY29IRGxWNFBVeko4SWxfZVl3cjBUdzhkdWJXUHNyczE5ZzAxX0k?oc=5",
-    "articles": [
-      {
-        "title": "Sức mạnh không quân của Nhật Bản hiện đứng thứ 3 trên thế giới - Lực lượng phòng vệ trên không đang thay đổi khi tăng cường khả năng phòng thủ | Trang web chính thức của Newsweek Japan Edition - Newsweek Japan Edition",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UT0hsQ29GVTl6c3FjSThPWi1EWVM4Rm1mNlVTWjB6bkJnS05kUmd0MGkwOC1JQ1kyNHg5bkpsdjdSY29IRGxWNFBVeko4SWxfZVl3cjBUdzhkdWJXUHNyczE5ZzAxX0k?oc=5",
-        "publisher": "ニューズウィーク日本版"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T10:50:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-3",
-    "name": "Lực lượng không quân của Nhật Bản hiện đang \"đứng thứ 3 thế giới\"──Lực lượng Phòng vệ Trên không Nhật Bản đang thay đổi ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (ニューズウィーク日本版): Lực lượng không quân của Nhật Bản hiện đang \"đứng thứ 3 thế giới\"──Lực lượng Phòng vệ Trên không Nhật Bản đang thay đổi nhờ việc tăng cường sức mạnh phòng thủ - Tạp chí Newsweek phiên bản Nhật Bản",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "ニューズウィーク日本版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6c2R3MlhEN3hBaHM3Z014Xy1OMDRDakY5UlNZdkUyQlpIbnhKVmJZc3JkeFNXQmtxRWhHVkJGSHh3akZsaDFBZjdEdVFSYzZSSXdJMGJnS2hubXlhOVg2bVNOTQ?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng không quân của Nhật Bản hiện đang \"đứng thứ 3 thế giới\"──Lực lượng Phòng vệ Trên không Nhật Bản đang thay đổi nhờ việc tăng cường sức mạnh phòng thủ - Tạp chí Newsweek phiên bản Nhật Bản",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6c2R3MlhEN3hBaHM3Z014Xy1OMDRDakY5UlNZdkUyQlpIbnhKVmJZc3JkeFNXQmtxRWhHVkJGSHh3akZsaDFBZjdEdVFSYzZSSXdJMGJnS2hubXlhOVg2bVNOTQ?oc=5",
-        "publisher": "ニューズウィーク日本版"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T10:50:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-16",
-    "name": "Giả định \"triển khai lực lượng an ninh\", Sở cảnh sát tỉnh Yamaguchi và Lực lượng Phòng vệ Mặt đất tiến hành huấn luyện c",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (日テレNEWS NNN): Giả định \"triển khai lực lượng an ninh\", Sở cảnh sát tỉnh Yamaguchi và Lực lượng Phòng vệ Mặt đất tiến hành huấn luyện chung nhằm xác nhận sự phối hợp để chuẩn bị cho các vụ khủng bố quy mô lớn và việc các lực lượng vũ trang đổ bộ - NIPPON TV NEWS NNN",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "日テレNEWS NNN",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX05aYkdOZllGbnlrSS1Kci1ZUzZlUTV2Ni1vY25kMUd0TTRQVExxMkZ4Z21FUjZyV3ZzMnN4cE9XMDRiM2Y1YVhVendXdkV6TnJEelJTQ1NqTkRkWU1KblE1Q19ZUUVwTFpubXAzdjJ5TURHYmJ0aUJDVno3endLRVZLM2tRWFU?oc=5",
-    "articles": [
-      {
-        "title": "Giả định \"triển khai lực lượng an ninh\", Sở cảnh sát tỉnh Yamaguchi và Lực lượng Phòng vệ Mặt đất tiến hành huấn luyện chung nhằm xác nhận sự phối hợp để chuẩn bị cho các vụ khủng bố quy mô lớn và việc các lực lượng vũ trang đổ bộ - NIPPON TV NEWS NNN",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX05aYkdOZllGbnlrSS1Kci1ZUzZlUTV2Ni1vY25kMUd0TTRQVExxMkZ4Z21FUjZyV3ZzMnN4cE9XMDRiM2Y1YVhVendXdkV6TnJEelJTQ1NqTkRkWU1KblE1Q19ZUUVwTFpubXAzdjJ5TURHYmJ0aUJDVno3endLRVZLM2tRWFU?oc=5",
-        "publisher": "日テレNEWS NNN"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T10:44:00+00:00"
-  },
-  {
-    "id": "osint-2026120903-12",
-    "name": "Xung đột giữa Mỹ và Canada lan sang các cuộc tập trận quân sự... Mỹ tìm cách loại quân đội Canada khỏi một số hoạt động ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (https://www.sisaworld.kr/): Xung đột giữa Mỹ và Canada lan sang các cuộc tập trận quân sự... Mỹ tìm cách loại quân đội Canada khỏi một số hoạt động huấn luyện chung - https://www.sisaworld.kr/",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "https://www.sisaworld.kr/",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QbEpLd1N0Wi03WExtQ1lKV0dhWVVrQ2s3YVlBcks4Y01Yamg0SHROakxZZUZjaFR1Wlg5ck44bjhOT1BybG5WUFBoNTF6aEM4OExRWG9XT3JwRTd2YUlfLXBEc3dnakdyZmc?oc=5",
-    "articles": [
-      {
-        "title": "Xung đột giữa Mỹ và Canada lan sang các cuộc tập trận quân sự... Mỹ tìm cách loại quân đội Canada khỏi một số hoạt động huấn luyện chung - https://www.sisaworld.kr/",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QbEpLd1N0Wi03WExtQ1lKV0dhWVVrQ2s3YVlBcks4Y01Yamg0SHROakxZZUZjaFR1Wlg5ck44bjhOT1BybG5WUFBoNTF6aEM4OExRWG9XT3JwRTd2YUlfLXBEc3dnakdyZmc?oc=5",
-        "publisher": "https://www.sisaworld.kr/"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T10:30:02+00:00"
-  },
-  {
-    "id": "osint-2026120903-15",
-    "name": "Mỹ tìm cách loại Canada khỏi một số cuộc tập trận chung - Tin tốt hàng ngày",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (데일리굿뉴스): Mỹ tìm cách loại Canada khỏi một số cuộc tập trận chung - Tin tốt hàng ngày",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "데일리굿뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOTJKdjN5TEZVcFFmRnFmNzluZC1GaWZxdGRTNGNZcG5NcEFyY2lZSTJuRFpFbVRBbXZVdXRVM1VwN1BvS05CSGxKTldXYTNBNklnYlIzQnUwTnRuXy1QaU9aQmJHNm04NjM2LdIBcEFVX3lxTFBjbXBwUXdzbnRyR0lwdjBYQjZRMkNPQ0RnZm9TMkNFaC1wQWk0aG45UXk1dDlPNHdQNTRxVXNudzRiMmZkYUlJNzlrVkpUT2tlazFIWDB5YmxNRmRRWmQxN2NiRm41aHhwdVo1VWxyV04?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ tìm cách loại Canada khỏi một số cuộc tập trận chung - Tin tốt hàng ngày",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOTJKdjN5TEZVcFFmRnFmNzluZC1GaWZxdGRTNGNZcG5NcEFyY2lZSTJuRFpFbVRBbXZVdXRVM1VwN1BvS05CSGxKTldXYTNBNklnYlIzQnUwTnRuXy1QaU9aQmJHNm04NjM2LdIBcEFVX3lxTFBjbXBwUXdzbnRyR0lwdjBYQjZRMkNPQ0RnZm9TMkNFaC1wQWk0aG45UXk1dDlPNHdQNTRxVXNudzRiMmZkYUlJNzlrVkpUT2tlazFIWDB5YmxNRmRRWmQxN2NiRm41aHhwdVo1VWxyV04?oc=5",
-        "publisher": "데일리굿뉴스"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T10:09:54+00:00"
-  },
-  {
-    "id": "osint-2026121007-lnhotondinn",
-    "name": "Lãnh đạo toàn diện nhiệm vụ năm 2027 - quocphongthudo.vn",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (quocphongthudo.vn): Lãnh đạo toàn diện nhiệm vụ năm 2027 - quocphongthudo.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "quocphongthudo.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXl3TUc4aGx0VGV4RGJnMFZKcTVKMUVLVTdOaGlOYk1MSXRMRzdxNVdCSG9FUG0ybkpfaXNXbDZWN2RVY0JjNmNGd3VlaHVqcmZINEJtUlRWLXpGUlNMenJJcS1wX2s1RTJldUUyLUpfc2dVTVVUdkg0S0I3TEVrWWNKbHBtakdyQXE0RkdB?oc=5",
-    "articles": [
-      {
-        "title": "Lãnh đạo toàn diện nhiệm vụ năm 2027 - quocphongthudo.vn",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXl3TUc4aGx0VGV4RGJnMFZKcTVKMUVLVTdOaGlOYk1MSXRMRzdxNVdCSG9FUG0ybkpfaXNXbDZWN2RVY0JjNmNGd3VlaHVqcmZINEJtUlRWLXpGUlNMenJJcS1wX2s1RTJldUUyLUpfc2dVTVVUdkg0S0I3TEVrWWNKbHBtakdyQXE0RkdB?oc=5",
-        "publisher": "quocphongthudo.vn"
-      }
-    ],
-    "updatedAt": "10/12/2026 07:36 UTC",
-    "collectedAtIso": "2026-12-10T07:36:18.381408+00:00",
-    "publishedAtIso": "2026-12-08T09:50:07+00:00"
-  },
-  {
-    "id": "osint-2026120903-gsdfmemberdiescov",
-    "name": "Báo cáo cho biết thành viên GSDF chết với nhiều vết thương sau khi 'huấn luyện riêng'",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Báo cáo cho biết thành viên GSDF chết với nhiều vết thương sau khi 'huấn luyện riêng'",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk9QODRhbkQ3RjdhY2NOUnVKNWxtQ1R1ekpxWGVmTE0wamdDT29MeGZpbF90eXctTkc4SFpBV3dEclJ5c2kwY1JSQ213QzJDMTdxODFTcVNYQ1hUdXJOaEZxcXBwM05laVBVMHd6V0gwMk5KUnBlWjZzSzhTM3R2UzFMc0dRQnAwdTJOZldmdTAwQURm?oc=5",
-    "articles": [
-      {
-        "title": "Báo cáo cho biết thành viên GSDF chết với nhiều vết thương sau khi 'huấn luyện riêng'",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk9QODRhbkQ3RjdhY2NOUnVKNWxtQ1R1ekpxWGVmTE0wamdDT29MeGZpbF90eXctTkc4SFpBV3dEclJ5c2kwY1JSQ213QzJDMTdxODFTcVNYQ1hUdXJOaEZxcXBwM05laVBVMHd6V0gwMk5KUnBlWjZzSzhTM3R2UzFMc0dRQnAwdTJOZldmdTAwQURm?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T09:21:00+00:00"
-  },
-  {
-    "id": "osint-2026120903-kakaopushesplanned",
-    "name": "Kakao dời kế hoạch chia tách sang tháng 3 - The Korea Herald",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Kakao dời kế hoạch chia tách sang tháng 3 - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mRDk4am1mX1JZTnJYTjM3bHNQYkRiWXhMUGx3ZkJFN3YzRXdfbkRfWHNxeVpSUkl3SkkyT1BIQTJyWWdYcWpURE1jVmtlRG0tYVU1UF9YVQ?oc=5",
-    "articles": [
-      {
-        "title": "Kakao dời kế hoạch chia tách sang tháng 3 - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mRDk4am1mX1JZTnJYTjM3bHNQYkRiWXhMUGx3ZkJFN3YzRXdfbkRfWHNxeVpSUkl3SkkyT1BIQTJyWWdYcWpURE1jVmtlRG0tYVU1UF9YVQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T09:09:56+00:00"
-  },
-  {
-    "id": "osint-2026120818-indiauaebeginjoi",
-    "name": "Ấn Độ, UAE bắt đầu cuộc tập trận quân sự chung Mountain Guardian 2026 - DD News",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Ấn Độ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (DD News): Ấn Độ, UAE bắt đầu cuộc tập trận quân sự chung Mountain Guardian 2026 - DD News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "DD News",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemJWTmJlTmVvcGFISmg0T2k5NkthZTFXRHlNQ184cU1ldnk1UHJwVXQzUWVhMEhuR2RjSGROQkNnLUh0WUJFT1BiOFR0U1hmZWNlOUhLM1pYQ1d2bzhMNF9UTXhfV1c2bUpSd2JobzNVQmY3Z0hGM3VRT2xUTFZtMFhaQmlXNmRGbWxRQmlRdk84Zw?oc=5",
-    "articles": [
-      {
-        "title": "Ấn Độ, UAE bắt đầu cuộc tập trận quân sự chung Mountain Guardian 2026 - DD News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemJWTmJlTmVvcGFISmg0T2k5NkthZTFXRHlNQ184cU1ldnk1UHJwVXQzUWVhMEhuR2RjSGROQkNnLUh0WUJFT1BiOFR0U1hmZWNlOUhLM1pYQ1d2bzhMNF9UTXhfV1c2bUpSd2JobzNVQmY3Z0hGM3VRT2xUTFZtMFhaQmlXNmRGbWxRQmlRdk84Zw?oc=5",
-        "publisher": "DD News"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T09:03:14+00:00"
-  },
-  {
-    "id": "osint-2026120903-colombianpresident",
-    "name": "Tổng thống Colombia bắn súng bắn tỉa từ Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Anadolu Ajansı): Tổng thống Colombia bắn súng bắn tỉa từ Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Anadolu Ajansı",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDUxb2MzOGxYYnpwTG5tY2hoT1hnRGdPWjhnWEJhdnkxX25tbFpDLUE3YXlwbGE2Z0oxZVhGbTdMZkRUM0NPTVlBcFVfOXZIMkdvc2p5Mm9fQmgxajVYWWFnLUhsdHlTckM2NThLNUNhMVBxbU10Z2VoOXhCSXY5aGJfcWd6TXd3OVBOemJGUlQyZE5zOU9wbVJ5R0t3aWhzTUxqUC1xY0d4enJRTFkxOA?oc=5",
-    "articles": [
-      {
-        "title": "Tổng thống Colombia bắn súng bắn tỉa từ Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDUxb2MzOGxYYnpwTG5tY2hoT1hnRGdPWjhnWEJhdnkxX25tbFpDLUE3YXlwbGE2Z0oxZVhGbTdMZkRUM0NPTVlBcFVfOXZIMkdvc2p5Mm9fQmgxajVYWWFnLUhsdHlTckM2NThLNUNhMVBxbU10Z2VoOXhCSXY5aGJfcWd6TXd3OVBOemJGUlQyZE5zOU9wbVJ5R0t3aWhzTUxqUC1xY0d4enJRTFkxOA?oc=5",
-        "publisher": "Anadolu Ajansı"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T09:00:35+00:00"
-  },
-  {
-    "id": "osint-2026120818-colombianpresident",
-    "name": "Tổng thống Colombia bắn súng bắn tỉa từ trực thăng Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Anadolu Ajansı): Tổng thống Colombia bắn súng bắn tỉa từ trực thăng Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Anadolu Ajansı",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzZUcGFaZlVsbDBGYlpxaFJvMXlKa0ZzUUlSNWUyWjNjclZDTmVMTkxraTIzcVI5aU5XbWNFaDE0MUMyYnQwR2tFaGV1NGY4Y3BBeDJIWDRpMm9sc0RMeERZcFoxaV9UVUs4aGk3VGQ1Z3BQc1k4MkI1bXBsRlQwakpMTFVkWllmNnJfeHoyTTZ6cWwtVktPZ0xBQ25qZzNNdnVWVkEwM0l4SmVCX0lEWlpUYldkdw?oc=5",
-    "articles": [
-      {
-        "title": "Tổng thống Colombia bắn súng bắn tỉa từ trực thăng Black Hawk trong cuộc diễn tập quân sự - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzZUcGFaZlVsbDBGYlpxaFJvMXlKa0ZzUUlSNWUyWjNjclZDTmVMTkxraTIzcVI5aU5XbWNFaDE0MUMyYnQwR2tFaGV1NGY4Y3BBeDJIWDRpMm9sc0RMeERZcFoxaV9UVUs4aGk3VGQ1Z3BQc1k4MkI1bXBsRlQwakpMTFVkWllmNnJfeHoyTTZ6cWwtVktPZ0xBQ25qZzNNdnVWVkEwM0l4SmVCX0lEWlpUYldkdw?oc=5",
-        "publisher": "Anadolu Ajansı"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T09:00:35+00:00"
-  },
-  {
-    "id": "osint-2026120818-dronesdebutintaiw",
-    "name": "Máy bay không người lái lần đầu tiên tham gia cuộc diễn tập bắn đạn thật ở Đài Loan khi PLA gia tăng áp lực ở phía đông ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (South China Morning Post): Máy bay không người lái lần đầu tiên tham gia cuộc diễn tập bắn đạn thật ở Đài Loan khi PLA gia tăng áp lực ở phía đông - South China Morning Post",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "South China Morning Post",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZuYUthZF9CT0k2by0xRHVsS1l3enZzeFFtV0ZuTGxvUlFablZSblM1OEZ1azF4ZGJ2bE0xUU9CYzZrV1FlSF80OFRMUmhrcTAxM1VJMlBMVVZDUVRaNVAxUXFfT0Zsbkh1SWo5eTViSHpTQXozbmtOTXpINF9xUVd2YXBzOUN4c0lWNEgxV0FGU0ZoTzV6aWpaZWEtcHpTN1Z5VGM3eUlWcm9ZSDdhSUNoTHpON3RjS3VoTFYxdlV6ZXhXQlhr0gHHAUFVX3lxTFBqcVpKQTg2MmhXTkZjUXl1R044emhIQWxzSVBMd0d6cVFTdG9oclFrNFRSSWczbHFibWN0b2F0UEpCOE9SVnE3NzVleDk0TmlCUlRTbm14Vjh2alg2NzBJMkhFTmZtTkZRX29DVVVZUWVNa1BRSzhQbTZ5Uk1rS0xPZU5UWEVMdzhpaDE3aVk2aEh0WTlIUHBVWkVEWVFjazBUYnhUYTVZSk9aRGJxSmdORlNYM0NaNU5KdVAtTlF5RVdGMWN3RDg?oc=5",
-    "articles": [
-      {
-        "title": "Máy bay không người lái lần đầu tiên tham gia cuộc diễn tập bắn đạn thật ở Đài Loan khi PLA gia tăng áp lực ở phía đông - South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZuYUthZF9CT0k2by0xRHVsS1l3enZzeFFtV0ZuTGxvUlFablZSblM1OEZ1azF4ZGJ2bE0xUU9CYzZrV1FlSF80OFRMUmhrcTAxM1VJMlBMVVZDUVRaNVAxUXFfT0Zsbkh1SWo5eTViSHpTQXozbmtOTXpINF9xUVd2YXBzOUN4c0lWNEgxV0FGU0ZoTzV6aWpaZWEtcHpTN1Z5VGM3eUlWcm9ZSDdhSUNoTHpON3RjS3VoTFYxdlV6ZXhXQlhr0gHHAUFVX3lxTFBqcVpKQTg2MmhXTkZjUXl1R044emhIQWxzSVBMd0d6cVFTdG9oclFrNFRSSWczbHFibWN0b2F0UEpCOE9SVnE3NzVleDk0TmlCUlRTbm14Vjh2alg2NzBJMkhFTmZtTkZRX29DVVVZUWVNa1BRSzhQbTZ5Uk1rS0xPZU5UWEVMdzhpaDE3aVk2aEh0WTlIUHBVWkVEWVFjazBUYnhUYTVZSk9aRGJxSmdORlNYM0NaNU5KdVAtTlF5RVdGMWN3RDg?oc=5",
-        "publisher": "South China Morning Post"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T09:00:07+00:00"
-  },
-  {
-    "id": "osint-2026120903-13",
-    "name": "Mỹ và Canada đang xem xét loại trừ một số chương trình huấn luyện chung... Rạn nứt trong liên minh quân sự năm 1986 - Je",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (전남일보|진일보): Mỹ và Canada đang xem xét loại trừ một số chương trình huấn luyện chung... Rạn nứt trong liên minh quân sự năm 1986 - Jeonnam Ilbo | Jin Ilbo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "전남일보|진일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSDVQc1EtbE9FMDNCMUZfQUNXRkx2MzBfdkRHUWFnd0IyODZTQ1BCd3preElBZi1TZVhoZDdBWktMRE9yUXVVTldTRThZQ0RqSWtOR1ZCelZjLUVLME5zTUE0d1ptT19IQ3dxempwVQ?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ và Canada đang xem xét loại trừ một số chương trình huấn luyện chung... Rạn nứt trong liên minh quân sự năm 1986 - Jeonnam Ilbo | Jin Ilbo",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OSDVQc1EtbE9FMDNCMUZfQUNXRkx2MzBfdkRHUWFnd0IyODZTQ1BCd3preElBZi1TZVhoZDdBWktMRE9yUXVVTldTRThZQ0RqSWtOR1ZCelZjLUVLME5zTUE0d1ptT19IQ3dxempwVQ?oc=5",
-        "publisher": "전남일보|진일보"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T08:36:35+00:00"
-  },
-  {
-    "id": "osint-2026120818-qunkhu5snsng",
-    "name": "Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Việt Nam",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo điện tử Quân khu 5): Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Báo điện tử Quân khu 5",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFhabG4za0N6UU9Ta2dvamFvR3pIRlY0amNTaUdSWFRKc1BHamRhcE9Gc01qOXZ2SVlGdXlvUjJsU0oxNWFScnJrdS05TDVJTEJyMlZkdDBnOXAxcjNONm1QZTdRTXpyMzE2alZxbXRvcmZ3UWpzVERUalNBN0pCR1VrVzVSYVZwa3hNN2VqUQ?oc=5",
-    "articles": [
-      {
-        "title": "Quân khu 5 sẵn sàng cho diễn tập khu vực phòng thủ tỉnh Đắk Lắk - Báo điện tử Quân khu 5",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFhabG4za0N6UU9Ta2dvamFvR3pIRlY0amNTaUdSWFRKc1BHamRhcE9Gc01qOXZ2SVlGdXlvUjJsU0oxNWFScnJrdS05TDVJTEJyMlZkdDBnOXAxcjNONm1QZTdRTXpyMzE2alZxbXRvcmZ3UWpzVERUalNBN0pCR1VrVzVSYVZwa3hNN2VqUQ?oc=5",
-        "publisher": "Báo điện tử Quân khu 5"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T08:32:38+00:00"
-  },
-  {
-    "id": "osint-2026120818-10",
-    "name": "Mỹ có kế hoạch loại Canada khỏi một phần các cuộc tập trận quân sự chung - Azərtac",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Azərtac): Mỹ có kế hoạch loại Canada khỏi một phần các cuộc tập trận quân sự chung - Azərtac",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Azərtac",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDcyTTMxQTBvU1dqQXFDRGRwbG9jOEItWXdyLXowQ0wxOVpzLTIyZEFDWDBscnhrOTJGVG83YzkxMzlyNl9rVzNhMmxDQndkUC1SaHVOa0trTnpqX0pKS25wOURoaTlfMklXaEhHcVpGZ1R3dFRQOThqUm84aGI2amExSklpcjlscHBXSWRiZ2NhN2NlaHc0SFBqYThfay14SGJFVlJhSkFzQQ?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ có kế hoạch loại Canada khỏi một phần các cuộc tập trận quân sự chung - Azərtac",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVDcyTTMxQTBvU1dqQXFDRGRwbG9jOEItWXdyLXowQ0wxOVpzLTIyZEFDWDBscnhrOTJGVG83YzkxMzlyNl9rVzNhMmxDQndkUC1SaHVOa0trTnpqX0pKS25wOURoaTlfMklXaEhHcVpGZ1R3dFRQOThqUm84aGI2amExSklpcjlscHBXSWRiZ2NhN2NlaHc0SFBqYThfay14SGJFVlJhSkFzQQ?oc=5",
-        "publisher": "Azərtac"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T08:28:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-19",
-    "name": "Máy bay vận tải của Lực lượng Phòng vệ Trên không Nhật Bản trở thành \"Ông già Noel bay\"! \"Nhiệm vụ đặc biệt\" là gì khi m",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Thái Bình Dương (Nhật Bản)",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (au Webポータル): Máy bay vận tải của Lực lượng Phòng vệ Trên không Nhật Bản trở thành \"Ông già Noel bay\"! \"Nhiệm vụ đặc biệt\" là gì khi mang quà tặng đến các hòn đảo ở Thái Bình Dương? Bộ Quốc phòng công bố việc tham gia - Cổng thông tin web au",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "au Webポータル",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rODhnQWNRSW1MbWl1WGdWbktBMVR3UGh4WDByZmsweWkxdVJQVlVxclMyS2VDQXZKT0M4OFEzYWVnRDczSVVuaGtMNjJOMTZ3dVJsTTJETzVEYnlfQ0EyU3lXdURBSDVXb2huYWd3?oc=5",
-    "articles": [
-      {
-        "title": "Máy bay vận tải của Lực lượng Phòng vệ Trên không Nhật Bản trở thành \"Ông già Noel bay\"! \"Nhiệm vụ đặc biệt\" là gì khi mang quà tặng đến các hòn đảo ở Thái Bình Dương? Bộ Quốc phòng công bố việc tham gia - Cổng thông tin web au",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rODhnQWNRSW1MbWl1WGdWbktBMVR3UGh4WDByZmsweWkxdVJQVlVxclMyS2VDQXZKT0M4OFEzYWVnRDczSVVuaGtMNjJOMTZ3dVJsTTJETzVEYnlfQ0EyU3lXdURBSDVXb2huYWd3?oc=5",
-        "publisher": "au Webポータル"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T08:12:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-nyt",
-    "name": "NYT: Lầu Năm Góc quyết định loại Canada khỏi một phần các cuộc tập trận quân sự của Mỹ - BUSINESS Online — Tin tức Kazan",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (БИЗНЕС Online — Новости Казани): NYT: Lầu Năm Góc quyết định loại Canada khỏi một phần các cuộc tập trận quân sự của Mỹ - BUSINESS Online — Tin tức Kazan",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "БИЗНЕС Online — Новости Казани",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0eDhfRjVyY1U0QllDclZFSkxZZENXVjFubFRkQlhfRUJfZTN2ejNnYU5lRjVmd0FObDlFYXRXcjMtMGR4ZGlTcGNKdEoyQlc1akxVeQ?oc=5",
-    "articles": [
-      {
-        "title": "NYT: Lầu Năm Góc quyết định loại Canada khỏi một phần các cuộc tập trận quân sự của Mỹ - BUSINESS Online — Tin tức Kazan",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0eDhfRjVyY1U0QllDclZFSkxZZENXVjFubFRkQlhfRUJfZTN2ejNnYU5lRjVmd0FObDlFYXRXcjMtMGR4ZGlTcGNKdEoyQlc1akxVeQ?oc=5",
-        "publisher": "БИЗНЕС Online — Новости Казани"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T07:59:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-thinguynhonth",
-    "name": "Thái Nguyên hoàn thành xuất sắc diễn tập khu vực phòng thủ - Báo Công Lý",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo Công Lý): Thái Nguyên hoàn thành xuất sắc diễn tập khu vực phòng thủ - Báo Công Lý",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Báo Công Lý",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZrVXRtamN4RGN4V3JSMlFPekpicEV6R05mQkpmRnZiYzhfQ1pFT2FMMnl3cHZfT25RWG13eTJ3amVpWHljdXBJa1c5MU5tRXVRdFJfZ3hHQ0JkdmswWEUxUG5VRG5YcjJVbGl2SmNBM2FvQWhST3RjVjBmem95Rmg0ZVdLbFlRZGdDQ0tENlcwUQ?oc=5",
-    "articles": [
-      {
-        "title": "Thái Nguyên hoàn thành xuất sắc diễn tập khu vực phòng thủ - Báo Công Lý",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZrVXRtamN4RGN4V3JSMlFPekpicEV6R05mQkpmRnZiYzhfQ1pFT2FMMnl3cHZfT25RWG13eTJ3amVpWHljdXBJa1c5MU5tRXVRdFJfZ3hHQ0JkdmswWEUxUG5VRG5YcjJVbGl2SmNBM2FvQWhST3RjVjBmem95Rmg0ZVdLbFlRZGdDQ0tENlcwUQ?oc=5",
-        "publisher": "Báo Công Lý"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T07:53:01+00:00"
-  },
-  {
-    "id": "osint-2026120818-nyt",
-    "name": "NYT: Mỹ có kế hoạch loại Canada khỏi một số cuộc tập trận quân sự chung - Pravda châu Âu",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Європейська правда): NYT: Mỹ có kế hoạch loại Canada khỏi một số cuộc tập trận quân sự chung - Pravda châu Âu",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Європейська правда",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ZWRxU2xsaEdsQUJyZVRyS0dNeFMwVVBweDZNWUJ5X2pmaTQ1WGVSSllCQmlYc3pXUXNMRC1RLUZ5eGZJd2hSUlF5d2dKcjdnV282RDVSTDA3NS1VLWtRMjFKVzJlLXl5b1dMUUJoZw?oc=5",
-    "articles": [
-      {
-        "title": "NYT: Mỹ có kế hoạch loại Canada khỏi một số cuộc tập trận quân sự chung - Pravda châu Âu",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ZWRxU2xsaEdsQUJyZVRyS0dNeFMwVVBweDZNWUJ5X2pmaTQ1WGVSSllCQmlYc3pXUXNMRC1RLUZ5eGZJd2hSUlF5d2dKcjdnV282RDVSTDA3NS1VLWtRMjFKVzJlLXl5b1dMUUJoZw?oc=5",
-        "publisher": "Європейська правда"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T07:52:25+00:00"
-  },
-  {
-    "id": "osint-2026120903-14",
-    "name": "“Mỹ tìm cách loại Canada khỏi các hoạt động quân sự”… Rạn nứt trong 'liên minh 86' ngày càng gia tăng - Yonhap News",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): “Mỹ tìm cách loại Canada khỏi các hoạt động quân sự”… Rạn nứt trong 'liên minh 86' ngày càng gia tăng - Yonhap News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "연합뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ibzQ4eTJrdWY1RHhrZldhY0NJaE1CTFctYkhfMm5BaDI2M2VKSkdyYzUwZ2loSTBoek95QVlDVHRpaVBUWGM5bzlJV2pSUGZfa0xNTlJLcHA4OHfSAWBBVV95cUxPWF9WQ0cwM3VyZ19Od3BtYXc2M1VuZl9IRlFiYnFKclRJWk1EOUJBSkZLTnBkYlF2V1hpZEVWWGIwZlo3SzhHOXRvVW9ZSWp6Y21CT3B4T2ZOV2JOSWZPQkQ?oc=5",
-    "articles": [
-      {
-        "title": "“Mỹ tìm cách loại Canada khỏi các hoạt động quân sự”… Rạn nứt trong 'liên minh 86' ngày càng gia tăng - Yonhap News",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ibzQ4eTJrdWY1RHhrZldhY0NJaE1CTFctYkhfMm5BaDI2M2VKSkdyYzUwZ2loSTBoek95QVlDVHRpaVBUWGM5bzlJV2pSUGZfa0xNTlJLcHA4OHfSAWBBVV95cUxPWF9WQ0cwM3VyZ19Od3BtYXc2M1VuZl9IRlFiYnFKclRJWk1EOUJBSkZLTnBkYlF2V1hpZEVWWGIwZlo3SzhHOXRvVW9ZSWp6Y21CT3B4T2ZOV2JOSWZPQkQ?oc=5",
-        "publisher": "연합뉴스"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T07:33:21+00:00"
-  },
-  {
-    "id": "osint-2026120818-nyt",
-    "name": "NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự của Mỹ - News.by",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (News.by): NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự của Mỹ - News.by",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "News.by",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUk4T0ZlYnFHZ2VfVGNfM3BXQnZSNGpjYkt6Ri1ZX1VLN05qOXV1alhVRmo0UlN0ZWRtNGh6blJxLTlBMmU5aDZVZ2Z2dkUtRG85VVNvWHVrZklHYVBlNTNPeWZZaFJzZm12X1JIeFlYQ2VaUER1bk03YkRyNzNJWk8yTUdDMF9oNmtydlNtY1otMU9ZbU84WFlHU2xWdWIxSEE?oc=5",
-    "articles": [
-      {
-        "title": "NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự của Mỹ - News.by",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUk4T0ZlYnFHZ2VfVGNfM3BXQnZSNGpjYkt6Ri1ZX1VLN05qOXV1alhVRmo0UlN0ZWRtNGh6blJxLTlBMmU5aDZVZ2Z2dkUtRG85VVNvWHVrZklHYVBlNTNPeWZZaFJzZm12X1JIeFlYQ2VaUER1bk03YkRyNzNJWk8yTUdDMF9oNmtydlNtY1otMU9ZbU84WFlHU2xWdWIxSEE?oc=5",
-        "publisher": "News.by"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T07:26:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-13",
-    "name": "Truyền thông Mỹ cho biết Lầu Năm Góc có kế hoạch loại bỏ sự tham gia của Canada trong một số cuộc tập trận quân sự, có d",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (凤凰网): Truyền thông Mỹ cho biết Lầu Năm Góc có kế hoạch loại bỏ sự tham gia của Canada trong một số cuộc tập trận quân sự, có dấu hiệu căng thẳng trong hợp tác quốc phòng Mỹ - Canada - Phoenixnet",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "凤凰网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xanlDU3U1QXJudmJmQmxfS2hzWlJ1S0o0TDZnNjRpQWdrSHBwLTFIRGpNY3FsUHZmRTZKNE9ZYWo0Yk5JNVJsSHgzMm9SV0h5SEE?oc=5",
-    "articles": [
-      {
-        "title": "Truyền thông Mỹ cho biết Lầu Năm Góc có kế hoạch loại bỏ sự tham gia của Canada trong một số cuộc tập trận quân sự, có dấu hiệu căng thẳng trong hợp tác quốc phòng Mỹ - Canada - Phoenixnet",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xanlDU3U1QXJudmJmQmxfS2hzWlJ1S0o0TDZnNjRpQWdrSHBwLTFIRGpNY3FsUHZmRTZKNE9ZYWo0Yk5JNVJsSHgzMm9SV0h5SEE?oc=5",
-        "publisher": "凤凰网"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T07:23:59+00:00"
-  },
-  {
-    "id": "osint-2026120903-11",
-    "name": "\"Bộ Quốc phòng Hoa Kỳ tìm cách loại lực lượng Canada khỏi các cuộc tập trận và tập trận chung lớn... Áp lực mua F-35\" - ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (뉴스핌): \"Bộ Quốc phòng Hoa Kỳ tìm cách loại lực lượng Canada khỏi các cuộc tập trận và tập trận chung lớn... Áp lực mua F-35\" - Newspim",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 3,
-    "sourceTitle": "뉴스핌",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZERXa21sbkJPNXRMWTZORWlwdTZfN3Y4VjV1cUJWc3hNekd6VjR0ZDhJYW1XYXBJb0JSSzhOSk1DYkFkNC1raUMtR1pwemlOU0ppbUI4M0pSdWFO?oc=5",
-    "articles": [
-      {
-        "title": "\"Bộ Quốc phòng Hoa Kỳ tìm cách loại lực lượng Canada khỏi các cuộc tập trận và tập trận chung lớn... Áp lực mua F-35\" - Newspim",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZERXa21sbkJPNXRMWTZORWlwdTZfN3Y4VjV1cUJWc3hNekd6VjR0ZDhJYW1XYXBJb0JSSzhOSk1DYkFkNC1raUMtR1pwemlOU0ppbUI4M0pSdWFO?oc=5",
-        "publisher": "뉴스핌"
-      }
-    ],
-    "updatedAt": "09/12/2026 03:45 UTC",
-    "collectedAtIso": "2026-12-09T03:45:18.466322+00:00",
-    "publishedAtIso": "2026-12-08T06:10:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-tanksdronesdeploy",
-    "name": "Xe tăng, máy bay không người lái được triển khai trong cuộc diễn tập bắn đạn thật hằng năm ở miền Đông Đài Loan - Focus ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (Focus Taiwan): Xe tăng, máy bay không người lái được triển khai trong cuộc diễn tập bắn đạn thật hằng năm ở miền Đông Đài Loan - Focus Taiwan",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Focus Taiwan",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGRWx1XzFLSkZDczhoa0FrS19Pamg1WnZVNVJfV2VyQVBTcnhpcGNQTU1LemlyOGlrd0tjdjNFT01LZGFFX002RkpIeDBqd3k5dTRmX0lGRQ?oc=5",
-    "articles": [
-      {
-        "title": "Xe tăng, máy bay không người lái được triển khai trong cuộc diễn tập bắn đạn thật hằng năm ở miền Đông Đài Loan - Focus Taiwan",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGRWx1XzFLSkZDczhoa0FrS19Pamg1WnZVNVJfV2VyQVBTcnhpcGNQTU1LemlyOGlrd0tjdjNFT01LZGFFX002RkpIeDBqd3k5dTRmX0lGRQ?oc=5",
-        "publisher": "Focus Taiwan"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T05:01:00+00:00"
-  },
-  {
-    "id": "osint-2026120818-wwesurvivorseries",
-    "name": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park của Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park của Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "TicketNews",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
-    "articles": [
-      {
-        "title": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park của Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
-        "publisher": "TicketNews"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T03:31:09+00:00"
-  },
-  {
-    "id": "osint-2026120818-15",
-    "name": "Báo South China Morning Post: Đài Loan lần đầu tiên triển khai máy bay không người lái tấn công trong cuộc tập trận bắn ",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (UA.NEWS): Báo South China Morning Post: Đài Loan lần đầu tiên triển khai máy bay không người lái tấn công trong cuộc tập trận bắn đạn thật - UA.NEWS",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "UA.NEWS",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnowU01LVTdwMzN0b2NXeHVSVnRjUFNrcS1MR0tudGJzSXFENkZ4cEJkMHNUR0tIazRuLU13UDA4d2t5cjd5a3lrSzY1RW5CRi1hbHg3eFE3Zm9TNnlyeFp4WmluTTFidmFqSUk0WnV1UFdHbGtGZ1IyOUZJT3F5RWU3dXF4RHdmZlJDbkoydFItSUhVdlZ6a0ZRY1l2YzVCT0cycnJqdm5DWmxLMEZRdUwtUXhmSXVkcHRHY21pcmRQSmVV?oc=5",
-    "articles": [
-      {
-        "title": "Báo South China Morning Post: Đài Loan lần đầu tiên triển khai máy bay không người lái tấn công trong cuộc tập trận bắn đạn thật - UA.NEWS",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnowU01LVTdwMzN0b2NXeHVSVnRjUFNrcS1MR0tudGJzSXFENkZ4cEJkMHNUR0tIazRuLU13UDA4d2t5cjd5a3lrSzY1RW5CRi1hbHg3eFE3Zm9TNnlyeFp4WmluTTFidmFqSUk0WnV1UFdHbGtGZ1IyOUZJT3F5RWU3dXF4RHdmZlJDbkoydFItSUhVdlZ6a0ZRY1l2YzVCT0cycnJqdm5DWmxLMEZRdUwtUXhmSXVkcHRHY21pcmRQSmVV?oc=5",
-        "publisher": "UA.NEWS"
-      }
-    ],
-    "updatedAt": "08/12/2026 18:14 UTC",
-    "collectedAtIso": "2026-12-08T18:14:19.632628+00:00",
-    "publishedAtIso": "2026-12-08T03:07:00+00:00"
-  },
-  {
-    "id": "osint-2026120805-nyt",
-    "name": "NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự do Mỹ tổ chức - Report.az",
-    "dates": "Ghi nhận: 08/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Canada",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Report.az): NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự do Mỹ tổ chức - Report.az",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Report.az",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzlxRDBNbmZacDBHVnJWXy1tV3lTc29xaDJoS05MSVVfdzJEaDJFbkgzU2xLdG5LV0ZoY0lFcEl1TS1Iem8xbDZCSHlIdE9KeUZ1YmVKV25veUZxWGp6cWJmMlJHUmZlSkRIQ09fcmJiODVKSExlVkxNelNKY1ZaNXhKLVYzWTJBZ1BqY1piQld1dmZZSzgwOWdzTUNCdDIxZzNsT3hURDRJVlVUaWl2WQ?oc=5",
-    "articles": [
-      {
-        "title": "NYT: Lầu Năm Góc có kế hoạch loại Canada khỏi các cuộc tập trận quân sự do Mỹ tổ chức - Report.az",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzlxRDBNbmZacDBHVnJWXy1tV3lTc29xaDJoS05MSVVfdzJEaDJFbkgzU2xLdG5LV0ZoY0lFcEl1TS1Iem8xbDZCSHlIdE9KeUZ1YmVKV25veUZxWGp6cWJmMlJHUmZlSkRIQ09fcmJiODVKSExlVkxNelNKY1ZaNXhKLVYzWTJBZ1BqY1piQld1dmZZSzgwOWdzTUNCdDIxZzNsT3hURDRJVlVUaWl2WQ?oc=5",
-        "publisher": "Report.az"
-      }
-    ],
-    "updatedAt": "08/12/2026 05:00 UTC",
-    "collectedAtIso": "2026-12-08T05:00:26.662564+00:00",
-    "publishedAtIso": "2026-12-08T02:57:33+00:00"
   }
 ]
