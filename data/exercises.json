@@ -1,5 +1,275 @@
 [
   {
+    "id": "osint-2026121710-10",
+    "name": "\"Việc huấn luyện tàu Liêu Ninh của Trung Quốc ở Tây Thái Bình Dương bị kéo dài...Sử dụng các tuyến đường thay thế đến mi",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Thái Bình Dương (Philippines, Trung Quốc)",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스): \"Việc huấn luyện tàu Liêu Ninh của Trung Quốc ở Tây Thái Bình Dương bị kéo dài...Sử dụng các tuyến đường thay thế đến miền Nam Philippines\" - Yonhap News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "연합뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0za2ItM0dmWGNCblY3SnpwdjZJMVNYbU9yS3I1OUZtdVd2QVphMzVlUmZ6MTZNeTluQko3YUdNZlBXdDU0dDQ1aUdNTVBZcFpNU2s0SldTTW5YdFXSAWBBVV95cUxNT01XdTI3UlphSnNxSVEzYmNYX3BrWUw1dGx6VEhHVi1lcnIzc1Y3NFZ2QjNjV2tLdjNkVml0UE9Mb0ZfYS1vUjg5dnRaRU9KUFV3M01mQzZ4U1JMM204LTg?oc=5",
+    "articles": [
+      {
+        "title": "\"Việc huấn luyện tàu Liêu Ninh của Trung Quốc ở Tây Thái Bình Dương bị kéo dài...Sử dụng các tuyến đường thay thế đến miền Nam Philippines\" - Yonhap News",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0za2ItM0dmWGNCblY3SnpwdjZJMVNYbU9yS3I1OUZtdVd2QVphMzVlUmZ6MTZNeTluQko3YUdNZlBXdDU0dDQ1aUdNTVBZcFpNU2s0SldTTW5YdFXSAWBBVV95cUxNT01XdTI3UlphSnNxSVEzYmNYX3BrWUw1dGx6VEhHVi1lcnIzc1Y3NFZ2QjNjV2tLdjNkVml0UE9Mb0ZfYS1vUjg5dnRaRU9KUFV3M01mQzZ4U1JMM204LTg?oc=5",
+        "publisher": "연합뉴스"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T09:37:55+00:00"
+  },
+  {
+    "id": "osint-2026121710-4",
+    "name": "Lực lượng Phòng vệ Hàng hải Nhật Bản và Cảnh sát biển Nhật Bản tiến hành huấn luyện chung ngoài khơi bờ biển Kochi (15/1",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Biển Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (J ディフェンス ニュース): Lực lượng Phòng vệ Hàng hải Nhật Bản và Cảnh sát biển Nhật Bản tiến hành huấn luyện chung ngoài khơi bờ biển Kochi (15/12) - J Defense News",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "J ディフェンス ニュース",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZUJSa3ZMblNRRjI5UExSMXdaNUhfdVNiZThOcFJMYkVfRHJqSzcwZWJuaHRhOEdnY3lDUXlndElFZzl1Z3FwSVIzbjYxZEVHRDlKN20xdUVWZ0cz?oc=5",
+    "articles": [
+      {
+        "title": "Lực lượng Phòng vệ Hàng hải Nhật Bản và Cảnh sát biển Nhật Bản tiến hành huấn luyện chung ngoài khơi bờ biển Kochi (15/12) - J Defense News",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZUJSa3ZMblNRRjI5UExSMXdaNUhfdVNiZThOcFJMYkVfRHJqSzcwZWJuaHRhOEdnY3lDUXlndElFZzl1Z3FwSVIzbjYxZEVHRDlKN20xdUVWZ0cz?oc=5",
+        "publisher": "J ディフェンス ニュース"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T09:36:23+00:00"
+  },
+  {
+    "id": "osint-2026121710-6",
+    "name": "Mở rộng và làm sâu sắc hơn hợp tác quốc phòng Nhật Bản - Ấn Độ - Trung tâm Nghiên cứu Kinh tế Nhật Bản",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản, Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (公益社団法人 日本経済研究センター): Mở rộng và làm sâu sắc hơn hợp tác quốc phòng Nhật Bản - Ấn Độ - Trung tâm Nghiên cứu Kinh tế Nhật Bản",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "公益社団法人 日本経済研究センター",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQ0NNNDVEOHFwODlTVnNwMGhFdlpwOHNBUHdDOUh3Ni1OYXR3QnpJWDVna0pPcVhOVFZyWVdLM01VSzRmNUU3emVPLXlrbXZTV1RfU2UteW0zeFN1S1FYUHJIRkdTS3d4azZuMHdB?oc=5",
+    "articles": [
+      {
+        "title": "Mở rộng và làm sâu sắc hơn hợp tác quốc phòng Nhật Bản - Ấn Độ - Trung tâm Nghiên cứu Kinh tế Nhật Bản",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pQ0NNNDVEOHFwODlTVnNwMGhFdlpwOHNBUHdDOUh3Ni1OYXR3QnpJWDVna0pPcVhOVFZyWVdLM01VSzRmNUU3emVPLXlrbXZTV1RfU2UteW0zeFN1S1FYUHJIRkdTS3d4azZuMHdB?oc=5",
+        "publisher": "公益社団法人 日本経済研究センター"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T07:30:57+00:00"
+  },
+  {
+    "id": "osint-2026121710-kaist",
+    "name": "Nuôi dưỡng ‘chiến sĩ khoa học’… KAIST, huấn luyện 4 năm cho học viên - Chosun Ilbo",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (조선일보): Nuôi dưỡng ‘chiến sĩ khoa học’… KAIST, huấn luyện 4 năm cho học viên - Chosun Ilbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "조선일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wwLXBKQ3ZnV2Jtc3otQ0E5Z0tTeWp1dDNkLTBwQlNncTZneGI3dVFFU0ZONW1rdG93MVZ6ZGlVbHZadjJMd3g4bzdwVlM0bU41emt4aVpsbk1fWkttdmJ6RFVXSzdYSFl3Q05wZURVbkhTQ2cwaWQ1ZlpsdFdKWjZ4OA?oc=5",
+    "articles": [
+      {
+        "title": "Nuôi dưỡng ‘chiến sĩ khoa học’… KAIST, huấn luyện 4 năm cho học viên - Chosun Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2wwLXBKQ3ZnV2Jtc3otQ0E5Z0tTeWp1dDNkLTBwQlNncTZneGI3dVFFU0ZONW1rdG93MVZ6ZGlVbHZadjJMd3g4bzdwVlM0bU41emt4aVpsbk1fWkttdmJ6RFVXSzdYSFl3Q05wZURVbkhTQ2cwaWQ1ZlpsdFdKWjZ4OA?oc=5",
+        "publisher": "조선일보"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T04:55:27+00:00"
+  },
+  {
+    "id": "osint-2026121710-8",
+    "name": "Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam, Nga",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDByZ1BXUFJNMnB3dHJPUFM4YkluWG1fUlQyYVZwYkktMzdMcElxNzhXbDRJYXhjdm1ObnFaZE5Uek1YT1ZtbGlZaDhqclBIM0xzajh2dHVrdEZIWWk0eUg1cnNtUUdUUzEwMXczcUl1TGhVczNIbkFld3AzZi04Ql9vUWZFbVFxNTFtRVd4ZmJkcHBt?oc=5",
+    "articles": [
+      {
+        "title": "Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDByZ1BXUFJNMnB3dHJPUFM4YkluWG1fUlQyYVZwYkktMzdMcElxNzhXbDRJYXhjdm1ObnFaZE5Uek1YT1ZtbGlZaDhqclBIM0xzajh2dHVrdEZIWWk0eUg1cnNtUUdUUzEwMXczcUl1TGhVczNIbkFld3AzZi04Ql9vUWZFbVFxNTFtRVd4ZmJkcHBt?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T04:39:21+00:00"
+  },
+  {
+    "id": "osint-2026121710-foip",
+    "name": "Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hó",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản, Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝雲デジタル): Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hóa FOIP - Asakumo Digital",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "朝雲デジタル",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Wa0JfSm1NVXhDU0s4NktQaF9yU1R6QTh6QmZTVERPNXhVYkxTQ2drZm1CRUJadVN4UHlwNFVkdFlXVmtRV1Q3LVJXbFZLeHYzdDRwdFlEYw?oc=5",
+    "articles": [
+      {
+        "title": "Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hóa FOIP - Asakumo Digital",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Wa0JfSm1NVXhDU0s4NktQaF9yU1R6QTh6QmZTVERPNXhVYkxTQ2drZm1CRUJadVN4UHlwNFVkdFlXVmtRV1Q3LVJXbFZLeHYzdDRwdFlEYw?oc=5",
+        "publisher": "朝雲デジタル"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T04:21:20+00:00"
+  },
+  {
+    "id": "osint-2026121710-3",
+    "name": "Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - T",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Belarus",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (白俄罗斯新闻): Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - Tin tức Belarus",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "白俄罗斯新闻",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUEVqbmVUZ2VmNEVtVUt2XzVlOXBOZ3AtWkFZWkFhWjdwVE12M1VRNGZNODlNdGVzeWprcEFBUnhlN2xDRXgwRFFNdkVKUmVaVWpfcHpuT19tWXpo?oc=5",
+    "articles": [
+      {
+        "title": "Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - Tin tức Belarus",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUEVqbmVUZ2VmNEVtVUt2XzVlOXBOZ3AtWkFZWkFhWjdwVE12M1VRNGZNODlNdGVzeWprcEFBUnhlN2xDRXgwRFFNdkVKUmVaVWpfcHpuT19tWXpo?oc=5",
+        "publisher": "白俄罗斯新闻"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T03:51:00+00:00"
+  },
+  {
+    "id": "osint-2026121710-11",
+    "name": "Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam, Nga",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDZHeTYxMzgzS1FqckhFTFBySEh3N0FtWWZDZ3A2amtYTXh4dlI3V1AzWFhHQ0IxdnVhazNCYTlENmVRZktVYS1YblJTNFlvVm5wQ0phSzhKbXBidjc4cENJRUR6VVRQVVZmOXhfNm5kOWxlUkdGUWFZcW5oUkc1WGlCbWRvbXhEb1lGRlRWa3ZCY1RIdWd2QVAwLWlMZTg?oc=5",
+    "articles": [
+      {
+        "title": "Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDZHeTYxMzgzS1FqckhFTFBySEh3N0FtWWZDZ3A2amtYTXh4dlI3V1AzWFhHQ0IxdnVhazNCYTlENmVRZktVYS1YblJTNFlvVm5wQ0phSzhKbXBidjc4cENJRUR6VVRQVVZmOXhfNm5kOWxlUkdGUWFZcW5oUkc1WGlCbWRvbXhEb1lGRlRWa3ZCY1RIdWd2QVAwLWlMZTg?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T03:06:33+00:00"
+  },
+  {
+    "id": "osint-2026121710-yucunhgihc",
+    "name": "Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Laodong.vn): Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Laodong.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhvV0JmbFdINXVNeXMzdlNNUXpBTE9zUXBIcVlRZXNJSmpLeXBSZXhTdmFXOU5CRTRNN2JkWjV4MVJYVTJ4ZnBMaGp0N3FUWWRZVC1taHRBLXFSdUtEWUcwM29aM2xUcmwzWTQ5SUQ2aVNzUl9qQnRjTHhlcDdWTzhSaHdsQ3dkSW53RDRTM3d5V3RxVU5nckhjd290OVBvWDZiTndrazNSbk43bmdnZDZ4N3lHZUNfcmxwcA?oc=5",
+    "articles": [
+      {
+        "title": "Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhvV0JmbFdINXVNeXMzdlNNUXpBTE9zUXBIcVlRZXNJSmpLeXBSZXhTdmFXOU5CRTRNN2JkWjV4MVJYVTJ4ZnBMaGp0N3FUWWRZVC1taHRBLXFSdUtEWUcwM29aM2xUcmwzWTQ5SUQ2aVNzUl9qQnRjTHhlcDdWTzhSaHdsQ3dkSW53RDRTM3d5V3RxVU5nckhjd290OVBvWDZiTndrazNSbk43bmdnZDZ4N3lHZUNfcmxwcA?oc=5",
+        "publisher": "Laodong.vn"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T02:27:37+00:00"
+  },
+  {
     "id": "osint-2026121702-tnlahtnhnnga",
     "name": "Tên lửa hạt nhân Nga rời căn cứ, tiến vào các vị trí dã chiến - Laodong.vn",
     "dates": "Ghi nhận: 17/12/2026",
@@ -28,6 +298,36 @@
     "updatedAt": "17/12/2026 02:21 UTC",
     "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
     "publishedAtIso": "2026-12-17T02:13:52+00:00"
+  },
+  {
+    "id": "osint-2026121710-constitutionalcourt",
+    "name": "Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Pháp",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FWXVKdklwQzJxeWlFMWtBQk9OVElteGJzSjA0WFJaN0lJSmsxMHplRGN6cWFLSFR0RTVyRVRKYkxVWDVXOHQ4TXhXYUtUc0tzVlBYT3ZvZw?oc=5",
+    "articles": [
+      {
+        "title": "Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FWXVKdklwQzJxeWlFMWtBQk9OVElteGJzSjA0WFJaN0lJSmsxMHplRGN6cWFLSFR0RTVyRVRKYkxVWDVXOHQ4TXhXYUtUc0tzVlBYT3ZvZw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-17T01:54:08+00:00"
   },
   {
     "id": "osint-2026121702-wargamesgallerydea",
@@ -88,6 +388,96 @@
     "updatedAt": "17/12/2026 02:21 UTC",
     "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
     "publishedAtIso": "2026-12-17T00:00:38+00:00"
+  },
+  {
+    "id": "osint-2026121710-whyoutagecustomers",
+    "name": "Tại sao khách hàng ngừng hoạt động muốn nhiều hơn 'Hãy tin tưởng chúng tôi' - CMSWire",
+    "dates": "Ghi nhận: 16/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (CMSWire): Tại sao khách hàng ngừng hoạt động muốn nhiều hơn 'Hãy tin tưởng chúng tôi' - CMSWire",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "CMSWire",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2ZUc0M0MkY0SFh6N3FsMTI5UTVOZGxnQzU0emQzWE9uZUN6cGJYc1VEZlVrX2pHV1N3c3UtWmxpM2JvOW9DX0FqNXJBbkxRTTRlZkN4R0l2UlNzOWRKeWM0bndtdjlUOVpIN19IdnVzMWM1OXNKdk1Bdkk5VzU3SEhFMFRGRlpKcXNuVXlTendiZlRoaFNCLXNpZ2d6NGpKXzlRclY5X2p3Y3ln?oc=5",
+    "articles": [
+      {
+        "title": "Tại sao khách hàng ngừng hoạt động muốn nhiều hơn 'Hãy tin tưởng chúng tôi' - CMSWire",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2ZUc0M0MkY0SFh6N3FsMTI5UTVOZGxnQzU0emQzWE9uZUN6cGJYc1VEZlVrX2pHV1N3c3UtWmxpM2JvOW9DX0FqNXJBbkxRTTRlZkN4R0l2UlNzOWRKeWM0bndtdjlUOVpIN19IdnVzMWM1OXNKdk1Bdkk5VzU3SEhFMFRGRlpKcXNuVXlTendiZlRoaFNCLXNpZ2d6NGpKXzlRclY5X2p3Y3ln?oc=5",
+        "publisher": "CMSWire"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-16T23:34:25+00:00"
+  },
+  {
+    "id": "osint-2026121710-2",
+    "name": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "dates": "Ghi nhận: 16/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Trung Quốc, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+    "articles": [
+      {
+        "title": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-16T23:33:48+00:00"
+  },
+  {
+    "id": "osint-2026121710-theofficeofreligi",
+    "name": "Văn phòng Các vấn đề Tôn giáo triệu tập Hội nghị thượng đỉnh khai mạc với các Chánh văn phòng - Bộ Chiến tranh Hoa Kỳ (.",
+    "dates": "Ghi nhận: 16/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Văn phòng Các vấn đề Tôn giáo triệu tập Hội nghị thượng đỉnh khai mạc với các Chánh văn phòng - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXNOTDNScS1aUVdpYlRJWGJVSmxXd3JLMHR2TTJYcmxwXzdZcjNaMEJEVTZvMW83MUh2d0tIbmIyOVVzVy1Gd0Y2Q2tLOGY0X3lILVhGWUcyUFlxWW1mYzJLVkVzWkE3Y05sZWw5MThSTjVpVG5OMF9pSHNmbGIxd0dMN0tmZ1l2d0dSTS1RTXJSMXNnbkpESnhZNEdERjU3Qm1JWlZubUU5NXRfbzdPOFRuVW1QbDNKbUdCQm1uZlA3eER1Uzg1ZXNoMWdnRVQtM1RUdQ?oc=5",
+    "articles": [
+      {
+        "title": "Văn phòng Các vấn đề Tôn giáo triệu tập Hội nghị thượng đỉnh khai mạc với các Chánh văn phòng - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXNOTDNScS1aUVdpYlRJWGJVSmxXd3JLMHR2TTJYcmxwXzdZcjNaMEJEVTZvMW83MUh2d0tIbmIyOVVzVy1Gd0Y2Q2tLOGY0X3lILVhGWUcyUFlxWW1mYzJLVkVzWkE3Y05sZWw5MThSTjVpVG5OMF9pSHNmbGIxd0dMN0tmZ1l2d0dSTS1RTXJSMXNnbkpESnhZNEdERjU3Qm1JWlZubUU5NXRfbzdPOFRuVW1QbDNKbUdCQm1uZlA3eER1Uzg1ZXNoMWdnRVQtM1RUdQ?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-16T22:03:16+00:00"
   },
   {
     "id": "osint-2026121702-400",
@@ -779,6 +1169,36 @@
     "publishedAtIso": "2026-12-16T03:14:19+00:00"
   },
   {
+    "id": "osint-2026121710-usmediaoutletexpe",
+    "name": "Phương tiện truyền thông Mỹ kỳ vọng Lee Jung-hoo sẽ ở lại với Giants bất chấp những đồn đoán về thương mại - The Korea H",
+    "dates": "Ghi nhận: 16/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Phương tiện truyền thông Mỹ kỳ vọng Lee Jung-hoo sẽ ở lại với Giants bất chấp những đồn đoán về thương mại - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TY25YaVZmbmRMUjlNb21PTTllLUs1MEhmeDJjYjdtdE5pQ1FzTmxzb3BhN2k2ZG01eHVqdzV5bk1DTWR4UVhsTWFsMTdXV2dhTHpOY2h0bw?oc=5",
+    "articles": [
+      {
+        "title": "Phương tiện truyền thông Mỹ kỳ vọng Lee Jung-hoo sẽ ở lại với Giants bất chấp những đồn đoán về thương mại - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TY25YaVZmbmRMUjlNb21PTTllLUs1MEhmeDJjYjdtdE5pQ1FzTmxzb3BhN2k2ZG01eHVqdzV5bk1DTWR4UVhsTWFsMTdXV2dhTHpOY2h0bw?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-16T03:01:55+00:00"
+  },
+  {
     "id": "osint-2026121602-7",
     "name": "Chiến tranh làm cạn kiệt kho vũ khí châu Âu: Các nước NATO hủy tập trận vì thiếu vũ khí - TSN",
     "dates": "Ghi nhận: 16/12/2026",
@@ -1169,6 +1589,36 @@
     "publishedAtIso": "2026-12-15T09:31:00+00:00"
   },
   {
+    "id": "osint-2026121710-7",
+    "name": "Thành viên Lực lượng Phòng vệ Mặt đất qua đời, Tham mưu trưởng Quân đội nghiêm túc xem xét, ``Các vấn đề trong việc báo ",
+    "dates": "Ghi nhận: 15/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Yahoo!ニュース): Thành viên Lực lượng Phòng vệ Mặt đất qua đời, Tham mưu trưởng Quân đội nghiêm túc xem xét, ``Các vấn đề trong việc báo cáo Bộ trưởng'' Tăng cường hướng dẫn phục vụ (Kosuke Takahashi) - Chuyên gia - Yahoo! Tin tức",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Yahoo!ニュース",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWhFV1pOMWRycnNYa2drdnRDYlVabDhQclU2WjFJX0J4MXFTZkZvcDJhSFh0cDZ3RjVHUTZFb2ZEamhuYmsyQlRhbjlLWWJJUW5PNFJobWhZX1FiQWRSTjBMNEkxU3dHcDR6cnpQbE1CMXRCck5wX1g3cVNkbnMyN19jSkhvaEhf?oc=5",
+    "articles": [
+      {
+        "title": "Thành viên Lực lượng Phòng vệ Mặt đất qua đời, Tham mưu trưởng Quân đội nghiêm túc xem xét, ``Các vấn đề trong việc báo cáo Bộ trưởng'' Tăng cường hướng dẫn phục vụ (Kosuke Takahashi) - Chuyên gia - Yahoo! Tin tức",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWhFV1pOMWRycnNYa2drdnRDYlVabDhQclU2WjFJX0J4MXFTZkZvcDJhSFh0cDZ3RjVHUTZFb2ZEamhuYmsyQlRhbjlLWWJJUW5PNFJobWhZX1FiQWRSTjBMNEkxU3dHcDR6cnpQbE1CMXRCck5wX1g3cVNkbnMyN19jSkhvaEhf?oc=5",
+        "publisher": "Yahoo!ニュース"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-15T09:12:14+00:00"
+  },
+  {
     "id": "osint-2026121602-amidprobeintogsdf",
     "name": "Koizumi nói: Giữa cuộc điều tra về cái chết của sĩ quan GSDF, phát hiện \"vấn đề\" liên lạc",
     "dates": "Ghi nhận: 15/12/2026",
@@ -1227,6 +1677,36 @@
     "updatedAt": "16/12/2026 02:15 UTC",
     "collectedAtIso": "2026-12-16T02:15:34.520428+00:00",
     "publishedAtIso": "2026-12-15T07:08:00+00:00"
+  },
+  {
+    "id": "osint-2026121710-seoulconsidersnew",
+    "name": "Seoul xem xét chỉ huy quân sự mới trong bối cảnh đàm phán với Mỹ về kiểm soát thời chiến - The Japan Times",
+    "dates": "Ghi nhận: 15/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Seoul xem xét chỉ huy quân sự mới trong bối cảnh đàm phán với Mỹ về kiểm soát thời chiến - The Japan Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjVhQmF0aHBmX1VZUEdjMk1OLUhJMnFhc0NGVnM4Sklib3JLVllYZE5QaklZN0dFSVBtVF9BRlZHd0N6TTRNZkVGb1B2UW1WUEF6cUpYcEp2eVpZQ2xSSU0yNmxteVlHSV9NbndkWmtvVmJ3QlhvZVhQRWJMVFFyYmpkdlFDU2RXeDZaSW1ZU29iOTBzUTlUVjRVYVQwOEVBZHc?oc=5",
+    "articles": [
+      {
+        "title": "Seoul xem xét chỉ huy quân sự mới trong bối cảnh đàm phán với Mỹ về kiểm soát thời chiến - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjVhQmF0aHBmX1VZUEdjMk1OLUhJMnFhc0NGVnM4Sklib3JLVllYZE5QaklZN0dFSVBtVF9BRlZHd0N6TTRNZkVGb1B2UW1WUEF6cUpYcEp2eVpZQ2xSSU0yNmxteVlHSV9NbndkWmtvVmJ3QlhvZVhQRWJMVFFyYmpkdlFDU2RXeDZaSW1ZU29iOTBzUTlUVjRVYVQwOEVBZHc?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "17/12/2026 10:56 UTC",
+    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
+    "publishedAtIso": "2026-12-15T07:07:00+00:00"
   },
   {
     "id": "osint-2026121602-sleepbettereatbe",
@@ -1737,275 +2217,5 @@
     "updatedAt": "15/12/2026 05:00 UTC",
     "collectedAtIso": "2026-12-15T05:00:34.587500+00:00",
     "publishedAtIso": "2026-12-14T10:59:23+00:00"
-  },
-  {
-    "id": "osint-2026121505-koizumiannouncessp",
-    "name": "Koizumi công bố cuộc điều tra đặc biệt về cái chết của sĩ quan GSDF trong quá trình 'huấn luyện riêng' - The Japan Times",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Koizumi công bố cuộc điều tra đặc biệt về cái chết của sĩ quan GSDF trong quá trình 'huấn luyện riêng' - The Japan Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0J3QVhaakxUMURJeWNtSktvd0RHNEszOGRMS0ljbjJsaGFLaUU5enYwTTdscmZDUDJtaUpUaUdNV1k2aC14Szg0Wk9nNHlKdFo3a09oNkk5NkNEV2lwQzlfdXFxWV9VcVlMZ3o3RTQ0Z2hHejE1c28wcDdxVzVPSUNEOGMxc19weDhfVkNuMkVrMzFEaGNQWU90aUFaUnFm?oc=5",
-    "articles": [
-      {
-        "title": "Koizumi công bố cuộc điều tra đặc biệt về cái chết của sĩ quan GSDF trong quá trình 'huấn luyện riêng' - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0J3QVhaakxUMURJeWNtSktvd0RHNEszOGRMS0ljbjJsaGFLaUU5enYwTTdscmZDUDJtaUpUaUdNV1k2aC14Szg0Wk9nNHlKdFo3a09oNkk5NkNEV2lwQzlfdXFxWV9VcVlMZ3o3RTQ0Z2hHejE1c28wcDdxVzVPSUNEOGMxc19weDhfVkNuMkVrMzFEaGNQWU90aUFaUnFm?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "15/12/2026 05:00 UTC",
-    "collectedAtIso": "2026-12-15T05:00:34.587500+00:00",
-    "publishedAtIso": "2026-12-14T10:11:00+00:00"
-  },
-  {
-    "id": "osint-2026121622-showrestraintmatu",
-    "name": "Thể hiện sự kiềm chế, chín chắn: Calcutta HC nói với Abhishek Banerjee về những nhận xét của cơ quan tư pháp - The Tribu",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Thể hiện sự kiềm chế, chín chắn: Calcutta HC nói với Abhishek Banerjee về những nhận xét của cơ quan tư pháp - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjBtVFdEbGRVMk5aYTNPSHhrSlJxT3JnSm9UVHM4cHozU1VXWS1POUhGelZLaWJkRkhHeEVLcHNiTmFoR21EcG5venFZTDBJMDdRRWNZWnlfVG0tWktHaERTYVVsTmRhNzlVWXUxWHJmYWd3bjNOR01HZVdQNG5tUWc5TGZsMW45eTJLR0J5SzRodkR5cnRSTDMtajJBYV91TjBHZWJ4Z0J1ZHlud3dKd2JPWENTOGhBVGV2YXVnSC3SAcQBQVVfeXFMTzVNUF9RdzhGNC1lSHdHLWdBOTI2ajR5WFFaeVlZUGs2cV9lcXRtZjdJajFQZS02OEtCVHJ2eXhwZWliY1IydE5zRTZoZDhDSXg0M1dQTjl3MWJiOHdCQ0t3MWpUUmNzSnZJVDF0YkJGYVpIQk9EV0MxT0xBYlR3ekQ5Y0NfbmhEV1o3NFVNUnhxMWJmWnVGTEVtZC1rai05WU9SeERQQTFZR3hkUGVZNXhzOU8xSjBub0g5UlJmazdIY2Z0aA?oc=5",
-    "articles": [
-      {
-        "title": "Thể hiện sự kiềm chế, chín chắn: Calcutta HC nói với Abhishek Banerjee về những nhận xét của cơ quan tư pháp - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjBtVFdEbGRVMk5aYTNPSHhrSlJxT3JnSm9UVHM4cHozU1VXWS1POUhGelZLaWJkRkhHeEVLcHNiTmFoR21EcG5venFZTDBJMDdRRWNZWnlfVG0tWktHaERTYVVsTmRhNzlVWXUxWHJmYWd3bjNOR01HZVdQNG5tUWc5TGZsMW45eTJLR0J5SzRodkR5cnRSTDMtajJBYV91TjBHZWJ4Z0J1ZHlud3dKd2JPWENTOGhBVGV2YXVnSC3SAcQBQVVfeXFMTzVNUF9RdzhGNC1lSHdHLWdBOTI2ajR5WFFaeVlZUGs2cV9lcXRtZjdJajFQZS02OEtCVHJ2eXhwZWliY1IydE5zRTZoZDhDSXg0M1dQTjl3MWJiOHdCQ0t3MWpUUmNzSnZJVDF0YkJGYVpIQk9EV0MxT0xBYlR3ekQ5Y0NfbmhEV1o3NFVNUnhxMWJmWnVGTEVtZC1rai05WU9SeERQQTFZR3hkUGVZNXhzOU8xSjBub0g5UlJmazdIY2Z0aA?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "16/12/2026 22:11 UTC",
-    "collectedAtIso": "2026-12-16T22:11:18.692316+00:00",
-    "publishedAtIso": "2026-12-14T09:28:27+00:00"
-  },
-  {
-    "id": "osint-2026121505-730307",
-    "name": "307 thành viên khóa 730 hải quân hoàn thành... Hoàn thành đợt tuyển quân cuối cùng trong năm - Korea Top News Co., Ltd.",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (㈜한국탑뉴스): 307 thành viên khóa 730 hải quân hoàn thành... Hoàn thành đợt tuyển quân cuối cùng trong năm - Korea Top News Co., Ltd.",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 307,
-    "nationsCount": 1,
-    "sourceTitle": "㈜한국탑뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KY0lCTnR6akgzbXNGZ3RiejVGMVFkR2RWWEI3d0l2QUszd3lHTkRoSGlvVEdoY2Y0bFhQdF9CQk14SXM4bWQxN20wUm1vNnpKTnFpUzJKSG5CRUpqMW00SlJn?oc=5",
-    "articles": [
-      {
-        "title": "307 thành viên khóa 730 hải quân hoàn thành... Hoàn thành đợt tuyển quân cuối cùng trong năm - Korea Top News Co., Ltd.",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KY0lCTnR6akgzbXNGZ3RiejVGMVFkR2RWWEI3d0l2QUszd3lHTkRoSGlvVEdoY2Y0bFhQdF9CQk14SXM4bWQxN20wUm1vNnpKTnFpUzJKSG5CRUpqMW00SlJn?oc=5",
-        "publisher": "㈜한국탑뉴스"
-      }
-    ],
-    "updatedAt": "15/12/2026 05:00 UTC",
-    "collectedAtIso": "2026-12-15T05:00:34.587500+00:00",
-    "publishedAtIso": "2026-12-14T08:08:06+00:00"
-  },
-  {
-    "id": "osint-2026121505-24",
-    "name": "Lý do tại sao thời gian phục vụ nên rút ngắn xuống còn 24 tháng... “Đó phải là một hệ thống lựa chọn hơn là ý thức trách",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (경기메디뉴스): Lý do tại sao thời gian phục vụ nên rút ngắn xuống còn 24 tháng... “Đó phải là một hệ thống lựa chọn hơn là ý thức trách nhiệm” - Kyunggi Medi News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "경기메디뉴스",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wZzQ5LWtvWWlUVm0zVGJwTXR3ZUxpd0lIbC1LcHBKYjZ0UnpLTXlTUUVVaWFIQW1VdEJJV2RKbWd4Skd3QjNfM1ZSRmpNTVBjSE9zeVVNbXI2UGd3MXVxT2l0ejNLZw?oc=5",
-    "articles": [
-      {
-        "title": "Lý do tại sao thời gian phục vụ nên rút ngắn xuống còn 24 tháng... “Đó phải là một hệ thống lựa chọn hơn là ý thức trách nhiệm” - Kyunggi Medi News",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wZzQ5LWtvWWlUVm0zVGJwTXR3ZUxpd0lIbC1LcHBKYjZ0UnpLTXlTUUVVaWFIQW1VdEJJV2RKbWd4Skd3QjNfM1ZSRmpNTVBjSE9zeVVNbXI2UGd3MXVxT2l0ejNLZw?oc=5",
-        "publisher": "경기메디뉴스"
-      }
-    ],
-    "updatedAt": "15/12/2026 05:00 UTC",
-    "collectedAtIso": "2026-12-15T05:00:34.587500+00:00",
-    "publishedAtIso": "2026-12-14T06:52:29+00:00"
-  },
-  {
-    "id": "osint-2026121406-8ufs",
-    "name": "Trong cuộc diễn tập mô phỏng UFS hồi tháng 8, Seoul bị Triều Tiên chọc thủng tận cửa nhà - Chosun Ilbo bản Trung Quốc",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Triều Tiên",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Trong cuộc diễn tập mô phỏng UFS hồi tháng 8, Seoul bị Triều Tiên chọc thủng tận cửa nhà - Chosun Ilbo bản Trung Quốc",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "朝鮮日報中文版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVJyYkllQldQdm9JN0RnTmdBcmhxWXlvVjR5cUYzSFlLbC1uV2dURGpmajVua0wxWldsSjJic21qWUJBa1BKSWtrSURlQk1zMHVSb1ZPM0VORDdtbkh4WGJqdzlCUFpMMG1yOVZqX2x2T2dUcGU5eE1zM1AxNkRxS2hKNTBUYnJGeTQ3Rm84c284b2JtT0xKeEJuNEJkYUNR?oc=5",
-    "articles": [
-      {
-        "title": "Trong cuộc diễn tập mô phỏng UFS hồi tháng 8, Seoul bị Triều Tiên chọc thủng tận cửa nhà - Chosun Ilbo bản Trung Quốc",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVJyYkllQldQdm9JN0RnTmdBcmhxWXlvVjR5cUYzSFlLbC1uV2dURGpmajVua0wxWldsSjJic21qWUJBa1BKSWtrSURlQk1zMHVSb1ZPM0VORDdtbkh4WGJqdzlCUFpMMG1yOVZqX2x2T2dUcGU5eE1zM1AxNkRxS2hKNTBUYnJGeTQ3Rm84c284b2JtT0xKeEJuNEJkYUNR?oc=5",
-        "publisher": "朝鮮日報中文版"
-      }
-    ],
-    "updatedAt": "14/12/2026 06:24 UTC",
-    "collectedAtIso": "2026-12-14T06:24:41.906937+00:00",
-    "publishedAtIso": "2026-12-14T06:16:50+00:00"
-  },
-  {
-    "id": "osint-2026121406-8",
-    "name": "Tàu khu trục \"Takanami\" của MSDF tiến hành huấn luyện chung với tàu sân bay Mỹ \"George Washington\" và các tàu khác ở khu",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (J ディフェンス ニュース): Tàu khu trục \"Takanami\" của MSDF tiến hành huấn luyện chung với tàu sân bay Mỹ \"George Washington\" và các tàu khác ở khu vực phía nam Kanto (ngày 9 và 10 tháng 12) - J Defense News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "J ディフェンス ニュース",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NMG51ZjNScVN2b0JMN2VkMnAyVm82ODZjYUFWUlhRMDhfS2tvY2pfNWpmRldUMUtZbmFBM05pV3ZtTjdfWGZ2c3VleFNIOHNtdU9JYkxESWdoN1BF?oc=5",
-    "articles": [
-      {
-        "title": "Tàu khu trục \"Takanami\" của MSDF tiến hành huấn luyện chung với tàu sân bay Mỹ \"George Washington\" và các tàu khác ở khu vực phía nam Kanto (ngày 9 và 10 tháng 12) - J Defense News",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NMG51ZjNScVN2b0JMN2VkMnAyVm82ODZjYUFWUlhRMDhfS2tvY2pfNWpmRldUMUtZbmFBM05pV3ZtTjdfWGZ2c3VleFNIOHNtdU9JYkxESWdoN1BF?oc=5",
-        "publisher": "J ディフェンス ニュース"
-      }
-    ],
-    "updatedAt": "14/12/2026 06:24 UTC",
-    "collectedAtIso": "2026-12-14T06:24:41.906937+00:00",
-    "publishedAtIso": "2026-12-14T06:00:00+00:00"
-  },
-  {
-    "id": "osint-2026121702-6",
-    "name": "Các trang thiết bị thế hệ thứ sáu mà Trung Quốc đại lục đang chuẩn bị thực ra không liên quan gì đến Đài Loan - Quân sự ",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (中华军事): Các trang thiết bị thế hệ thứ sáu mà Trung Quốc đại lục đang chuẩn bị thực ra không liên quan gì đến Đài Loan - Quân sự Trung Hoa",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "中华军事",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZ0xVd3JKdEZUdDFjT3VUOTEybUFKdE9SbzBlOUl3ZFZrWUU0elFVT1ZPblRVa0UxU3ktS1dnQ3ljdkJmV2VOQklOdnFVOHVwM2pBOVJlZ0xLUXB3XzhhNWx6U0FpcmxZNi1PRTJ4SQ?oc=5",
-    "articles": [
-      {
-        "title": "Các trang thiết bị thế hệ thứ sáu mà Trung Quốc đại lục đang chuẩn bị thực ra không liên quan gì đến Đài Loan - Quân sự Trung Hoa",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDZ0xVd3JKdEZUdDFjT3VUOTEybUFKdE9SbzBlOUl3ZFZrWUU0elFVT1ZPblRVa0UxU3ktS1dnQ3ljdkJmV2VOQklOdnFVOHVwM2pBOVJlZ0xLUXB3XzhhNWx6U0FpcmxZNi1PRTJ4SQ?oc=5",
-        "publisher": "中华军事"
-      }
-    ],
-    "updatedAt": "17/12/2026 02:21 UTC",
-    "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
-    "publishedAtIso": "2026-12-14T05:16:12+00:00"
-  },
-  {
-    "id": "osint-2026121505-jcschiefnomineeno",
-    "name": "Ứng cử viên trưởng JCS lưu ý 'phương pháp, hình thức phù hợp' cho cuộc tập trận chung với Mỹ - The Korea Herald",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Ứng cử viên trưởng JCS lưu ý 'phương pháp, hình thức phù hợp' cho cuộc tập trận chung với Mỹ - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFMV9RZ1l1a0p0MXlJZkt2alNkUzNJRWd6RmhYcHlqbWlhQl9Mc2VlWjBGTXR4MnJjTkxlM2NTODBtdXZ4TVc2MmJVSXoxa1IzYVB0VENVTQ?oc=5",
-    "articles": [
-      {
-        "title": "Ứng cử viên trưởng JCS lưu ý 'phương pháp, hình thức phù hợp' cho cuộc tập trận chung với Mỹ - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFMV9RZ1l1a0p0MXlJZkt2alNkUzNJRWd6RmhYcHlqbWlhQl9Mc2VlWjBGTXR4MnJjTkxlM2NTODBtdXZ4TVc2MmJVSXoxa1IzYVB0VENVTQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "15/12/2026 05:00 UTC",
-    "collectedAtIso": "2026-12-15T05:00:34.587500+00:00",
-    "publishedAtIso": "2026-12-14T04:49:44+00:00"
-  },
-  {
-    "id": "osint-2026121406-israelnavyconducts",
-    "name": "Hải quân Israel tiến hành tập trận chung cùng Hải quân Hy Lạp - The Jerusalem Post",
-    "dates": "Ghi nhận: 14/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Hy Lạp, Israel",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Jerusalem Post): Hải quân Israel tiến hành tập trận chung cùng Hải quân Hy Lạp - The Jerusalem Post",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "The Jerusalem Post",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10dFY2WGxhQjFMckMzdGhwYS1wT254eTlENVMtak9RRTNPQWtQdWFVRm5YbkZqQUJ5NVpUUlF0Yk5zalRINDJkR0oxT1Q0Mkl4cERnNlpCU09Ib3NURDdkbzRydmIwdFJwRl9fSFd3?oc=5",
-    "articles": [
-      {
-        "title": "Hải quân Israel tiến hành tập trận chung cùng Hải quân Hy Lạp - The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10dFY2WGxhQjFMckMzdGhwYS1wT254eTlENVMtak9RRTNPQWtQdWFVRm5YbkZqQUJ5NVpUUlF0Yk5zalRINDJkR0oxT1Q0Mkl4cERnNlpCU09Ib3NURDdkbzRydmIwdFJwRl9fSFd3?oc=5",
-        "publisher": "The Jerusalem Post"
-      }
-    ],
-    "updatedAt": "14/12/2026 06:24 UTC",
-    "collectedAtIso": "2026-12-14T06:24:41.906937+00:00",
-    "publishedAtIso": "2026-12-14T04:39:04+00:00"
   }
 ]
