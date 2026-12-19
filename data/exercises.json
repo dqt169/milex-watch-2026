@@ -1,5 +1,65 @@
 [
   {
+    "id": "osint-2026121922-4",
+    "name": "[Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về ",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (沖縄タイムス社): [Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về phía trước Lo ngại rằng khả năng tiếp nhận của hòn đảo sẽ bị vượt quá Phản ứng dữ dội của địa phương trước \"những sai lầm\" Mở rộng tập trận chung - Okinawa Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "沖縄タイムス社",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
+    "articles": [
+      {
+        "title": "[Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về phía trước Lo ngại rằng khả năng tiếp nhận của hòn đảo sẽ bị vượt quá Phản ứng dữ dội của địa phương trước \"những sai lầm\" Mở rộng tập trận chung - Okinawa Times",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
+        "publisher": "沖縄タイムス社"
+      }
+    ],
+    "updatedAt": "19/12/2026 22:59 UTC",
+    "collectedAtIso": "2026-12-19T22:59:30.787914+00:00",
+    "publishedAtIso": "2026-12-19T19:00:00+00:00"
+  },
+  {
+    "id": "osint-2026121922-2",
+    "name": "Cuộc tập trận chung Mỹ-Nhật! Chúng tôi có đang theo dõi chặt chẽ bạn không? - Khách hàng Tin tức NetEase",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (网易新闻客户端): Cuộc tập trận chung Mỹ-Nhật! Chúng tôi có đang theo dõi chặt chẽ bạn không? - Khách hàng Tin tức NetEase",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "网易新闻客户端",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nWE9kTV81OHpGcVZBSzNxNl9kODBxbFZyOUVIVThULXctMW9udURSMmZuaGN3NGZJZ3Q0RE93YkV4OTVKRUdZbXNoQ0J2Mmw2TEdB?oc=5",
+    "articles": [
+      {
+        "title": "Cuộc tập trận chung Mỹ-Nhật! Chúng tôi có đang theo dõi chặt chẽ bạn không? - Khách hàng Tin tức NetEase",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nWE9kTV81OHpGcVZBSzNxNl9kODBxbFZyOUVIVThULXctMW9udURSMmZuaGN3NGZJZ3Q0RE93YkV4OTVKRUdZbXNoQ0J2Mmw2TEdB?oc=5",
+        "publisher": "网易新闻客户端"
+      }
+    ],
+    "updatedAt": "19/12/2026 22:59 UTC",
+    "collectedAtIso": "2026-12-19T22:59:30.787914+00:00",
+    "publishedAtIso": "2026-12-19T16:24:11+00:00"
+  },
+  {
     "id": "osint-2026121914-4",
     "name": "Nga và Việt Nam tổ chức diễn tập chung về an ninh sinh học tại Lạng Sơn - spbdnevnik.ru",
     "dates": "Ghi nhận: 19/12/2026",
@@ -118,6 +178,36 @@
     "updatedAt": "19/12/2026 14:05 UTC",
     "collectedAtIso": "2026-12-19T14:05:57.805607+00:00",
     "publishedAtIso": "2026-12-19T09:15:00+00:00"
+  },
+  {
+    "id": "osint-2026121922-delhipolicefilefi",
+    "name": "Cảnh sát Delhi nộp hồ sơ FIR chống lại Sonia Gandhi về cáo buộc ghi danh cử tri trước khi có quốc tịch - The Tribune",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Cảnh sát Delhi nộp hồ sơ FIR chống lại Sonia Gandhi về cáo buộc ghi danh cử tri trước khi có quốc tịch - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHBvXzE2bGRCSGNySVhMa2hyZG5zMGMwUUJRVmJxYU05cmRyZjJPUXhjQkZTVEkzbTlBU3pRVUdQZ3dnYzBaejhyRkxPZ1oxSklPSjE5SHFSOHNCU0p3Y0NULWljbjB6ZjlTSDAzWXVVaG5mQVhRZUJYYzQ5TW94RGJQcEcwZ3FXOUh1MGU3enNyZUVxSWo0RDAyd1pHcGJwamRFakxB0gGqAUFVX3lxTE4xRVdDVVN5Qm9KUlNYeTRWYnR3bFJXN29vVjZpMllqeE9DNkwzVFVFd3p3YWxMWll5R0RZeFk5X2pJVzA0RnJsUDRyT01tQjZzbjBtdGFOa0xySEZQYnV5cTdQSVlIV0kzRm9wT05YSHRSX3BJUlZSVWtoV0xacnJiR2JZSUVIaHNPWmdaYTQ1eHRjakdYMG5mWC1MMHNmZW1XMFJWMzNQUDZR?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh sát Delhi nộp hồ sơ FIR chống lại Sonia Gandhi về cáo buộc ghi danh cử tri trước khi có quốc tịch - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHBvXzE2bGRCSGNySVhMa2hyZG5zMGMwUUJRVmJxYU05cmRyZjJPUXhjQkZTVEkzbTlBU3pRVUdQZ3dnYzBaejhyRkxPZ1oxSklPSjE5SHFSOHNCU0p3Y0NULWljbjB6ZjlTSDAzWXVVaG5mQVhRZUJYYzQ5TW94RGJQcEcwZ3FXOUh1MGU3enNyZUVxSWo0RDAyd1pHcGJwamRFakxB0gGqAUFVX3lxTE4xRVdDVVN5Qm9KUlNYeTRWYnR3bFJXN29vVjZpMllqeE9DNkwzVFVFd3p3YWxMWll5R0RZeFk5X2pJVzA0RnJsUDRyT01tQjZzbjBtdGFOa0xySEZQYnV5cTdQSVlIV0kzRm9wT05YSHRSX3BJUlZSVWtoV0xacnJiR2JZSUVIaHNPWmdaYTQ1eHRjakdYMG5mWC1MMHNmZW1XMFJWMzNQUDZR?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "19/12/2026 22:59 UTC",
+    "collectedAtIso": "2026-12-19T22:59:30.787914+00:00",
+    "publishedAtIso": "2026-12-19T08:51:22+00:00"
   },
   {
     "id": "osint-2026121914-2027",
@@ -928,6 +1018,36 @@
     "updatedAt": "18/12/2026 14:58 UTC",
     "collectedAtIso": "2026-12-18T14:58:51.493913+00:00",
     "publishedAtIso": "2026-12-18T09:06:50+00:00"
+  },
+  {
+    "id": "osint-2026121922-oncngtccab",
+    "name": "Đoàn công tác của Bộ Quốc phòng kiểm tra chuẩn bị diễn tập khu vực phòng thủ tỉnh Hà Tĩnh - Cổng thông tin điện tử tỉnh ",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Cổng thông tin điện tử tỉnh Hà Tĩnh): Đoàn công tác của Bộ Quốc phòng kiểm tra chuẩn bị diễn tập khu vực phòng thủ tỉnh Hà Tĩnh - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHUyV2dKbHZ5MFlXYW1OUVNxSUFCNHFXTTNYRmlUdUpza3NCRl9uWmxscDBpMGQwcGdCUDJ4NDhoTkI2azh0UkYzVHkxSkx5bVl0N284cHdVa3hsRHB4YndhYkEtZFJGTXpaMWxmV0Q4OGlzdzdIOFA4Z29fbEh1b0l3R29teVR1NjNvTUdNQWxSeGhxZUw2REtndG95eGRWbFRjUVZCdTczX1hScGl2dVVWTDNmLWE2ZW56YWZnMA?oc=5",
+    "articles": [
+      {
+        "title": "Đoàn công tác của Bộ Quốc phòng kiểm tra chuẩn bị diễn tập khu vực phòng thủ tỉnh Hà Tĩnh - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHUyV2dKbHZ5MFlXYW1OUVNxSUFCNHFXTTNYRmlUdUpza3NCRl9uWmxscDBpMGQwcGdCUDJ4NDhoTkI2azh0UkYzVHkxSkx5bVl0N284cHdVa3hsRHB4YndhYkEtZFJGTXpaMWxmV0Q4OGlzdzdIOFA4Z29fbEh1b0l3R29teVR1NjNvTUdNQWxSeGhxZUw2REtndG95eGRWbFRjUVZCdTczX1hScGl2dVVWTDNmLWE2ZW56YWZnMA?oc=5",
+        "publisher": "Cổng thông tin điện tử tỉnh Hà Tĩnh"
+      }
+    ],
+    "updatedAt": "19/12/2026 22:59 UTC",
+    "collectedAtIso": "2026-12-19T22:59:30.787914+00:00",
+    "publishedAtIso": "2026-12-18T08:00:00+00:00"
   },
   {
     "id": "osint-2026121914-roadtosurvivorser",
@@ -2278,125 +2398,5 @@
     "updatedAt": "17/12/2026 10:56 UTC",
     "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
     "publishedAtIso": "2026-12-17T04:21:20+00:00"
-  },
-  {
-    "id": "osint-2026121710-3",
-    "name": "Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - T",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Belarus",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (白俄罗斯新闻): Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - Tin tức Belarus",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "白俄罗斯新闻",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUEVqbmVUZ2VmNEVtVUt2XzVlOXBOZ3AtWkFZWkFhWjdwVE12M1VRNGZNODlNdGVzeWprcEFBUnhlN2xDRXgwRFFNdkVKUmVaVWpfcHpuT19tWXpo?oc=5",
-    "articles": [
-      {
-        "title": "Lukashenko: Vấn đề giải trừ vũ khí phải được đưa trở lại chương trình nghị sự của các cuộc thảo luận về an ninh Á-Âu - Tin tức Belarus",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUEVqbmVUZ2VmNEVtVUt2XzVlOXBOZ3AtWkFZWkFhWjdwVE12M1VRNGZNODlNdGVzeWprcEFBUnhlN2xDRXgwRFFNdkVKUmVaVWpfcHpuT19tWXpo?oc=5",
-        "publisher": "白俄罗斯新闻"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T03:51:00+00:00"
-  },
-  {
-    "id": "osint-2026121710-11",
-    "name": "Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Việt Nam, Nga",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Vietnam.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDZHeTYxMzgzS1FqckhFTFBySEh3N0FtWWZDZ3A2amtYTXh4dlI3V1AzWFhHQ0IxdnVhazNCYTlENmVRZktVYS1YblJTNFlvVm5wQ0phSzhKbXBidjc4cENJRUR6VVRQVVZmOXhfNm5kOWxlUkdGUWFZcW5oUkc1WGlCbWRvbXhEb1lGRlRWa3ZCY1RIdWd2QVAwLWlMZTg?oc=5",
-    "articles": [
-      {
-        "title": "Ảnh cận cảnh cuộc tập trận lực lượng hạt nhân chiến lược của Nga tiến hành ở Siberia. - Việt Nam.vn",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDZHeTYxMzgzS1FqckhFTFBySEh3N0FtWWZDZ3A2amtYTXh4dlI3V1AzWFhHQ0IxdnVhazNCYTlENmVRZktVYS1YblJTNFlvVm5wQ0phSzhKbXBidjc4cENJRUR6VVRQVVZmOXhfNm5kOWxlUkdGUWFZcW5oUkc1WGlCbWRvbXhEb1lGRlRWa3ZCY1RIdWd2QVAwLWlMZTg?oc=5",
-        "publisher": "Vietnam.vn"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T03:06:33+00:00"
-  },
-  {
-    "id": "osint-2026121710-yucunhgihc",
-    "name": "Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Laodong.vn): Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Laodong.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhvV0JmbFdINXVNeXMzdlNNUXpBTE9zUXBIcVlRZXNJSmpLeXBSZXhTdmFXOU5CRTRNN2JkWjV4MVJYVTJ4ZnBMaGp0N3FUWWRZVC1taHRBLXFSdUtEWUcwM29aM2xUcmwzWTQ5SUQ2aVNzUl9qQnRjTHhlcDdWTzhSaHdsQ3dkSW53RDRTM3d5V3RxVU5nckhjd290OVBvWDZiTndrazNSbk43bmdnZDZ4N3lHZUNfcmxwcA?oc=5",
-    "articles": [
-      {
-        "title": "Yêu cầu đánh giá học viên theo học Chương trình giáo dục thường xuyên cấp THCS, THPT - Laodong.vn",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhvV0JmbFdINXVNeXMzdlNNUXpBTE9zUXBIcVlRZXNJSmpLeXBSZXhTdmFXOU5CRTRNN2JkWjV4MVJYVTJ4ZnBMaGp0N3FUWWRZVC1taHRBLXFSdUtEWUcwM29aM2xUcmwzWTQ5SUQ2aVNzUl9qQnRjTHhlcDdWTzhSaHdsQ3dkSW53RDRTM3d5V3RxVU5nckhjd290OVBvWDZiTndrazNSbk43bmdnZDZ4N3lHZUNfcmxwcA?oc=5",
-        "publisher": "Laodong.vn"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T02:27:37+00:00"
-  },
-  {
-    "id": "osint-2026121808-2",
-    "name": "Cảnh báo hàng hải! Cấm đi vào một số vùng biển ở Biển Đông để tiến hành các hoạt động huấn luyện quân sự - Báo Kinh Thàn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Đông, Biển Hoa Đông",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (京报网): Cảnh báo hàng hải! Cấm đi vào một số vùng biển ở Biển Đông để tiến hành các hoạt động huấn luyện quân sự - Báo Kinh Thành",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "京报网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDFWLXc0Q3ZiSWw1bll6bkFyMTRFM2Ffc3Z3YmZUc1JyYURVUjVTcmV4aTdHWGlpa185S0NxYmw3S2xLZTFQRGZ2Ym9LbzlORl9Hd2JiY21QSmZkSjNBSDROWmN4NWtRTlZnbXhXYVZrLTB3eS02UkhIZG43ZnpEMVBUdFpzZ1h1UWNhUGxBaE53NTQ?oc=5",
-    "articles": [
-      {
-        "title": "Cảnh báo hàng hải! Cấm đi vào một số vùng biển ở Biển Đông để tiến hành các hoạt động huấn luyện quân sự - Báo Kinh Thành",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDFWLXc0Q3ZiSWw1bll6bkFyMTRFM2Ffc3Z3YmZUc1JyYURVUjVTcmV4aTdHWGlpa185S0NxYmw3S2xLZTFQRGZ2Ym9LbzlORl9Hd2JiY21QSmZkSjNBSDROWmN4NWtRTlZnbXhXYVZrLTB3eS02UkhIZG43ZnpEMVBUdFpzZ1h1UWNhUGxBaE53NTQ?oc=5",
-        "publisher": "京报网"
-      }
-    ],
-    "updatedAt": "18/12/2026 08:09 UTC",
-    "collectedAtIso": "2026-12-18T08:09:35.440893+00:00",
-    "publishedAtIso": "2026-12-17T02:18:16+00:00"
   }
 ]
