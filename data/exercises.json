@@ -1,5 +1,65 @@
 [
   {
+    "id": "osint-2026121907-3",
+    "name": "Mỹ sẽ cử Thủy quân lục chiến đến căn cứ Vịnh Guantanamo để tập trận - Report.az",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (Report.az): Mỹ sẽ cử Thủy quân lục chiến đến căn cứ Vịnh Guantanamo để tập trận - Report.az",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Report.az",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDl6OUsxZWM5V2tGMm5FVmpfbWJSbUNaNkkxSmVHdEhPSTllSEF2NTVuNGxxbXJua1pLSTVHQXdUdTlNSjFSOFBraEpxSXJ4TnNvTWVxanN3YllMSXd3bDgyMHZkbkFFZTRQNkRqOWY4U0V3eFR3S240RUtPc2dSNngxZmdZTEhuZUxtRGg2Si1XazZqYmd5R3JvaWRTWUZHSGw0TW9NdlBBak1E?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ sẽ cử Thủy quân lục chiến đến căn cứ Vịnh Guantanamo để tập trận - Report.az",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDl6OUsxZWM5V2tGMm5FVmpfbWJSbUNaNkkxSmVHdEhPSTllSEF2NTVuNGxxbXJua1pLSTVHQXdUdTlNSjFSOFBraEpxSXJ4TnNvTWVxanN3YllMSXd3bDgyMHZkbkFFZTRQNkRqOWY4U0V3eFR3S240RUtPc2dSNngxZmdZTEhuZUxtRGg2Si1XazZqYmd5R3JvaWRTWUZHSGw0TW9NdlBBak1E?oc=5",
+        "publisher": "Report.az"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-19T04:13:11+00:00"
+  },
+  {
+    "id": "osint-2026121907-500",
+    "name": "Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Sohu): Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Sohu",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzdOYkxkcDBJa0REV19mZ3Q0QUpTWlVUQWRsbDQzSVFDRkdHV3ZuY1BBRHJPYlNFWDJKMllMTGFycG9NZGFjWVp1ajc2M1Z4VkNMcDhpMTNWcDRvY0pmOUtVMlR1NW9iZmJNV1B4SGl6ZXJYN1poN2gtS2FVMlhLdGU1ZUdmeENhY09mXw?oc=5",
+    "articles": [
+      {
+        "title": "Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzdOYkxkcDBJa0REV19mZ3Q0QUpTWlVUQWRsbDQzSVFDRkdHV3ZuY1BBRHJPYlNFWDJKMllMTGFycG9NZGFjWVp1ajc2M1Z4VkNMcDhpMTNWcDRvY0pmOUtVMlR1NW9iZmJNV1B4SGl6ZXJYN1poN2gtS2FVMlhLdGU1ZUdmeENhY09mXw?oc=5",
+        "publisher": "Sohu"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-19T02:10:50+00:00"
+  },
+  {
     "id": "osint-2026121901-contractsfordec1",
     "name": "Hợp đồng cho ngày 18 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
     "dates": "Ghi nhận: 18/12/2026",
@@ -178,6 +238,36 @@
     "updatedAt": "18/12/2026 20:29 UTC",
     "collectedAtIso": "2026-12-18T20:29:59.662162+00:00",
     "publishedAtIso": "2026-12-18T17:11:47+00:00"
+  },
+  {
+    "id": "osint-2026121907-qunkhu7tptrung",
+    "name": "Quân khu 7 tập trung nâng cao trình độ đội ngũ cán bộ - Quân Khu 7 Online",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Quân Khu 7 Online): Quân khu 7 tập trung nâng cao trình độ đội ngũ cán bộ - Quân Khu 7 Online",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Quân Khu 7 Online",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkFNTG1aWjVzWG44cDhCNkotSjlsVVlldzh5dWZtSjVkXzV0UXZESkJIQ3JHd3hBVjhtUnBrYmRvVmxlZ3ZPdDg2R2k2a0hLVlM5SGVyZHZLd3VJN1JfUTA1T3doNE00SEp3aXBVeVo1T2Z3VGI1YzNXMGI4d3VwSGVBWHFMUXlnUEp5S1pjZmVjb2VQdnY0RWNZWTR5SUM4NVRJRDNB?oc=5",
+    "articles": [
+      {
+        "title": "Quân khu 7 tập trung nâng cao trình độ đội ngũ cán bộ - Quân Khu 7 Online",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkFNTG1aWjVzWG44cDhCNkotSjlsVVlldzh5dWZtSjVkXzV0UXZESkJIQ3JHd3hBVjhtUnBrYmRvVmxlZ3ZPdDg2R2k2a0hLVlM5SGVyZHZLd3VJN1JfUTA1T3doNE00SEp3aXBVeVo1T2Z3VGI1YzNXMGI4d3VwSGVBWHFMUXlnUEp5S1pjZmVjb2VQdnY0RWNZWTR5SUM4NVRJRDNB?oc=5",
+        "publisher": "Quân Khu 7 Online"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-18T15:36:00+00:00"
   },
   {
     "id": "osint-2026121820-huntingtontwpfire",
@@ -750,6 +840,36 @@
     "publishedAtIso": "2026-12-18T04:49:33+00:00"
   },
   {
+    "id": "osint-2026121907-2usservicemembers",
+    "name": "2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Vid",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ABC News - Breaking News, Latest News and Videos): 2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Videos",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "ABC News - Breaking News, Latest News and Videos",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnluUU84aHI0VU1SdHE2M1hGRjRnYkxUZ19sX3NaMjNQQlBtNFNlY3RyYnN6WmI4WkRrd1pxTW9adjRrQ1Zid29tRFQ1YXY1a2NXTzFqM1F4b1RzV3hWOGE2V0xIQ2N4OUQ0NnlwcVU4eWpOT2ZxYnowcWE2dC1GYnFYUzF2N0JYXzNHY1ZtS21uOUpCZlRrWkY3VUp5bVk0VENlVDIxRzBra25PbVlDek9B0gG3AUFVX3lxTE9ETmF2TEM0YmR2dkxRc0wzUGIxTzJzTm9kUFRPaVJMNnlLdzlHWUV6TEhRcW5uZ054c24yOWc0bUg2bXlZdkJwek9YVFVjOVVjTzlkUVl3R1AyNjMyRVZyX09CcXpIcTlZWnowRFhUdERNQVI1LXVhSjUtWUF1SF92QUo2UTQ2UHQ5TUlvTFNxYy1kYU45ckNZTnpaRk14cTZFeC1ucG1YY0VpUWhMSUpOM041WHRSTQ?oc=5",
+    "articles": [
+      {
+        "title": "2 quân nhân Mỹ mất tích ở Maroc trong cuộc tập trận quân sự đa quốc gia - ABC News - Breaking News, Popular News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnluUU84aHI0VU1SdHE2M1hGRjRnYkxUZ19sX3NaMjNQQlBtNFNlY3RyYnN6WmI4WkRrd1pxTW9adjRrQ1Zid29tRFQ1YXY1a2NXTzFqM1F4b1RzV3hWOGE2V0xIQ2N4OUQ0NnlwcVU4eWpOT2ZxYnowcWE2dC1GYnFYUzF2N0JYXzNHY1ZtS21uOUpCZlRrWkY3VUp5bVk0VENlVDIxRzBra25PbVlDek9B0gG3AUFVX3lxTE9ETmF2TEM0YmR2dkxRc0wzUGIxTzJzTm9kUFRPaVJMNnlLdzlHWUV6TEhRcW5uZ054c24yOWc0bUg2bXlZdkJwek9YVFVjOVVjTzlkUVl3R1AyNjMyRVZyX09CcXpIcTlZWnowRFhUdERNQVI1LXVhSjUtWUF1SF92QUo2UTQ2UHQ5TUlvTFNxYy1kYU45ckNZTnpaRk14cTZFeC1ucG1YY0VpUWhMSUpOM041WHRSTQ?oc=5",
+        "publisher": "ABC News - Breaking News, Latest News and Videos"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-18T04:10:38+00:00"
+  },
+  {
     "id": "osint-2026121820-4",
     "name": "Tổng thống Belarus Lukashenko: Hôm nay chúng ta phụ thuộc rất nhiều vào Nga, nhưng chúng ta tuyệt đối không được đánh mấ",
     "dates": "Ghi nhận: 18/12/2026",
@@ -808,6 +928,36 @@
     "updatedAt": "18/12/2026 08:09 UTC",
     "collectedAtIso": "2026-12-18T08:09:35.440893+00:00",
     "publishedAtIso": "2026-12-18T02:09:41+00:00"
+  },
+  {
+    "id": "osint-2026121907-wargamesgallerygr",
+    "name": "Phòng trưng bày Wargames: Greenskin Old World Stampede! - Chuông của những linh hồn lạc lối",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Bell of Lost Souls): Phòng trưng bày Wargames: Greenskin Old World Stampede! - Chuông của những linh hồn lạc lối",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Bell of Lost Souls",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeW9XRTRxWHhWLU01QndBN0ZRcjJLMXI1ak8xSDZzbENxbTVqM182X1lHTTRUbXVBcV92aG9mLV9QRDRkWnlnNVo5N2YwdTNraDl5cTc5Y3RJREU2dE5XbEZMb01KVFprc3lhbzU0X1dVVlNBZDdHcjVjS0JWdE1lbGVwckdvSWxSLVFfM3ZvSVBRb1Jx?oc=5",
+    "articles": [
+      {
+        "title": "Phòng trưng bày Wargames: Greenskin Old World Stampede! - Chuông của những linh hồn lạc lối",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeW9XRTRxWHhWLU01QndBN0ZRcjJLMXI1ak8xSDZzbENxbTVqM182X1lHTTRUbXVBcV92aG9mLV9QRDRkWnlnNVo5N2YwdTNraDl5cTc5Y3RJREU2dE5XbEZMb01KVFprc3lhbzU0X1dVVlNBZDdHcjVjS0JWdE1lbGVwckdvSWxSLVFfM3ZvSVBRb1Jx?oc=5",
+        "publisher": "Bell of Lost Souls"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-18T01:04:11+00:00"
   },
   {
     "id": "osint-2026121801-3",
@@ -1590,6 +1740,36 @@
     "publishedAtIso": "2026-12-17T07:30:57+00:00"
   },
   {
+    "id": "osint-2026121907-5",
+    "name": "Tập trận chung Mỹ-Philippines giảm nghiêm trọng, tính toán của Philippines sắp thất bại - QQ News",
+    "dates": "Ghi nhận: 17/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Philippines, Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (QQ News): Tập trận chung Mỹ-Philippines giảm nghiêm trọng, tính toán của Philippines sắp thất bại - QQ News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "QQ News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnR0dSSTNmY1BqMHZ6aFRNV2c2dnpRemtLVzdrUXJJd1FEMWp0Q1dMRWN2NkQ2MUZBa1FNeW5jT0JvYWJmTFU0dldHZjJ6c0F1QWxYZWZR?oc=5",
+    "articles": [
+      {
+        "title": "Tập trận chung Mỹ-Philippines giảm nghiêm trọng, tính toán của Philippines sắp thất bại - QQ News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnR0dSSTNmY1BqMHZ6aFRNV2c2dnpRemtLVzdrUXJJd1FEMWp0Q1dMRWN2NkQ2MUZBa1FNeW5jT0JvYWJmTFU0dldHZjJ6c0F1QWxYZWZR?oc=5",
+        "publisher": "QQ News"
+      }
+    ],
+    "updatedAt": "19/12/2026 07:50 UTC",
+    "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
+    "publishedAtIso": "2026-12-17T07:11:25+00:00"
+  },
+  {
     "id": "osint-2026121717-fivearrestedincon",
     "name": "Năm người bị bắt liên quan đến cái chết của sĩ quan GSDF khi Koizumi phải đối mặt với những lời chỉ trích - The Japan Ti",
     "dates": "Ghi nhận: 17/12/2026",
@@ -2218,185 +2398,5 @@
     "updatedAt": "17/12/2026 17:54 UTC",
     "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
     "publishedAtIso": "2026-12-16T20:45:41+00:00"
-  },
-  {
-    "id": "osint-2026121702-4",
-    "name": "Căng thẳng leo thang ở Biển Đông… Trước việc Nhật Bản lần đầu tiên điều động Lực lượng Phòng vệ Mặt đất, Trung Quốc đã t",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Biển Đông (Trung Quốc, Nhật Bản)",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Căng thẳng leo thang ở Biển Đông… Trước việc Nhật Bản lần đầu tiên điều động Lực lượng Phòng vệ Mặt đất, Trung Quốc đã triển khai tàu sân bay - Chosun Ilbo bản tiếng Trung",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "朝鮮日報中文版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEs3UXRYaVluZ3dYbXc4RnVNUTFSYVItMTd0bGRQRVdoYjd0ZUw5UmJTaDF5UTBqbnBCY1QtUVJzemJnbHdqX1RaWDVSNmdGUUFwclVISzRlNFFoUlhRV3JKSER2R2dUbVhLdUFKLWU5VFl2WVhLY2FoMzkycS10azhOcjFHTk1zX2VUWlh3?oc=5",
-    "articles": [
-      {
-        "title": "Căng thẳng leo thang ở Biển Đông… Trước việc Nhật Bản lần đầu tiên điều động Lực lượng Phòng vệ Mặt đất, Trung Quốc đã triển khai tàu sân bay - Chosun Ilbo bản tiếng Trung",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEs3UXRYaVluZ3dYbXc4RnVNUTFSYVItMTd0bGRQRVdoYjd0ZUw5UmJTaDF5UTBqbnBCY1QtUVJzemJnbHdqX1RaWDVSNmdGUUFwclVISzRlNFFoUlhRV3JKSER2R2dUbVhLdUFKLWU5VFl2WVhLY2FoMzkycS10azhOcjFHTk1zX2VUWlh3?oc=5",
-        "publisher": "朝鮮日報中文版"
-      }
-    ],
-    "updatedAt": "17/12/2026 02:21 UTC",
-    "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
-    "publishedAtIso": "2026-12-16T20:39:25+00:00"
-  },
-  {
-    "id": "osint-2026121622-uspreparesmajormi",
-    "name": "Mỹ chuẩn bị tập trận quân sự lớn tại Vịnh Guantanamo - Howl.Link",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Howl.Link): Mỹ chuẩn bị tập trận quân sự lớn tại Vịnh Guantanamo - Howl.Link",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Howl.Link",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DTzJ5WWxzVkRsSk9aSnI1NUxNN2RKR2FOd1VKLTJ3eTJMdkVWZzVIN080cDl4MEtlV2ZV?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ chuẩn bị tập trận quân sự lớn tại Vịnh Guantanamo - Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DTzJ5WWxzVkRsSk9aSnI1NUxNN2RKR2FOd1VKLTJ3eTJMdkVWZzVIN080cDl4MEtlV2ZV?oc=5",
-        "publisher": "Howl.Link"
-      }
-    ],
-    "updatedAt": "16/12/2026 22:11 UTC",
-    "collectedAtIso": "2026-12-16T22:11:18.692316+00:00",
-    "publishedAtIso": "2026-12-16T19:10:10+00:00"
-  },
-  {
-    "id": "osint-2026121622-4",
-    "name": "Mỹ có thể cử hàng trăm binh sĩ đến căn cứ Vịnh Guantanamo để tập trận giữa áp lực với Cuba - DW.com",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (DW.com): Mỹ có thể cử hàng trăm binh sĩ đến căn cứ Vịnh Guantanamo để tập trận giữa áp lực với Cuba - DW.com",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "DW.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHprQUtBMGxVTzFMSzJDNjkxdE9UWGFsYjRyZ3N6QTBYMDBfemR6Z0dMUGxGRXhiSVdfbVp4eWhBX1p2U21lb2JwN1dHRER3bGl4TzBaQXQ5VGVCdnl4ZDV5TGluZVhMNjlZbjhCNFNhRTBMRWtGbGZteFBWSmMxUWZkTHhZbVAwOEtwalhGcHFlUk850gGUAUFVX3lxTE5HNzZmYmtwTUEyMUZQX3FLNWtQckNvOGhYZFg3dVIzbVFVOXNnRWpFQWZCTFBZUlZpUFlCRGptQ1lKTHhjR1pVSGZ1elhmakpJUTVLT2lQUHRBV0RIN3VjRFRqSDZlQWJCdFZpMUc5NklNdDRyRlJjVnR1ZlloeXUybENqd3VEcWtHa0dSRTA2dzNGVHE?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ có thể cử hàng trăm binh sĩ đến căn cứ Vịnh Guantanamo để tập trận giữa áp lực với Cuba - DW.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHprQUtBMGxVTzFMSzJDNjkxdE9UWGFsYjRyZ3N6QTBYMDBfemR6Z0dMUGxGRXhiSVdfbVp4eWhBX1p2U21lb2JwN1dHRER3bGl4TzBaQXQ5VGVCdnl4ZDV5TGluZVhMNjlZbjhCNFNhRTBMRWtGbGZteFBWSmMxUWZkTHhZbVAwOEtwalhGcHFlUk850gGUAUFVX3lxTE5HNzZmYmtwTUEyMUZQX3FLNWtQckNvOGhYZFg3dVIzbVFVOXNnRWpFQWZCTFBZUlZpUFlCRGptQ1lKTHhjR1pVSGZ1elhmakpJUTVLT2lQUHRBV0RIN3VjRFRqSDZlQWJCdFZpMUc5NklNdDRyRlJjVnR1ZlloeXUybENqd3VEcWtHa0dSRTA2dzNGVHE?oc=5",
-        "publisher": "DW.com"
-      }
-    ],
-    "updatedAt": "16/12/2026 22:11 UTC",
-    "collectedAtIso": "2026-12-16T22:11:18.692316+00:00",
-    "publishedAtIso": "2026-12-16T18:30:47+00:00"
-  },
-  {
-    "id": "osint-2026121702-congressleaderkama",
-    "name": "Vụ sát hại lãnh đạo đảng Quốc Đại Kamal Kishore Sharma: Cảnh sát Chandigarh xác định được nghi phạm; các tay súng bỏ trố",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Vụ sát hại lãnh đạo đảng Quốc Đại Kamal Kishore Sharma: Cảnh sát Chandigarh xác định được nghi phạm; các tay súng bỏ trốn về phía Himachal - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVVDUnZLRjBkRXdrTEdPdThER0E5QUtmbVlXdXhyVU5xNHdvVzhYcjZ5b1dpTlhJT2lzR0ZMblhFMU1tSk1zOHE2ZTFkT1pOMk45UWtmbks1NEV5b0p6QzY5a0ZONzRxQmJFaGlzdzZkYTVMdXdiWHpnWFpablJENG55MXROYllTb3h2bUJ4Z180cHplNVd3WjRKTGYxbFR2Z2JqZWs3eGVIR1F2czVkWWZacFpsYzhsdThNNTVWWmFURUpfTWlEYTJDWS1BNmxQRFAyV0VaMFAtM1p2QzhqQlUtd9IB5wFBVV95cUxPb1VlX1B2S2JYQ2lTcVc0QkJjWHJRc01FckdiYldHUllicktydHdKTVJldWE0a2RLQ1dmb0pWX3F5cWNYU19MRFB1TVNBVllwZ1AxUUp6bGVmNmlPMDFfcjlDc0g1NVNIWk5hejNWTWJNRF9pamxJZGpGY3M3TFBvZmkwQ3ZGVjZLQ2YycGo4dlBRdDB1LTctR2hwaElpYldwak15bmdmUGw5eFItQ2FMWXpzeUVkNVdiZmE5Z3l1RmZPY21FekkxcEJhSnhjUUhVbHNmeXhkUnVUd2EyVXJkaW03SGxJcGc?oc=5",
-    "articles": [
-      {
-        "title": "Vụ sát hại lãnh đạo đảng Quốc Đại Kamal Kishore Sharma: Cảnh sát Chandigarh xác định được nghi phạm; các tay súng bỏ trốn về phía Himachal - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVVDUnZLRjBkRXdrTEdPdThER0E5QUtmbVlXdXhyVU5xNHdvVzhYcjZ5b1dpTlhJT2lzR0ZMblhFMU1tSk1zOHE2ZTFkT1pOMk45UWtmbks1NEV5b0p6QzY5a0ZONzRxQmJFaGlzdzZkYTVMdXdiWHpnWFpablJENG55MXROYllTb3h2bUJ4Z180cHplNVd3WjRKTGYxbFR2Z2JqZWs3eGVIR1F2czVkWWZacFpsYzhsdThNNTVWWmFURUpfTWlEYTJDWS1BNmxQRFAyV0VaMFAtM1p2QzhqQlUtd9IB5wFBVV95cUxPb1VlX1B2S2JYQ2lTcVc0QkJjWHJRc01FckdiYldHUllicktydHdKTVJldWE0a2RLQ1dmb0pWX3F5cWNYU19MRFB1TVNBVllwZ1AxUUp6bGVmNmlPMDFfcjlDc0g1NVNIWk5hejNWTWJNRF9pamxJZGpGY3M3TFBvZmkwQ3ZGVjZLQ2YycGo4dlBRdDB1LTctR2hwaElpYldwak15bmdmUGw5eFItQ2FMWXpzeUVkNVdiZmE5Z3l1RmZPY21FekkxcEJhSnhjUUhVbHNmeXhkUnVUd2EyVXJkaW03SGxJcGc?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "17/12/2026 02:21 UTC",
-    "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
-    "publishedAtIso": "2026-12-16T17:06:33+00:00"
-  },
-  {
-    "id": "osint-2026121622-8",
-    "name": "Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý củ",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Thái Bình Dương (Mỹ, Trung Quốc, Nhật Bản)",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý của Trung Quốc, nhằm tăng cường hợp tác Bộ tứ - Sanyo Shimbun",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 5,
-    "sourceTitle": "山陽新聞",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2FsX25felpuQnZjY1BqUFE0clhWMFZsZ2dlQkxvMk9rWHJoTVRTUnBvR1NGQ3BQcW9IT2ktal9vcThFYmtJYnA1bVdPQlkwVE05ZlEwa3NRdw?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng phòng vệ hàng hải Nhật Bản tổ chức tập trận chung với Mỹ, Australia và Ấn Độ ở Thái Bình Dương với sự chú ý của Trung Quốc, nhằm tăng cường hợp tác Bộ tứ - Sanyo Shimbun",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GN2FsX25felpuQnZjY1BqUFE0clhWMFZsZ2dlQkxvMk9rWHJoTVRTUnBvR1NGQ3BQcW9IT2ktal9vcThFYmtJYnA1bVdPQlkwVE05ZlEwa3NRdw?oc=5",
-        "publisher": "山陽新聞"
-      }
-    ],
-    "updatedAt": "16/12/2026 22:11 UTC",
-    "collectedAtIso": "2026-12-16T22:11:18.692316+00:00",
-    "publishedAtIso": "2026-12-16T16:43:36+00:00"
-  },
-  {
-    "id": "osint-2026121808-securitytightenedi",
-    "name": "An ninh được thắt chặt ở Chhattisgarh sau vụ hỗn loạn tại Nghị viện, tất cả 33 ủy viên hành chính được trao quyền theo Đ",
-    "dates": "Ghi nhận: 16/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): An ninh được thắt chặt ở Chhattisgarh sau vụ hỗn loạn tại Nghị viện, tất cả 33 ủy viên hành chính được trao quyền theo Đạo luật An ninh Quốc gia (NSA) - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTIzSG1jYXoyd1JkdUJLdGZfNDFoWkxCNlNNM2RIaWlpNl9oQ2cwMkxRRXJ5V0N4dlZXcmk4eHNINDQzcU10RzRjbmxNbU5EYnlsaVN2cUJuWWJUcmFnbklwNzAzbmlEU29PLXFmbmV2dmtsT2t3ZnlwYWNFdUVTYjIzQXR3U2lMMWJpd2NMQk1lRXJhR05IOC1Bb0lQTlpJdGc1d1Vkd3RhYV85elRObFFvOWpHWFVxM0dmLVplZUE2Y0YzR3dDTlhR0gHOAUFVX3lxTFBpaVBJUE8xT3RVZ1BPa3hZdmRXMF96TDJWQ1V6UFFhWEZYeFBnREN2eDVYRUhyTTlhNm9sZ3dLLXhXcnhjejZJV2Q3ZlBuRm90Vk9CQklad203VEdXOG16NFRJclpVWmg0UDQ4YXFadHlJZ3g1QzlYbE5NaXJvcDhUZ00yb2w5Qzd2WU5nVjJkcV9mOURvSlh2SlFsMzlybGROeWVON1VVV3pheWtOQ3ZiNTBNcHloV3l1RlU5UUJBS0RwODMyZTN0c2lodEl3?oc=5",
-    "articles": [
-      {
-        "title": "An ninh được thắt chặt ở Chhattisgarh sau vụ hỗn loạn tại Nghị viện, tất cả 33 ủy viên hành chính được trao quyền theo Đạo luật An ninh Quốc gia (NSA) - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTIzSG1jYXoyd1JkdUJLdGZfNDFoWkxCNlNNM2RIaWlpNl9oQ2cwMkxRRXJ5V0N4dlZXcmk4eHNINDQzcU10RzRjbmxNbU5EYnlsaVN2cUJuWWJUcmFnbklwNzAzbmlEU29PLXFmbmV2dmtsT2t3ZnlwYWNFdUVTYjIzQXR3U2lMMWJpd2NMQk1lRXJhR05IOC1Bb0lQTlpJdGc1d1Vkd3RhYV85elRObFFvOWpHWFVxM0dmLVplZUE2Y0YzR3dDTlhR0gHOAUFVX3lxTFBpaVBJUE8xT3RVZ1BPa3hZdmRXMF96TDJWQ1V6UFFhWEZYeFBnREN2eDVYRUhyTTlhNm9sZ3dLLXhXcnhjejZJV2Q3ZlBuRm90Vk9CQklad203VEdXOG16NFRJclpVWmg0UDQ4YXFadHlJZ3g1QzlYbE5NaXJvcDhUZ00yb2w5Qzd2WU5nVjJkcV9mOURvSlh2SlFsMzlybGROeWVON1VVV3pheWtOQ3ZiNTBNcHloV3l1RlU5UUJBS0RwODMyZTN0c2lodEl3?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "18/12/2026 08:09 UTC",
-    "collectedAtIso": "2026-12-18T08:09:35.440893+00:00",
-    "publishedAtIso": "2026-12-16T16:14:57+00:00"
   }
 ]
