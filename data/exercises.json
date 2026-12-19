@@ -105,7 +105,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Quân Khu 7 Online",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnhvaHcxWG5UY1hjUURtSjE0el94RW5tNWw0RGFrSDN0a3ItcVVIalFGc2Y1VXVDSVo1Q1daQl90YzdsblNpdVNjQWNwdkMyZW51Y1hTQTNlM0dWZkpTN1JTQlppVU83Znhlb0NKMXNWTXNWTU0yLUhPckVQaF82MXhOSGhvaS14VFpXUzR4Nm5nZWFxZkJDOWdFbEx4WTlCbUE?oc=5",
     "articles": [
@@ -150,6 +150,36 @@
     "publishedAtIso": "2026-12-19T05:47:54+00:00"
   },
   {
+    "id": "osint-2026121918-0",
+    "name": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Trung Quốc, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+    "articles": [
+      {
+        "title": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "19/12/2026 18:22 UTC",
+    "collectedAtIso": "2026-12-19T18:22:30.957842+00:00",
+    "publishedAtIso": "2026-12-19T04:45:27+00:00"
+  },
+  {
     "id": "osint-2026121907-3",
     "name": "Mỹ sẽ cử Thủy quân lục chiến đến căn cứ Vịnh Guantanamo để tập trận - Report.az",
     "dates": "Ghi nhận: 19/12/2026",
@@ -178,6 +208,36 @@
     "updatedAt": "19/12/2026 07:50 UTC",
     "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
     "publishedAtIso": "2026-12-19T04:13:11+00:00"
+  },
+  {
+    "id": "osint-2026121918-1",
+    "name": "Chống chiến tranh du kích, lộ diện huấn luyện chung Nhật-Pháp; máy bay không người lái tấn công không bay - Sanyo Shimbu",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Pháp",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Chống chiến tranh du kích, lộ diện huấn luyện chung Nhật-Pháp; máy bay không người lái tấn công không bay - Sanyo Shimbun",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "山陽新聞",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9selZhdzREMFB4aTNXMndlVXAxM29saTlDMTRlR21mcERhV0QwSzJQTm5xZmZ5aGJvNjMtR0dVV3N1ZXBUaWYxblNIcDhrTHJzb2x5c1J4RmFtdkRIbzBtczA4YUNhSzQ?oc=5",
+    "articles": [
+      {
+        "title": "Chống chiến tranh du kích, lộ diện huấn luyện chung Nhật-Pháp; máy bay không người lái tấn công không bay - Sanyo Shimbun",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9selZhdzREMFB4aTNXMndlVXAxM29saTlDMTRlR21mcERhV0QwSzJQTm5xZmZ5aGJvNjMtR0dVV3N1ZXBUaWYxblNIcDhrTHJzb2x5c1J4RmFtdkRIbzBtczA4YUNhSzQ?oc=5",
+        "publisher": "山陽新聞"
+      }
+    ],
+    "updatedAt": "19/12/2026 18:22 UTC",
+    "collectedAtIso": "2026-12-19T18:22:30.957842+00:00",
+    "publishedAtIso": "2026-12-19T02:26:01+00:00"
   },
   {
     "id": "osint-2026121907-500",
@@ -2338,65 +2398,5 @@
     "updatedAt": "18/12/2026 08:09 UTC",
     "collectedAtIso": "2026-12-18T08:09:35.440893+00:00",
     "publishedAtIso": "2026-12-17T02:18:16+00:00"
-  },
-  {
-    "id": "osint-2026121702-tnlahtnhnnga",
-    "name": "Tên lửa hạt nhân Nga rời căn cứ, tiến vào các vị trí dã chiến - Laodong.vn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Laodong.vn): Tên lửa hạt nhân Nga rời căn cứ, tiến vào các vị trí dã chiến - Laodong.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Laodong.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0dIbXYxUXg5a3dQTzhPQ0RrRk1FNEx5U1VlZnUwcVY4RmlKcWhWQ2xzNFNzMkNSVjYySTdMQnI3WFhvc3FPZmxITkpNNVlmam95V0NTOGhNQWNTc21OY1MzMUNFcTJpWXZha0tJQmg2ZFdEZ0Z5TVNYaXNOdkU1MG9fU3VfcEoza0kwU0lWNXNZTlU5bVlWS1FHRGlOQWtvLVE?oc=5",
-    "articles": [
-      {
-        "title": "Tên lửa hạt nhân Nga rời căn cứ, tiến vào các vị trí dã chiến - Laodong.vn",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0dIbXYxUXg5a3dQTzhPQ0RrRk1FNEx5U1VlZnUwcVY4RmlKcWhWQ2xzNFNzMkNSVjYySTdMQnI3WFhvc3FPZmxITkpNNVlmam95V0NTOGhNQWNTc21OY1MzMUNFcTJpWXZha0tJQmg2ZFdEZ0Z5TVNYaXNOdkU1MG9fU3VfcEoza0kwU0lWNXNZTlU5bVlWS1FHRGlOQWtvLVE?oc=5",
-        "publisher": "Laodong.vn"
-      }
-    ],
-    "updatedAt": "17/12/2026 02:21 UTC",
-    "collectedAtIso": "2026-12-17T02:21:23.908202+00:00",
-    "publishedAtIso": "2026-12-17T02:13:52+00:00"
-  },
-  {
-    "id": "osint-2026121710-constitutionalcourt",
-    "name": "Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FWXVKdklwQzJxeWlFMWtBQk9OVElteGJzSjA0WFJaN0lJSmsxMHplRGN6cWFLSFR0RTVyRVRKYkxVWDVXOHQ4TXhXYUtUc0tzVlBYT3ZvZw?oc=5",
-    "articles": [
-      {
-        "title": "Tòa án Hiến pháp tổ chức phiên thảo luận đầy đủ đầu tiên về phiên tòa luận tội Chánh án - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FWXVKdklwQzJxeWlFMWtBQk9OVElteGJzSjA0WFJaN0lJSmsxMHplRGN6cWFLSFR0RTVyRVRKYkxVWDVXOHQ4TXhXYUtUc0tzVlBYT3ZvZw?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T01:54:08+00:00"
   }
 ]
