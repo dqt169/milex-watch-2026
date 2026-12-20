@@ -15,7 +15,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 2,
+    "nationsCount": 3,
     "sourceTitle": "沖縄タイムス社",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
     "articles": [
@@ -1018,6 +1018,36 @@
     "updatedAt": "18/12/2026 14:58 UTC",
     "collectedAtIso": "2026-12-18T14:58:51.493913+00:00",
     "publishedAtIso": "2026-12-18T09:06:50+00:00"
+  },
+  {
+    "id": "osint-2026122004-survivorserieswar",
+    "name": "Dòng game sống sót: WarGames - WWE",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (WWE): Dòng game sống sót: WarGames - WWE",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "WWE",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVC1DYlBuY3hGNXZwRDBUZjBmMFVqenJsakhCdjBsd3ppdE1sTFR1a1k2VkZzZFdFSHBUZ05Eak83b0FOME9GMk96UVV0RFpOemVrTHJhVEhzU3YzYzk4?oc=5",
+    "articles": [
+      {
+        "title": "Dòng game sống sót: WarGames - WWE",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVC1DYlBuY3hGNXZwRDBUZjBmMFVqenJsakhCdjBsd3ppdE1sTFR1a1k2VkZzZFdFSHBUZ05Eak83b0FOME9GMk96UVV0RFpOemVrTHJhVEhzU3YzYzk4?oc=5",
+        "publisher": "WWE"
+      }
+    ],
+    "updatedAt": "20/12/2026 04:54 UTC",
+    "collectedAtIso": "2026-12-20T04:54:05.746217+00:00",
+    "publishedAtIso": "2026-12-18T08:00:00+00:00"
   },
   {
     "id": "osint-2026121922-oncngtccab",
@@ -2338,65 +2368,5 @@
     "updatedAt": "17/12/2026 10:56 UTC",
     "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
     "publishedAtIso": "2026-12-17T04:55:27+00:00"
-  },
-  {
-    "id": "osint-2026121710-8",
-    "name": "Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Việt Nam, Nga",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Vietnam.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDByZ1BXUFJNMnB3dHJPUFM4YkluWG1fUlQyYVZwYkktMzdMcElxNzhXbDRJYXhjdm1ObnFaZE5Uek1YT1ZtbGlZaDhqclBIM0xzajh2dHVrdEZIWWk0eUg1cnNtUUdUUzEwMXczcUl1TGhVczNIbkFld3AzZi04Ql9vUWZFbVFxNTFtRVd4ZmJkcHBt?oc=5",
-    "articles": [
-      {
-        "title": "Video ghi lại cảnh Nga huấn luyện vũ khí hạt nhân chiến lược ở Siberia. - Việt Nam.vn",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDByZ1BXUFJNMnB3dHJPUFM4YkluWG1fUlQyYVZwYkktMzdMcElxNzhXbDRJYXhjdm1ObnFaZE5Uek1YT1ZtbGlZaDhqclBIM0xzajh2dHVrdEZIWWk0eUg1cnNtUUdUUzEwMXczcUl1TGhVczNIbkFld3AzZi04Ql9vUWZFbVFxNTFtRVd4ZmJkcHBt?oc=5",
-        "publisher": "Vietnam.vn"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T04:39:21+00:00"
-  },
-  {
-    "id": "osint-2026121710-foip",
-    "name": "Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hó",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản, Ấn Độ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝雲デジタル): Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hóa FOIP - Asakumo Digital",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "朝雲デジタル",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Wa0JfSm1NVXhDU0s4NktQaF9yU1R6QTh6QmZTVERPNXhVYkxTQ2drZm1CRUJadVN4UHlwNFVkdFlXVmtRV1Q3LVJXbFZLeHYzdDRwdFlEYw?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng Phòng vệ Hàng hải Nhật Bản tổ chức huấn luyện chung với Hải quân Ấn Độ để tăng cường hợp tác nhằm hiện thực hóa FOIP - Asakumo Digital",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Wa0JfSm1NVXhDU0s4NktQaF9yU1R6QTh6QmZTVERPNXhVYkxTQ2drZm1CRUJadVN4UHlwNFVkdFlXVmtRV1Q3LVJXbFZLeHYzdDRwdFlEYw?oc=5",
-        "publisher": "朝雲デジタル"
-      }
-    ],
-    "updatedAt": "17/12/2026 10:56 UTC",
-    "collectedAtIso": "2026-12-17T10:56:17.797067+00:00",
-    "publishedAtIso": "2026-12-17T04:21:20+00:00"
   }
 ]
