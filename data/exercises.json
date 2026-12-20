@@ -1,14 +1,44 @@
 [
   {
+    "id": "osint-2026122017-1",
+    "name": "Đầu tiên là tàu khu trục, sau đó là tên lửa... Nhật Bản nới lỏng kiểm soát vũ khí sát thương và xem xét xuất khẩu sang P",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Philippines, Trung Quốc, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Đầu tiên là tàu khu trục, sau đó là tên lửa... Nhật Bản nới lỏng kiểm soát vũ khí sát thương và xem xét xuất khẩu sang Philippines - Chosun Ilbo phiên bản Trung Quốc",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzdDUllma2YyaTFISFFQd2FaUzRsWE9NZ1pGXzRmTndjbjZSdE1FNmtoZGRyNjBob3Y3MzJCTnRVdG1rRFVnNThIdndOUDVsSmZfa3YxbzBUaU15c3h4bHktUGprX3RwOVBrdlB2a2ctTm9WMGpZMEQ0T21ncUVQOWJmU21DOUEyenhB?oc=5",
+    "articles": [
+      {
+        "title": "Đầu tiên là tàu khu trục, sau đó là tên lửa... Nhật Bản nới lỏng kiểm soát vũ khí sát thương và xem xét xuất khẩu sang Philippines - Chosun Ilbo phiên bản Trung Quốc",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzdDUllma2YyaTFISFFQd2FaUzRsWE9NZ1pGXzRmTndjbjZSdE1FNmtoZGRyNjBob3Y3MzJCTnRVdG1rRFVnNThIdndOUDVsSmZfa3YxbzBUaU15c3h4bHktUGprX3RwOVBrdlB2a2ctTm9WMGpZMEQ0T21ncUVQOWJmU21DOUEyenhB?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-20T15:03:36+00:00"
+  },
+  {
     "id": "osint-2026122012-uaepresidentattend",
-    "name": "UAE President attends the Union Fortress 11 Military Exercise - in pictures - www.thenationalnews.com",
+    "name": "Tổng thống UAE tham dự cuộc tập trận quân sự Union Fortress 11 - trong ảnh - www.thenationalnews.com",
     "dates": "Ghi nhận: 20/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (www.thenationalnews.com): UAE President attends the Union Fortress 11 Military Exercise - in pictures - www.thenationalnews.com",
+    "purpose": "Tin tức tự động dịch & cập nhật (www.thenationalnews.com): Tổng thống UAE tham dự cuộc tập trận quân sự Union Fortress 11 - trong ảnh - www.thenationalnews.com",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -20,7 +50,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbk14YjZQZHJOVlBPVWplejFIVldoZFBaZTRLUlhSX1M4bEZ6b1NhRDlzQWRuY3pXREZRSF9DYVJRckt5bUNGOU9FY1RUaWFOUEhfRTZ0cGJ3Nk9GT1VvRm5FcUFhejRjUnlGWnlSdjgxN0hQRV9haGFfRS1MVE5iSzF6b2lRNGwtN0J3MDNSbmlMRlJ0Vk9PYzlfVWs5NWhBUU5fWi1CZllsV1ZkY0dXZnZHQno4WUJxTGhTN1Z5Yw?oc=5",
     "articles": [
       {
-        "title": "UAE President attends the Union Fortress 11 Military Exercise - in pictures - www.thenationalnews.com",
+        "title": "Tổng thống UAE tham dự cuộc tập trận quân sự Union Fortress 11 - trong ảnh - www.thenationalnews.com",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbk14YjZQZHJOVlBPVWplejFIVldoZFBaZTRLUlhSX1M4bEZ6b1NhRDlzQWRuY3pXREZRSF9DYVJRckt5bUNGOU9FY1RUaWFOUEhfRTZ0cGJ3Nk9GT1VvRm5FcUFhejRjUnlGWnlSdjgxN0hQRV9haGFfRS1MVE5iSzF6b2lRNGwtN0J3MDNSbmlMRlJ0Vk9PYzlfVWs5NWhBUU5fWi1CZllsV1ZkY0dXZnZHQno4WUJxTGhTN1Z5Yw?oc=5",
         "publisher": "www.thenationalnews.com"
       }
@@ -30,15 +60,45 @@
     "publishedAtIso": "2026-12-20T09:36:47+00:00"
   },
   {
+    "id": "osint-2026122017-indiasummonspakist",
+    "name": "Ấn Độ triệu tập nhà ngoại giao Pakistan, phản đối mạnh mẽ vụ xâm nhập ngày 17/12 - The Tribune",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Ấn Độ, Pakistan",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Ấn Độ triệu tập nhà ngoại giao Pakistan, phản đối mạnh mẽ vụ xâm nhập ngày 17/12 - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3RPOWxCREZPa25YdVp1NEFyNDlBVEJ3elFXMzdXRkhBZlM1ZE4zZzMxZ21Sd3dHYkZLMUI4dkNoVzVoamZrOW1kR1I3Nk1kRW5CN24tR1N4aUh2QVlaU2ZUUks4MWREQjJlMmdJMEVnNXJsOGdHVEc0M0VBMlFzRF82cHAxQ242NXg0eEI1V3puR01CQktjY1B2M29NMXhrZExISzBXckhrQVgtRzVJYmxRaHZmcXg3Z0VEd29PVzbSAcQBQVVfeXFMTUpJVE40dDJXaVhYY2NKX0NZelpWX3NIbU9KWU9rWXR3b2gtN3BqRk9xOFVndFcwZXhYN2VQNERuTXdzX0RINmdMZWpUSVFHQ3ZlMnZfYVRQa2dXekFwaW5KUU5xdEFMQmRkanVkSW9KbzlnaVEyVHdSRmJ1QU1lSEZMUU1hd2hxYm5vTm84cmlOZVVZRnNXN0tHTWo1X0pocVZVUmxaSGpzRFlPWTZlbjBNMTV1aWFyal9MQ1dFSDZCRnVkVA?oc=5",
+    "articles": [
+      {
+        "title": "Ấn Độ triệu tập nhà ngoại giao Pakistan, phản đối mạnh mẽ vụ xâm nhập ngày 17/12 - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3RPOWxCREZPa25YdVp1NEFyNDlBVEJ3elFXMzdXRkhBZlM1ZE4zZzMxZ21Sd3dHYkZLMUI4dkNoVzVoamZrOW1kR1I3Nk1kRW5CN24tR1N4aUh2QVlaU2ZUUks4MWREQjJlMmdJMEVnNXJsOGdHVEc0M0VBMlFzRF82cHAxQ242NXg0eEI1V3puR01CQktjY1B2M29NMXhrZExISzBXckhrQVgtRzVJYmxRaHZmcXg3Z0VEd29PVzbSAcQBQVVfeXFMTUpJVE40dDJXaVhYY2NKX0NZelpWX3NIbU9KWU9rWXR3b2gtN3BqRk9xOFVndFcwZXhYN2VQNERuTXdzX0RINmdMZWpUSVFHQ3ZlMnZfYVRQa2dXekFwaW5KUU5xdEFMQmRkanVkSW9KbzlnaVEyVHdSRmJ1QU1lSEZMUU1hd2hxYm5vTm84cmlOZVVZRnNXN0tHTWo1X0pocVZVUmxaSGpzRFlPWTZlbjBNMTV1aWFyal9MQ1dFSDZCRnVkVA?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-20T09:04:51+00:00"
+  },
+  {
     "id": "osint-2026122012-finlandturnstoisr",
-    "name": "Finland turns to Israeli artillery to deter Russia despite political backlash - The Jerusalem Post",
+    "name": "Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
     "dates": "Ghi nhận: 20/12/2026",
     "status": "Đang diễn ra",
     "location": "Nga, Phần Lan, Israel",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Jerusalem Post): Finland turns to Israeli artillery to deter Russia despite political backlash - The Jerusalem Post",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Jerusalem Post): Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -50,7 +110,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5",
     "articles": [
       {
-        "title": "Finland turns to Israeli artillery to deter Russia despite political backlash - The Jerusalem Post",
+        "title": "Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5",
         "publisher": "The Jerusalem Post"
       }
@@ -61,14 +121,14 @@
   },
   {
     "id": "osint-2026122012-chinaprotestsjapan",
-    "name": "China protests Japan’s new security documents - The Japan Times",
+    "name": "Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
     "dates": "Ghi nhận: 20/12/2026",
     "status": "Đang diễn ra",
     "location": "Trung Quốc, Nhật Bản",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): China protests Japan’s new security documents - The Japan Times",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -80,7 +140,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1WRWlKeHBTN0tIaHh2eHB0OTgtV1k3bHI3T3hnc3BNRnMzOTZQOFdUSmlKT0pEQlpueEF3Z05GQmw3NE5ram1GcGE4UUNkUVdULWZhVWxYWV96Nmk2eUlkb1FHYlE2RmZXMzRnVWQzVks4NG5IdlRJWGVCTTBJaFluVnFDMDBlZTg3N2p0RkhXN3pMRXBuNWVOMS1PaHo2ZV9YZTZ0ZEE?oc=5",
     "articles": [
       {
-        "title": "China protests Japan’s new security documents - The Japan Times",
+        "title": "Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1WRWlKeHBTN0tIaHh2eHB0OTgtV1k3bHI3T3hnc3BNRnMzOTZQOFdUSmlKT0pEQlpueEF3Z05GQmw3NE5ram1GcGE4UUNkUVdULWZhVWxYWV96Nmk2eUlkb1FHYlE2RmZXMzRnVWQzVks4NG5IdlRJWGVCTTBJaFluVnFDMDBlZTg3N2p0RkhXN3pMRXBuNWVOMS1PaHo2ZV9YZTZ0ZEE?oc=5",
         "publisher": "The Japan Times"
       }
@@ -91,26 +151,26 @@
   },
   {
     "id": "osint-2026122012-incorrectdesignatio",
-    "name": "Incorrect designations in orders prompt Himachal HC to direct dist judiciary to exercise caution - The Tribune",
+    "name": "Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
     "dates": "Ghi nhận: 19/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Incorrect designations in orders prompt Himachal HC to direct dist judiciary to exercise caution - The Tribune",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "The Tribune",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeThGZWJ2aFdfVEJ5aTlRWEFtZGhYRlZpWUlrcVdUSU00X1JHak8wY09BNmZSdzc4b3F0T1dtczFXei1NaGhwY2loSGhHWVdfUmp0ak85dGtMcXlEY1BoVGgydENaancwS2pMYlBHb3dFdVMydFFCT1ZqMjZhN0h1djlJYk5PQjJRZXNFZUdDM21jVTlRekE1enIzdGVRTzVpeVNHWGV5cXo1Y2F1ZXI5bGd6akIxbHA1R3VnMWJiV1dtMGRVVVRhMHV3eFBCYW04WmJnSXlfQdIB2wFBVV95cUxOM1hvT0R3MU5yLThXdjlyUm9ib3ZUNHJmZTAtN09LZzAxdEZuTG5OVHNXM1ZSY1FrUXM1WVUzQXJEbktzbTNhMm00aExUc0wtUFdXUHJwOHZTaktZb1QyY3dSRnJ2d196UVpJXzg4a2gyakhmaWVGN3RaMG5aNWc5TlBFaFJCSjRxWER5YVlTaDk5dkpfcXI4T05SYTRmVVE2OGJUQWpWbHBaNl9ObnEwamZLd3c2WWlMM0RxVElldFN0TEV4bEJjMzRkY0pmczhsTXVudFVST1ZNS2s?oc=5",
     "articles": [
       {
-        "title": "Incorrect designations in orders prompt Himachal HC to direct dist judiciary to exercise caution - The Tribune",
+        "title": "Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeThGZWJ2aFdfVEJ5aTlRWEFtZGhYRlZpWUlrcVdUSU00X1JHak8wY09BNmZSdzc4b3F0T1dtczFXei1NaGhwY2loSGhHWVdfUmp0ak85dGtMcXlEY1BoVGgydENaancwS2pMYlBHb3dFdVMydFFCT1ZqMjZhN0h1djlJYk5PQjJRZXNFZUdDM21jVTlRekE1enIzdGVRTzVpeVNHWGV5cXo1Y2F1ZXI5bGd6akIxbHA1R3VnMWJiV1dtMGRVVVRhMHV3eFBCYW04WmJnSXlfQdIB2wFBVV95cUxOM1hvT0R3MU5yLThXdjlyUm9ib3ZUNHJmZTAtN09LZzAxdEZuTG5OVHNXM1ZSY1FrUXM1WVUzQXJEbktzbTNhMm00aExUc0wtUFdXUHJwOHZTaktZb1QyY3dSRnJ2d196UVpJXzg4a2gyakhmaWVGN3RaMG5aNWc5TlBFaFJCSjRxWER5YVlTaDk5dkpfcXI4T05SYTRmVVE2OGJUQWpWbHBaNl9ObnEwamZLd3c2WWlMM0RxVElldFN0TEV4bEJjMzRkY0pmczhsTXVudFVST1ZNS2s?oc=5",
         "publisher": "The Tribune"
       }
@@ -180,15 +240,45 @@
     "publishedAtIso": "2026-12-19T16:24:11+00:00"
   },
   {
+    "id": "osint-2026122017-2",
+    "name": "Tổng tham mưu trưởng Nga cảnh báo: NATO có thể triển khai 300.000 quân sát biên giới Nga trong vòng một tháng - Ifeng.co",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (凤凰网): Tổng tham mưu trưởng Nga cảnh báo: NATO có thể triển khai 300.000 quân sát biên giới Nga trong vòng một tháng - Ifeng.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 300000,
+    "nationsCount": 1,
+    "sourceTitle": "凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVbDJPSzVWTTd5Zm1YVXhDM2RxcTVZNHpHMWFLRmFDOVl0eGt4OTd5TDNLY3JLQlUxUDZ5djlqelpOSEY4RXUzdDIySl8?oc=5",
+    "articles": [
+      {
+        "title": "Tổng tham mưu trưởng Nga cảnh báo: NATO có thể triển khai 300.000 quân sát biên giới Nga trong vòng một tháng - Ifeng.com",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVbDJPSzVWTTd5Zm1YVXhDM2RxcTVZNHpHMWFLRmFDOVl0eGt4OTd5TDNLY3JLQlUxUDZ5djlqelpOSEY4RXUzdDIySl8?oc=5",
+        "publisher": "凤凰网"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-19T14:05:17+00:00"
+  },
+  {
     "id": "osint-2026122012-6",
-    "name": "航行警告！南海部分海域进行实弹射击 - 京报网",
+    "name": "Cảnh báo điều hướng! Bắn đạn thật ở nhiều nơi trên Biển Đông - Mạng Tin tức Bắc Kinh",
     "dates": "Ghi nhận: 19/12/2026",
     "status": "Đang diễn ra",
     "location": "Biển Đông",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (京报网): 航行警告！南海部分海域进行实弹射击 - 京报网",
+    "purpose": "Tin tức tự động dịch & cập nhật (京报网): Cảnh báo điều hướng! Bắn đạn thật ở nhiều nơi trên Biển Đông - Mạng Tin tức Bắc Kinh",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -200,7 +290,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FQ0RNY2xjaTdLRG5DWVR5MmJMbVY3bDhzdmZMNkFhei1lSVMzNmdNbFM3R1dobHpHbF80Mko0aDRLNkt0dGMzZzVjaHExRjhTVWlNUXMtLUctNkQzNzdsZUI5d0E5WFJZbFAybHV6MGthZw?oc=5",
     "articles": [
       {
-        "title": "航行警告！南海部分海域进行实弹射击 - 京报网",
+        "title": "Cảnh báo điều hướng! Bắn đạn thật ở nhiều nơi trên Biển Đông - Mạng Tin tức Bắc Kinh",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FQ0RNY2xjaTdLRG5DWVR5MmJMbVY3bDhzdmZMNkFhei1lSVMzNmdNbFM3R1dobHpHbF80Mko0aDRLNkt0dGMzZzVjaHExRjhTVWlNUXMtLUctNkQzNzdsZUI5d0E5WFJZbFAybHV6MGthZw?oc=5",
         "publisher": "京报网"
       }
@@ -298,6 +388,36 @@
     "updatedAt": "19/12/2026 14:05 UTC",
     "collectedAtIso": "2026-12-19T14:05:57.805607+00:00",
     "publishedAtIso": "2026-12-19T11:18:00+00:00"
+  },
+  {
+    "id": "osint-2026122017-4",
+    "name": "Lý do Trump bày tỏ sự bất mãn là... Tích lũy và bùng nổ sau thất bại tan nát trong bầu cử giữa kỳ - TV Chosun News",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TV조선뉴스): Lý do Trump bày tỏ sự bất mãn là... Tích lũy và bùng nổ sau thất bại tan nát trong bầu cử giữa kỳ - TV Chosun News",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "TV조선뉴스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UeHc5cE50ZThOTnctRk5JYW0xdlZKcXlzLUhKQzlsZXpybG0yRG9rYnRUdjZjNnI5YWVGTmd1UV9vMVJsM2dDZUtuTEptY2pOeGJORy1mQWFFYzlYNXFSdUxSUzg1c1lUZVZmNU1DcVVpM1l6YnByRWNlM2NVVjg?oc=5",
+    "articles": [
+      {
+        "title": "Lý do Trump bày tỏ sự bất mãn là... Tích lũy và bùng nổ sau thất bại tan nát trong bầu cử giữa kỳ - TV Chosun News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UeHc5cE50ZThOTnctRk5JYW0xdlZKcXlzLUhKQzlsZXpybG0yRG9rYnRUdjZjNnI5YWVGTmd1UV9vMVJsM2dDZUtuTEptY2pOeGJORy1mQWFFYzlYNXFSdUxSUzg1c1lUZVZmNU1DcVVpM1l6YnByRWNlM2NVVjg?oc=5",
+        "publisher": "TV조선뉴스"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-19T10:12:07+00:00"
   },
   {
     "id": "osint-2026121914-son5honthnh",
@@ -451,26 +571,26 @@
   },
   {
     "id": "osint-2026122012-500",
-    "name": "普京宣布：俄明年将举行超过500场军事演习 - Sohu",
+    "name": "Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
     "dates": "Ghi nhận: 19/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Sohu): 普京宣布：俄明年将举行超过500场军事演习 - Sohu",
+    "purpose": "Tin tức tự động dịch & cập nhật (Sohu): Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "Sohu",
     "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91YUZHeG8zdjdxNTNxeTZQazBLamFUdERrQUZRaXpfZEpuNnlNQm85QWhud2E3Vkt5UmpfNi11TERRdlBTb1A3WFRfR2pqZ1k1ZXVTdnVMMVlaYWhROHdXX3pJaC16R1hZZFJn?oc=5",
     "articles": [
       {
-        "title": "普京宣布：俄明年将举行超过500场军事演习 - Sohu",
+        "title": "Putin tuyên bố: Nga sẽ tổ chức hơn 500 cuộc tập trận vào năm tới - Sohu",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91YUZHeG8zdjdxNTNxeTZQazBLamFUdERrQUZRaXpfZEpuNnlNQm85QWhud2E3Vkt5UmpfNi11TERRdlBTb1A3WFRfR2pqZ1k1ZXVTdnVMMVlaYWhROHdXX3pJaC16R1hZZFJn?oc=5",
         "publisher": "Sohu"
       }
@@ -570,6 +690,36 @@
     "publishedAtIso": "2026-12-19T02:10:50+00:00"
   },
   {
+    "id": "osint-2026122017-3",
+    "name": "Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Hàn Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (JTBC): Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "JTBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUUZrdnY1QkhPdXl6U29XSVRTVTEzdXdzLUpVTWhLelFCMUZEazF3UDl5RUFMbWk2UFc0ZnpRdWRJX0I4SHp5ZnVwVnZBM1VmalFCQklYU0pVcFdPeXR5OVQwSTZyelg2?oc=5",
+    "articles": [
+      {
+        "title": "Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUUZrdnY1QkhPdXl6U29XSVRTVTEzdXdzLUpVTWhLelFCMUZEazF3UDl5RUFMbWk2UFc0ZnpRdWRJX0I4SHp5ZnVwVnZBM1VmalFCQklYU0pVcFdPeXR5OVQwSTZyelg2?oc=5",
+        "publisher": "JTBC"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-18T23:26:16+00:00"
+  },
+  {
     "id": "osint-2026121901-contractsfordec1",
     "name": "Hợp đồng cho ngày 18 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
     "dates": "Ghi nhận: 18/12/2026",
@@ -660,6 +810,36 @@
     "publishedAtIso": "2026-12-18T21:59:02+00:00"
   },
   {
+    "id": "osint-2026122017-0",
+    "name": "Trump tuyên bố thực hiện thỏa thuận giữ lực lượng Mỹ ở Hàn Quốc - Interfax",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Hàn Quốc",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Интерфакс): Trump tuyên bố thực hiện thỏa thuận giữ lực lượng Mỹ ở Hàn Quốc - Interfax",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Интерфакс",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xbHJjNWVHekJ6MjFCa21HMUM0NVpHUUF3R1I3STd6S2FITnFGelY0LXkzWjdHX3JRdXA1UjJGenhHWXBpVllpX3VQTDczUdIBS0FVX3lxTE9ja1FWMklSX2ZfTzlxNjQxUWxzQ3dnUTYxS3RYN0xVS0wwVHZKaDVqRmM4WFNXdkI3LVpBOXMwRFBoZTU5ci1sdFZhQQ?oc=5",
+    "articles": [
+      {
+        "title": "Trump tuyên bố thực hiện thỏa thuận giữ lực lượng Mỹ ở Hàn Quốc - Interfax",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xbHJjNWVHekJ6MjFCa21HMUM0NVpHUUF3R1I3STd6S2FITnFGelY0LXkzWjdHX3JRdXA1UjJGenhHWXBpVllpX3VQTDczUdIBS0FVX3lxTE9ja1FWMklSX2ZfTzlxNjQxUWxzQ3dnUTYxS3RYN0xVS0wwVHZKaDVqRmM4WFNXdkI3LVpBOXMwRFBoZTU5ci1sdFZhQQ?oc=5",
+        "publisher": "Интерфакс"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-18T21:48:00+00:00"
+  },
+  {
     "id": "osint-2026121914-midshipmenputstrat",
     "name": "Các học viên sĩ quan hải quân đưa chiến lược vào thử nghiệm tại Triển lãm Wargaming - Học viện Hải quân",
     "dates": "Ghi nhận: 18/12/2026",
@@ -691,14 +871,14 @@
   },
   {
     "id": "osint-2026122012-hcrapsppscforms",
-    "name": "HC raps PPSC, forms panel to screen 85K PCS applications - The Tribune",
+    "name": "HC rap PPSC, tạo bảng điều khiển để sàng lọc 85 nghìn đơn đăng ký PCS - The Tribune",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): HC raps PPSC, forms panel to screen 85K PCS applications - The Tribune",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): HC rap PPSC, tạo bảng điều khiển để sàng lọc 85 nghìn đơn đăng ký PCS - The Tribune",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -710,7 +890,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmxvNEg5VDJPZDl3QUJLRHZoU0dSZnp1LUdoclJHV05ZS1MyTE9RdmFUS2lwT1dKN2p4MkNxaU5STVlfY29rcnF3aXg2cHRfd1RXYUxvY0VkVmpURDNOOElleW5FOTlNUDV2THdNc1dkRWpfVFRMNUNZa3ZBRE1ZNWlOZVRDR2JuUXVHNXdELW9hX25DU09aX0RUTGt3UdIBogFBVV95cUxOS1NlbWNRelA0clNpdmUyMUVLQmc1QzRIeDNUODVZV3AwWFZUU2hfMkFJYmVzX0F5ZGl4amZ1ZXlEMXZjcWVqMnhLMDlEa0xndkFUTjgwWjVXbFBQRDZFQjBHOGYzSzQwbHU0WUtNMWZiQ294bm1LV2FSOEc4NkFZOFdCRTFtT3RXbUxkMzlIbWE2czU1VUFKbDFobTQydlQ0Y3c?oc=5",
     "articles": [
       {
-        "title": "HC raps PPSC, forms panel to screen 85K PCS applications - The Tribune",
+        "title": "HC rap PPSC, tạo bảng điều khiển để sàng lọc 85 nghìn đơn đăng ký PCS - The Tribune",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMmxvNEg5VDJPZDl3QUJLRHZoU0dSZnp1LUdoclJHV05ZS1MyTE9RdmFUS2lwT1dKN2p4MkNxaU5STVlfY29rcnF3aXg2cHRfd1RXYUxvY0VkVmpURDNOOElleW5FOTlNUDV2THdNc1dkRWpfVFRMNUNZa3ZBRE1ZNWlOZVRDR2JuUXVHNXdELW9hX25DU09aX0RUTGt3UdIBogFBVV95cUxOS1NlbWNRelA0clNpdmUyMUVLQmc1QzRIeDNUODVZV3AwWFZUU2hfMkFJYmVzX0F5ZGl4amZ1ZXlEMXZjcWVqMnhLMDlEa0xndkFUTjgwWjVXbFBQRDZFQjBHOGYzSzQwbHU0WUtNMWZiQ294bm1LV2FSOEc4NkFZOFdCRTFtT3RXbUxkMzlIbWE2czU1VUFKbDFobTQydlQ0Y3c?oc=5",
         "publisher": "The Tribune"
       }
@@ -721,14 +901,14 @@
   },
   {
     "id": "osint-2026122012-cbilaunchesprobei",
-    "name": "CBI launches probe into Rs 8,000-cr GMADA auction scam - The Tribune",
+    "name": "CBI mở cuộc điều tra vụ lừa đảo đấu giá GMADA trị giá 8.000 Rs - The Tribune",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): CBI launches probe into Rs 8,000-cr GMADA auction scam - The Tribune",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): CBI mở cuộc điều tra vụ lừa đảo đấu giá GMADA trị giá 8.000 Rs - The Tribune",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -740,7 +920,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlc1SktIbWRhNDFkU1owdzVfQzVaS3pGaUZfSHBhR1ktTG5HbzhkVzhmY2xsVGFxbjN1MjFLWnJ5NjBHY2hkUlkzNXBMdi1aN01iNy1kMkpFd0tiVVlZTXA3Y2J6ZTJyRzFUeDl3S2lXcmw4M3N6RGhOV3M5bXk0UjZoMENhVVl5RE1PbHJPQkRZU0c2MXBYWVNkVdIBnwFBVV95cUxNYTBzYmE5dTNyVXRWZFJBam1BeHRDNk9SVnM5cjU2WVR0LU1semZBeUxlSDVLNW96OXlCTkZfSk9GUGxuRjBVWUQ2ZTF5RWNFb0RtWFlibFRMLVZZdHlqMVJsTHZKRmt0dGNENnRFN2g0SzdrYjVUV3d6MVdGckpvbG14YjBPZjNPUm9fQkhEdWs5a1F2OXBLTms2QnNzeUE?oc=5",
     "articles": [
       {
-        "title": "CBI launches probe into Rs 8,000-cr GMADA auction scam - The Tribune",
+        "title": "CBI mở cuộc điều tra vụ lừa đảo đấu giá GMADA trị giá 8.000 Rs - The Tribune",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlc1SktIbWRhNDFkU1owdzVfQzVaS3pGaUZfSHBhR1ktTG5HbzhkVzhmY2xsVGFxbjN1MjFLWnJ5NjBHY2hkUlkzNXBMdi1aN01iNy1kMkpFd0tiVVlZTXA3Y2J6ZTJyRzFUeDl3S2lXcmw4M3N6RGhOV3M5bXk0UjZoMENhVVl5RE1PbHJPQkRZU0c2MXBYWVNkVdIBnwFBVV95cUxNYTBzYmE5dTNyVXRWZFJBam1BeHRDNk9SVnM5cjU2WVR0LU1semZBeUxlSDVLNW96OXlCTkZfSk9GUGxuRjBVWUQ2ZTF5RWNFb0RtWFlibFRMLVZZdHlqMVJsTHZKRmt0dGNENnRFN2g0SzdrYjVUV3d6MVdGckpvbG14YjBPZjNPUm9fQkhEdWs5a1F2OXBLTms2QnNzeUE?oc=5",
         "publisher": "The Tribune"
       }
@@ -931,14 +1111,14 @@
   },
   {
     "id": "osint-2026122012-5",
-    "name": "普京称俄罗斯明年将在远东举行大规模军事演习“东方-2027”，预计将有盟友及伙伴国部队参加 - QQ News",
+    "name": "Putin cho biết Nga sẽ tổ chức cuộc tập trận quân sự quy mô lớn “Vostok-2027” ở Viễn Đông vào năm tới và dự kiến ​​quân đ",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Nga",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (QQ News): 普京称俄罗斯明年将在远东举行大规模军事演习“东方-2027”，预计将有盟友及伙伴国部队参加 - QQ News",
+    "purpose": "Tin tức tự động dịch & cập nhật (QQ News): Putin cho biết Nga sẽ tổ chức cuộc tập trận quân sự quy mô lớn “Vostok-2027” ở Viễn Đông vào năm tới và dự kiến ​​quân đội các nước đồng minh, đối tác sẽ tham gia - QQ News",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -950,7 +1130,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1T1pFc0xCNDE5Ykt2eHJsSXZXRjBIYUVhbkVuaXZ0cm1iSHZ4TF94eGpudGprZE1tZFRvYXhrYVBUSERsRTlPcFptLXp6U3RxdEdySmtB?oc=5",
     "articles": [
       {
-        "title": "普京称俄罗斯明年将在远东举行大规模军事演习“东方-2027”，预计将有盟友及伙伴国部队参加 - QQ News",
+        "title": "Putin cho biết Nga sẽ tổ chức cuộc tập trận quân sự quy mô lớn “Vostok-2027” ở Viễn Đông vào năm tới và dự kiến ​​quân đội các nước đồng minh, đối tác sẽ tham gia - QQ News",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1T1pFc0xCNDE5Ykt2eHJsSXZXRjBIYUVhbkVuaXZ0cm1iSHZ4TF94eGpudGprZE1tZFRvYXhrYVBUSERsRTlPcFptLXp6U3RxdEdySmtB?oc=5",
         "publisher": "QQ News"
       }
@@ -1141,14 +1321,14 @@
   },
   {
     "id": "osint-2026122012-2026natophotooft",
-    "name": "2026 NATO photo of the year - North Atlantic Treaty Organization | NATO",
+    "name": "Bức ảnh NATO của năm 2026 - Tổ chức Hiệp ước Bắc Đại Tây Dương | NATO",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
     "region": "Châu Âu & Bắc Đại Tây Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (North Atlantic Treaty Organization | NATO): 2026 NATO photo of the year - North Atlantic Treaty Organization | NATO",
+    "purpose": "Tin tức tự động dịch & cập nhật (North Atlantic Treaty Organization | NATO): Bức ảnh NATO của năm 2026 - Tổ chức Hiệp ước Bắc Đại Tây Dương | NATO",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -1160,7 +1340,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNk5DcUJqRU1DelBjLXNoVEl0OFNjbTgxQVN3TWNvMzBtampLZTlKZmtXYmFONy05YjJtRWIzdGNPSEFCSV94dEtvOWNEMTlPN0NXcGMxVFMtVTV3X05YeWdfNHRQbk9MU0lxb3hKU1RWOVM3RTZsRG9mc29rQ2NCb1VuU0NGWlJlZU92c1RZbE9iTEVaMjJjTERJQUNhNnQxTVE?oc=5",
     "articles": [
       {
-        "title": "2026 NATO photo of the year - North Atlantic Treaty Organization | NATO",
+        "title": "Bức ảnh NATO của năm 2026 - Tổ chức Hiệp ước Bắc Đại Tây Dương | NATO",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNk5DcUJqRU1DelBjLXNoVEl0OFNjbTgxQVN3TWNvMzBtampLZTlKZmtXYmFONy05YjJtRWIzdGNPSEFCSV94dEtvOWNEMTlPN0NXcGMxVFMtVTV3X05YeWdfNHRQbk9MU0lxb3hKU1RWOVM3RTZsRG9mc29rQ2NCb1VuU0NGWlJlZU92c1RZbE9iTEVaMjJjTERJQUNhNnQxTVE?oc=5",
         "publisher": "North Atlantic Treaty Organization | NATO"
       }
@@ -1201,14 +1381,14 @@
   },
   {
     "id": "osint-2026122012-isjapannextinnor",
-    "name": "Is Japan next in Northeast Asia’s nuclear submarine race? - The Korea Herald",
+    "name": "Nhật Bản có phải là người tiếp theo trong cuộc đua tàu ngầm hạt nhân Đông Bắc Á? - Báo Hàn Quốc",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Nhật Bản",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Hải quân",
     "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Is Japan next in Northeast Asia’s nuclear submarine race? - The Korea Herald",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Nhật Bản có phải là người tiếp theo trong cuộc đua tàu ngầm hạt nhân Đông Bắc Á? - Báo Hàn Quốc",
     "drills": [
       "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
       "Bảo đảm an ninh hàng hải và bắn đạn thật"
@@ -1220,7 +1400,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRThvdURYRGJhYkoyRF9LSDE5QzBlUDRnNF80dDAwWHBuenVIeklpY2dDUmNzWGF0dnNxcE96eG9fb09Wa3VwblN3UFp6NDVNMnRWMTlrTQ?oc=5",
     "articles": [
       {
-        "title": "Is Japan next in Northeast Asia’s nuclear submarine race? - The Korea Herald",
+        "title": "Nhật Bản có phải là người tiếp theo trong cuộc đua tàu ngầm hạt nhân Đông Bắc Á? - Báo Hàn Quốc",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRThvdURYRGJhYkoyRF9LSDE5QzBlUDRnNF80dDAwWHBuenVIeklpY2dDUmNzWGF0dnNxcE96eG9fb09Wa3VwblN3UFp6NDVNMnRWMTlrTQ?oc=5",
         "publisher": "The Korea Herald"
       }
@@ -1560,6 +1740,36 @@
     "publishedAtIso": "2026-12-18T06:59:00+00:00"
   },
   {
+    "id": "osint-2026122017-hcrejectsplotallo",
+    "name": "HC từ chối việc giao lô đất dựa trên chỉ thị năm 1994 của cựu CM Punjab, trích dẫn lợi ích kinh doanh của cá nhân - The ",
+    "dates": "Ghi nhận: 18/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): HC từ chối việc giao lô đất dựa trên chỉ thị năm 1994 của cựu CM Punjab, trích dẫn lợi ích kinh doanh của cá nhân - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORXNlM0EyWi1MU3hVMkVpVjA0OUNPbjU3dXVYNGdCM2dWQllWVWhGOUlvZWRDVE9ZLVhjakNFczZERzdITTJoLUI5QlNBaXZuQW90VU1UaEl3WmI1cDVVUGRpZUUzVDI1dUxlb2dUdXpFTTdCb0NDQXhPVjIxakVybkY2U3JwNTR2LVZjVkE2YzhtOEVjcVR2eVpGRnhld3JoWmdUenJiblZVUXFxTjRTOUx5SlBjOEx3OHpMdHJNMzc3Ni1zaFl4OHc3c1FpR1FUbDk2VjluNW9scU5BaGxPbldqcEzSAegBQVVfeXFMTkFvZHVrR3pUOHg1b2lNTExIRktUOUpUQ25ObkVKOTBZaWxoR0dqTy11bnB3R1ZXX3hFSzFRQnVoMzQ4bU91aDNTM1BDWDA0TlItNGUtXzFTLXVFcWlfcEtLazlWSnQyNmk3cE5uY2ROWWJiT0gyZUZHUi1MU1ZuTUdXTHBhU0F4U3dYRUkyNzJ3X05YV0dzZWQxQXY3dHVzc2pYMjdrYjNSY2tzOU53emRJTWxzT1ozR3VvQnhlWThjTEwxOWlQVWNaejN0Ym9CZFZXN2lIN1pIdmwtVmZlclBaZDFLeERjQQ?oc=5",
+    "articles": [
+      {
+        "title": "HC từ chối việc giao lô đất dựa trên chỉ thị năm 1994 của cựu CM Punjab, trích dẫn lợi ích kinh doanh của cá nhân - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORXNlM0EyWi1MU3hVMkVpVjA0OUNPbjU3dXVYNGdCM2dWQllWVWhGOUlvZWRDVE9ZLVhjakNFczZERzdITTJoLUI5QlNBaXZuQW90VU1UaEl3WmI1cDVVUGRpZUUzVDI1dUxlb2dUdXpFTTdCb0NDQXhPVjIxakVybkY2U3JwNTR2LVZjVkE2YzhtOEVjcVR2eVpGRnhld3JoWmdUenJiblZVUXFxTjRTOUx5SlBjOEx3OHpMdHJNMzc3Ni1zaFl4OHc3c1FpR1FUbDk2VjluNW9scU5BaGxPbldqcEzSAegBQVVfeXFMTkFvZHVrR3pUOHg1b2lNTExIRktUOUpUQ25ObkVKOTBZaWxoR0dqTy11bnB3R1ZXX3hFSzFRQnVoMzQ4bU91aDNTM1BDWDA0TlItNGUtXzFTLXVFcWlfcEtLazlWSnQyNmk3cE5uY2ROWWJiT0gyZUZHUi1MU1ZuTUdXTHBhU0F4U3dYRUkyNzJ3X05YV0dzZWQxQXY3dHVzc2pYMjdrYjNSY2tzOU53emRJTWxzT1ozR3VvQnhlWThjTEwxOWlQVWNaejN0Ym9CZFZXN2lIN1pIdmwtVmZlclBaZDFLeERjQQ?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "20/12/2026 17:16 UTC",
+    "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
+    "publishedAtIso": "2026-12-18T06:55:27+00:00"
+  },
+  {
     "id": "osint-2026121808-taiwanreceives3mo",
     "name": "Đài Loan nhận thêm 3 máy bay chiến đấu của Mỹ bị giao chậm - WIVT - News 34",
     "dates": "Ghi nhận: 18/12/2026",
@@ -1621,26 +1831,26 @@
   },
   {
     "id": "osint-2026122012-14",
-    "name": "제14회 서울안보대화 계기 한-몽골 국방장관회담 개최 - 서울Pn",
+    "name": "Hội nghị Bộ trưởng Quốc phòng Hàn Quốc-Mông Cổ nhân dịp Đối thoại An ninh Seoul lần thứ 14 - Seoul Pn",
     "dates": "Ghi nhận: 18/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (서울Pn): 제14회 서울안보대화 계기 한-몽골 국방장관회담 개최 - 서울Pn",
+    "purpose": "Tin tức tự động dịch & cập nhật (서울Pn): Hội nghị Bộ trưởng Quốc phòng Hàn Quốc-Mông Cổ nhân dịp Đối thoại An ninh Seoul lần thứ 14 - Seoul Pn",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "서울Pn",
     "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwZVliM2NCd1JnU2tHTmhDbmZncGZ4VVVPVTRJU1c2WVIxMVE3eGV5eWpKZFV3NzlQemIyUUNiazlXNW9YclREWjd3S1Z0ejdPQ3lXcGhiRDl3djdiV0V1OVlaRXRKTVVNSlAtOUtwMkI5ZUN5UVZ6TFhCcw?oc=5",
     "articles": [
       {
-        "title": "제14회 서울안보대화 계기 한-몽골 국방장관회담 개최 - 서울Pn",
+        "title": "Hội nghị Bộ trưởng Quốc phòng Hàn Quốc-Mông Cổ nhân dịp Đối thoại An ninh Seoul lần thứ 14 - Seoul Pn",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwZVliM2NCd1JnU2tHTmhDbmZncGZ4VVVPVTRJU1c2WVIxMVE3eGV5eWpKZFV3NzlQemIyUUNiazlXNW9YclREWjd3S1Z0ejdPQ3lXcGhiRDl3djdiV0V1OVlaRXRKTVVNSlAtOUtwMkI5ZUN5UVZ6TFhCcw?oc=5",
         "publisher": "서울Pn"
       }
@@ -1978,305 +2188,5 @@
     "updatedAt": "18/12/2026 01:28 UTC",
     "collectedAtIso": "2026-12-18T01:28:46.983237+00:00",
     "publishedAtIso": "2026-12-17T17:58:34+00:00"
-  },
-  {
-    "id": "osint-2026121808-p",
-    "name": "Hội nghị Bộ trưởng Quốc phòng Hàn Quốc - Mông Cổ được tổ chức - Seoul Pn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (서울Pn): Hội nghị Bộ trưởng Quốc phòng Hàn Quốc - Mông Cổ được tổ chức - Seoul Pn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "서울Pn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMElMMW5NbFhBYWJkTDdNVGpqMko1dGp2N1F1RXpLZjE1eUQzbE5lTDZHV3dKaDJEM2g5VThrWVhGY0hJUmd0YVc0M0lUZ1FXUzRrb3NyNEltaHZ3anlYaUpYRWpRWDRVeFBHNXQtTnNuS3RHRFZGVFEwSXpMaHJpbTY0OVg?oc=5",
-    "articles": [
-      {
-        "title": "Hội nghị Bộ trưởng Quốc phòng Hàn Quốc - Mông Cổ được tổ chức - Seoul Pn",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMElMMW5NbFhBYWJkTDdNVGpqMko1dGp2N1F1RXpLZjE1eUQzbE5lTDZHV3dKaDJEM2g5VThrWVhGY0hJUmd0YVc0M0lUZ1FXUzRrb3NyNEltaHZ3anlYaUpYRWpRWDRVeFBHNXQtTnNuS3RHRFZGVFEwSXpMaHJpbTY0OVg?oc=5",
-        "publisher": "서울Pn"
-      }
-    ],
-    "updatedAt": "18/12/2026 08:09 UTC",
-    "collectedAtIso": "2026-12-18T08:09:35.440893+00:00",
-    "publishedAtIso": "2026-12-17T16:47:33+00:00"
-  },
-  {
-    "id": "osint-2026121722-israeliarmyconclud",
-    "name": "Quân đội Israel kết thúc cuộc tập trận quân sự quy mô lớn ở Nam Lebanon và Galilee - شبكة يافا الإخبارية",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Israel",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (شبكة يافا الإخبارية): Quân đội Israel kết thúc cuộc tập trận quân sự quy mô lớn ở Nam Lebanon và Galilee - شبكة يافا الإخبارية",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "شبكة يافا الإخبارية",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcnBMWlN2Vkh4TzJCajFhd1hCc2pQWDgwT0k1d0RXWTBkU3ZXeFFsVGkzaURHNUhDWXRqYWJaV19ZOWk2MHFQLU1oYlBxOVU3YjNsQnhn?oc=5",
-    "articles": [
-      {
-        "title": "Quân đội Israel kết thúc cuộc tập trận quân sự quy mô lớn ở Nam Lebanon và Galilee - شبكة يافا الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcnBMWlN2Vkh4TzJCajFhd1hCc2pQWDgwT0k1d0RXWTBkU3ZXeFFsVGkzaURHNUhDWXRqYWJaV19ZOWk2MHFQLU1oYlBxOVU3YjNsQnhn?oc=5",
-        "publisher": "شبكة يافا الإخبارية"
-      }
-    ],
-    "updatedAt": "17/12/2026 22:00 UTC",
-    "collectedAtIso": "2026-12-17T22:00:06.376028+00:00",
-    "publishedAtIso": "2026-12-17T16:40:57+00:00"
-  },
-  {
-    "id": "osint-2026121717-putinbringspartner",
-    "name": "Putin gắn kết các đối tác – lên kế hoạch tập trận quân sự lớn - TodayPress.tv",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (TodayPress.tv): Putin gắn kết các đối tác – lên kế hoạch tập trận quân sự lớn - TodayPress.tv",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "TodayPress.tv",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0I2b2pPTnNPVGw3cGs0MkdkSXBrWHAxTllLQnBIM0JQTDJVMTAyUURwSHpPNDVCWFBQTThXQUsyZy1DX19EbXhBeVQyRUhrXzNEUGxFby1rVC1fSnVvT05YMWxOUzB3MFlxeGRvMGRZSDVCdHM4VVlWMDkyZnA2U19ua1NrRURWdVhxMkpRNTlTN1BERHVRcg?oc=5",
-    "articles": [
-      {
-        "title": "Putin gắn kết các đối tác – lên kế hoạch tập trận quân sự lớn - TodayPress.tv",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0I2b2pPTnNPVGw3cGs0MkdkSXBrWHAxTllLQnBIM0JQTDJVMTAyUURwSHpPNDVCWFBQTThXQUsyZy1DX19EbXhBeVQyRUhrXzNEUGxFby1rVC1fSnVvT05YMWxOUzB3MFlxeGRvMGRZSDVCdHM4VVlWMDkyZnA2U19ua1NrRURWdVhxMkpRNTlTN1BERHVRcg?oc=5",
-        "publisher": "TodayPress.tv"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T16:10:35+00:00"
-  },
-  {
-    "id": "osint-2026121717-kaist",
-    "name": "KAIST tuyển chọn học viên... Đào tạo sĩ quan chuyên ngành khoa học công nghệ - Chosun Ilbo",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (조선일보): KAIST tuyển chọn học viên... Đào tạo sĩ quan chuyên ngành khoa học công nghệ - Chosun Ilbo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "조선일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0h4QmlMOHBYYzZpeVF1OGtObjlkRFppVGFDeGVaclR2b0FYQmlsNldyYllvc3RrNmdkWHpONG1EVWUyMkgxS3I1QVJiZGlKbDNwQjJ5NUtYU2dhdzVFZk5TM0pUUm4xZzJTRElZTldKWGkwRGZKS2xqV09BcHg5MUUyYw?oc=5",
-    "articles": [
-      {
-        "title": "KAIST tuyển chọn học viên... Đào tạo sĩ quan chuyên ngành khoa học công nghệ - Chosun Ilbo",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0h4QmlMOHBYYzZpeVF1OGtObjlkRFppVGFDeGVaclR2b0FYQmlsNldyYllvc3RrNmdkWHpONG1EVWUyMkgxS3I1QVJiZGlKbDNwQjJ5NUtYU2dhdzVFZk5TM0pUUm4xZzJTRElZTldKWGkwRGZKS2xqV09BcHg5MUUyYw?oc=5",
-        "publisher": "조선일보"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T15:34:00+00:00"
-  },
-  {
-    "id": "osint-2026121717-8",
-    "name": "Putin công bố cuộc tập trận quân sự quy mô lớn giữa Nga và Belarus “Lá chắn Liên minh” vào năm 2027 - Virtual Brest",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga, Belarus",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Виртуальный Брест): Putin công bố cuộc tập trận quân sự quy mô lớn giữa Nga và Belarus “Lá chắn Liên minh” vào năm 2027 - Virtual Brest",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Виртуальный Брест",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YNi1VNEVRZlFUSXJWVXUyLUxJUEhRVk16SVE5R21jcTVwbEJ3Y0VpQnJXeUFIRWF1MXR3OGg5dnhwcG80aDN4MnAxel9abUE?oc=5",
-    "articles": [
-      {
-        "title": "Putin công bố cuộc tập trận quân sự quy mô lớn giữa Nga và Belarus “Lá chắn Liên minh” vào năm 2027 - Virtual Brest",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YNi1VNEVRZlFUSXJWVXUyLUxJUEhRVk16SVE5R21jcTVwbEJ3Y0VpQnJXeUFIRWF1MXR3OGg5dnhwcG80aDN4MnAxel9abUE?oc=5",
-        "publisher": "Виртуальный Брест"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T15:20:34+00:00"
-  },
-  {
-    "id": "osint-2026121717-4",
-    "name": "Putin tuyên bố tập trận quân sự giữa Liên bang Nga và Belarus vào năm 2027 - Snob",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga, Belarus",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Сноб): Putin tuyên bố tập trận quân sự giữa Liên bang Nga và Belarus vào năm 2027 - Snob",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Сноб",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHFxOFFES2VFbmEzSmxWU3pBT1RZZTg3QTBTN0hWZUhfeXM0NmRKRFAtMXZ1QzNVSkNnbG00S3ZKa1BiczhsLVlPU1FsUHpPb252U1lGaVI0eFZ1ZkswM3RXUVdzeHpGZXlSajdqS2lfcGs4cUVZRG9ndGQ0WHNfZHVOTVBJUEJBdmg5QtIBQkFVX3lxTE43aG5WeGdhYUFwWnNFNHVseXZZZkljTkhXeVJ0VE1Ra2NJSER3Yi1URHNQQnBRWVpQdEJvU284S0kyUQ?oc=5",
-    "articles": [
-      {
-        "title": "Putin tuyên bố tập trận quân sự giữa Liên bang Nga và Belarus vào năm 2027 - Snob",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHFxOFFES2VFbmEzSmxWU3pBT1RZZTg3QTBTN0hWZUhfeXM0NmRKRFAtMXZ1QzNVSkNnbG00S3ZKa1BiczhsLVlPU1FsUHpPb252U1lGaVI0eFZ1ZkswM3RXUVdzeHpGZXlSajdqS2lfcGs4cUVZRG9ndGQ0WHNfZHVOTVBJUEJBdmg5QtIBQkFVX3lxTE43aG5WeGdhYUFwWnNFNHVseXZZZkljTkhXeVJ0VE1Ra2NJSER3Yi1URHNQQnBRWVpQdEJvU284S0kyUQ?oc=5",
-        "publisher": "Сноб"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T15:13:16+00:00"
-  },
-  {
-    "id": "osint-2026121717-5",
-    "name": "Vladimir Putin tuyên bố tập trận chung với Minsk vào năm 2027 - Chuyên gia",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Эксперт): Vladimir Putin tuyên bố tập trận chung với Minsk vào năm 2027 - Chuyên gia",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Эксперт",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2RsaUctcHNEQWlqTFBSV2IzaWJtRlhLVW1jTVpsMjdObWJNemdVQTRFWXFjOHNPUk55NHBLRDhQNjN5VlRLYmpPeDhiYlNsMjhGT1dxS0s1cG1ZTnI1X1E3alhZMXllRkhRZE1Pek1JUE04Q2FIUWFkT0dqNTRyTGkxNW54V1A3OWVaMXlxOVZCNXVQOXc?oc=5",
-    "articles": [
-      {
-        "title": "Vladimir Putin tuyên bố tập trận chung với Minsk vào năm 2027 - Chuyên gia",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2RsaUctcHNEQWlqTFBSV2IzaWJtRlhLVW1jTVpsMjdObWJNemdVQTRFWXFjOHNPUk55NHBLRDhQNjN5VlRLYmpPeDhiYlNsMjhGT1dxS0s1cG1ZTnI1X1E3alhZMXllRkhRZE1Pek1JUE04Q2FIUWFkT0dqNTRyTGkxNW54V1A3OWVaMXlxOVZCNXVQOXc?oc=5",
-        "publisher": "Эксперт"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T15:00:00+00:00"
-  },
-  {
-    "id": "osint-2026121717-7",
-    "name": "Putin công bố hơn 500 cuộc tập trận năm 2027 - URA.RU",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (URA.RU): Putin công bố hơn 500 cuộc tập trận năm 2027 - URA.RU",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "URA.RU",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXbjg0TzU1SGVRLU9fWE5Mc21oSk9ZVzh2NmdZX0dJX0JiMjlEeXhtbWk5LTRJa3JoNTRhdE51ekZ2YXJ6Mmc4?oc=5",
-    "articles": [
-      {
-        "title": "Putin công bố hơn 500 cuộc tập trận năm 2027 - URA.RU",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXbjg0TzU1SGVRLU9fWE5Mc21oSk9ZVzh2NmdZX0dJX0JiMjlEeXhtbWk5LTRJa3JoNTRhdE51ekZ2YXJ6Mmc4?oc=5",
-        "publisher": "URA.RU"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T14:35:00+00:00"
-  },
-  {
-    "id": "osint-2026121717-2027",
-    "name": "Hơn 560 cuộc tập trận quân sự được lên kế hoạch ở Liên bang Nga vào năm 2027 - Interfax",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Интерфакс): Hơn 560 cuộc tập trận quân sự được lên kế hoạch ở Liên bang Nga vào năm 2027 - Interfax",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Интерфакс",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BMzRNanhZVmtZLTR5aEZlTTZhQnRsRWI0LXZITXJhLUtCY3kzYnVxR1d1UHVPV0hvRHkwY0xob3ZxRHRDNEo0Zk1xNzAtMmvSAUtBVV95cUxQNkYtT2wyS2h6OHRscVRNbGNrbFYwbVVYRWd4ekRFaS1KSWdqcmhVZjFydFQ4OWcyTm5VeGVUMmlqOXR0aFVES21jVmM?oc=5",
-    "articles": [
-      {
-        "title": "Hơn 560 cuộc tập trận quân sự được lên kế hoạch ở Liên bang Nga vào năm 2027 - Interfax",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BMzRNanhZVmtZLTR5aEZlTTZhQnRsRWI0LXZITXJhLUtCY3kzYnVxR1d1UHVPV0hvRHkwY0xob3ZxRHRDNEo0Zk1xNzAtMmvSAUtBVV95cUxQNkYtT2wyS2h6OHRscVRNbGNrbFYwbVVYRWd4ekRFaS1KSWdqcmhVZjFydFQ4OWcyTm5VeGVUMmlqOXR0aFVES21jVmM?oc=5",
-        "publisher": "Интерфакс"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T14:23:00+00:00"
-  },
-  {
-    "id": "osint-2026121717-12",
-    "name": "Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (JTBC): Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "JTBC",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUUZrdnY1QkhPdXl6U29XSVRTVTEzdXdzLUpVTWhLelFCMUZEazF3UDl5RUFMbWk2UFc0ZnpRdWRJX0I4SHp5ZnVwVnZBM1VmalFCQklYU0pVcFdPeXR5OVQwSTZyelg2?oc=5",
-    "articles": [
-      {
-        "title": "Tân Đại sứ Mỹ Steel thăm Bộ Quốc phòng cùng Tư lệnh Lực lượng Mỹ Hàn Quốc - JTBC",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lUUZrdnY1QkhPdXl6U29XSVRTVTEzdXdzLUpVTWhLelFCMUZEazF3UDl5RUFMbWk2UFc0ZnpRdWRJX0I4SHp5ZnVwVnZBM1VmalFCQklYU0pVcFdPeXR5OVQwSTZyelg2?oc=5",
-        "publisher": "JTBC"
-      }
-    ],
-    "updatedAt": "17/12/2026 17:54 UTC",
-    "collectedAtIso": "2026-12-17T17:54:18.088564+00:00",
-    "publishedAtIso": "2026-12-17T13:38:43+00:00"
   }
 ]
