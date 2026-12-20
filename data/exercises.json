@@ -1,5 +1,125 @@
 [
   {
+    "id": "osint-2026122021-0",
+    "name": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (RuMafia): Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "RuMafia",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMWpuYVlMb0NkVWhhTVN0UFR3Z1laaElVYVdQSGZudVZyYkpmUzU0VzhMN2xzTGVUQnA4T1AyVHhVdmhpY1VUYVhmTmRLN2dFaDUwQVkwbzRQOE5jemsyMGV5OXo1UFhqRGQzczk2ZlBTZUFMMFA2ZEdvUFR2RUVfU1BKMnVBNGVHb3RYY3N3NmFfa3VTWkRFX3VuLVhJcWxwNkQyQ3RkZ2FTbk1xX09lWTRsMEFGV3ExQnFBbDUtNGd2R3BnX3hNY05uQzZEcHM?oc=5",
+    "articles": [
+      {
+        "title": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMWpuYVlMb0NkVWhhTVN0UFR3Z1laaElVYVdQSGZudVZyYkpmUzU0VzhMN2xzTGVUQnA4T1AyVHhVdmhpY1VUYVhmTmRLN2dFaDUwQVkwbzRQOE5jemsyMGV5OXo1UFhqRGQzczk2ZlBTZUFMMFA2ZEdvUFR2RUVfU1BKMnVBNGVHb3RYY3N3NmFfa3VTWkRFX3VuLVhJcWxwNkQyQ3RkZ2FTbk1xX09lWTRsMEFGV3ExQnFBbDUtNGd2R3BnX3hNY05uQzZEcHM?oc=5",
+        "publisher": "RuMafia"
+      }
+    ],
+    "updatedAt": "20/12/2026 21:31 UTC",
+    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
+    "publishedAtIso": "2026-12-20T20:29:32+00:00"
+  },
+  {
+    "id": "osint-2026122021-1",
+    "name": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi cảnh sát quân sự - REPOST Portal",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Портал РЕПОСТ): Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi cảnh sát quân sự - REPOST Portal",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Портал РЕПОСТ",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQWtkMm5WbXl3ZW9EZ21mZnM3Yl9JTDhldU5FaVdQNXpDVndvd2tsOVhEUUZFUk8wSUs1YjFEWDFXZk5CZmhtVkhRd2txZzlhSlJlQUg4U180Zm1UTENFdGlWU2t6YmpCUlluLU9wQzlEdjlOVmlzQ2FTaEJ3VExmOXd3cWxiRnVpSld2S0RBbzFaN2pxNkR2V1JNNUZqTFliT0tiRTJLcEh6cGxpSTV2bVBXbTBvdUwtNTFwS3gtbk85ZkxISHFjX2Z6SUxQOTRJ?oc=5",
+    "articles": [
+      {
+        "title": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi cảnh sát quân sự - REPOST Portal",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQWtkMm5WbXl3ZW9EZ21mZnM3Yl9JTDhldU5FaVdQNXpDVndvd2tsOVhEUUZFUk8wSUs1YjFEWDFXZk5CZmhtVkhRd2txZzlhSlJlQUg4U180Zm1UTENFdGlWU2t6YmpCUlluLU9wQzlEdjlOVmlzQ2FTaEJ3VExmOXd3cWxiRnVpSld2S0RBbzFaN2pxNkR2V1JNNUZqTFliT0tiRTJLcEh6cGxpSTV2bVBXbTBvdUwtNTFwS3gtbk85ZkxISHFjX2Z6SUxQOTRJ?oc=5",
+        "publisher": "Портал РЕПОСТ"
+      }
+    ],
+    "updatedAt": "20/12/2026 21:31 UTC",
+    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
+    "publishedAtIso": "2026-12-20T20:22:45+00:00"
+  },
+  {
+    "id": "osint-2026122021-3",
+    "name": "Lực lượng Phòng vệ liên hợp huấn luyện và quân đội Úc cũng sử dụng cảng cá Nishizaki nhưng không được cung cấp. Làng ``y",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Nhật Bản, Úc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (琉球新報デジタル): Lực lượng Phòng vệ liên hợp huấn luyện và quân đội Úc cũng sử dụng cảng cá Nishizaki nhưng không được cung cấp. Làng ``yêu cầu thông tin chi tiết'' Sân bay quân sự Hoa Kỳ tức là - Ryukyu Shimpo Digital",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "琉球新報デジタル",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42cWRiWHViSGN2dFBXZEp4YVhLQXJLZnpNeDFlZGx3UUw0azVKb3NHUjFwdnNRZW1rXzRBUkZvOGlzMjV5UTlMNnRhbzFrbUZRZU5NeXpzSVJGbEgySW1rZA?oc=5",
+    "articles": [
+      {
+        "title": "Lực lượng Phòng vệ liên hợp huấn luyện và quân đội Úc cũng sử dụng cảng cá Nishizaki nhưng không được cung cấp. Làng ``yêu cầu thông tin chi tiết'' Sân bay quân sự Hoa Kỳ tức là - Ryukyu Shimpo Digital",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42cWRiWHViSGN2dFBXZEp4YVhLQXJLZnpNeDFlZGx3UUw0azVKb3NHUjFwdnNRZW1rXzRBUkZvOGlzMjV5UTlMNnRhbzFrbUZRZU5NeXpzSVJGbEgySW1rZA?oc=5",
+        "publisher": "琉球新報デジタル"
+      }
+    ],
+    "updatedAt": "20/12/2026 21:31 UTC",
+    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
+    "publishedAtIso": "2026-12-20T20:00:00+00:00"
+  },
+  {
+    "id": "osint-2026122021-2",
+    "name": "Türkiye sẽ đóng một phần không phận của mình - Axar.Az",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Thổ Nhĩ Kỳ",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Axar.Az): Türkiye sẽ đóng một phần không phận của mình - Axar.Az",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Axar.Az",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TT3BBclBJQnVUc2g3OXJUcFdXa2tkbGZyUTBoUkhYYUJTQWVnMGNwdV9wN3ZpMHhxekczZGl1cHI4dUpZcWtkZmY2dnY0Y1hibkloTQ?oc=5",
+    "articles": [
+      {
+        "title": "Türkiye sẽ đóng một phần không phận của mình - Axar.Az",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TT3BBclBJQnVUc2g3OXJUcFdXa2tkbGZyUTBoUkhYYUJTQWVnMGNwdV9wN3ZpMHhxekczZGl1cHI4dUpZcWtkZmY2dnY0Y1hibkloTQ?oc=5",
+        "publisher": "Axar.Az"
+      }
+    ],
+    "updatedAt": "20/12/2026 21:31 UTC",
+    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
+    "publishedAtIso": "2026-12-20T18:16:00+00:00"
+  },
+  {
     "id": "osint-2026122017-1",
     "name": "Đầu tiên là tàu khu trục, sau đó là tên lửa... Nhật Bản nới lỏng kiểm soát vũ khí sát thương và xem xét xuất khẩu sang P",
     "dates": "Ghi nhận: 20/12/2026",
@@ -568,6 +688,36 @@
     "updatedAt": "19/12/2026 07:50 UTC",
     "collectedAtIso": "2026-12-19T07:50:26.757532+00:00",
     "publishedAtIso": "2026-12-19T04:13:11+00:00"
+  },
+  {
+    "id": "osint-2026122021-4",
+    "name": "Truyền thông Mỹ: “Mối đe dọa rút quân Mỹ khỏi Triều Tiên ngày càng rõ ràng”… Tranh cãi 'dự luật' của Trump - Newsis",
+    "dates": "Ghi nhận: 19/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Triều Tiên",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (뉴시스): Truyền thông Mỹ: “Mối đe dọa rút quân Mỹ khỏi Triều Tiên ngày càng rõ ràng”… Tranh cãi 'dự luật' của Trump - Newsis",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "뉴시스",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ybFZtTllscTVVSEdDNTJ3QXY4VDlKdjFrUVNLcWljOG1pbnd1dTRlVDdYQmpwTElzSEpCelNsM2lkcGxyZzdzMFhnTndRODBKbEFZSU1wZndZNm1yV2UyX9IBeEFVX3lxTE4wYmlTNWlrVmluM0c1bVB0Tkpkc2pVWXpGM1Vlb09KbjhmM044MmhMWXNSOVhlaWRLcGVhNmc5RjFKSHBaVVRnYThDNHdwUmpqMjBtSDdZbDFkZDVnQVFSWWdLa0d4SndyR1FXRlBRakFoNmdTVEU4eQ?oc=5",
+    "articles": [
+      {
+        "title": "Truyền thông Mỹ: “Mối đe dọa rút quân Mỹ khỏi Triều Tiên ngày càng rõ ràng”… Tranh cãi 'dự luật' của Trump - Newsis",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ybFZtTllscTVVSEdDNTJ3QXY4VDlKdjFrUVNLcWljOG1pbnd1dTRlVDdYQmpwTElzSEpCelNsM2lkcGxyZzdzMFhnTndRODBKbEFZSU1wZndZNm1yV2UyX9IBeEFVX3lxTE4wYmlTNWlrVmluM0c1bVB0Tkpkc2pVWXpGM1Vlb09KbjhmM044MmhMWXNSOVhlaWRLcGVhNmc5RjFKSHBaVVRnYThDNHdwUmpqMjBtSDdZbDFkZDVnQVFSWWdLa0d4SndyR1FXRlBRakFoNmdTVEU4eQ?oc=5",
+        "publisher": "뉴시스"
+      }
+    ],
+    "updatedAt": "20/12/2026 21:31 UTC",
+    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
+    "publishedAtIso": "2026-12-19T04:01:35+00:00"
   },
   {
     "id": "osint-2026122012-500",
@@ -2098,95 +2248,5 @@
     "updatedAt": "18/12/2026 01:28 UTC",
     "collectedAtIso": "2026-12-18T01:28:46.983237+00:00",
     "publishedAtIso": "2026-12-17T22:00:10+00:00"
-  },
-  {
-    "id": "osint-2026121722-perplexitycantsha",
-    "name": "Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (MediaPost): Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "MediaPost",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUJudFNMRU9BeDVKakpzOTBBb2lCWU9fd1lqQ0h5bk9iS2pIcVBtb3BNeUtnNEtmcGNkNE5FdGVJMlc1WUpFMGlJbTk0c0p0YjNzV25DY3NCNEp2MXJtVU1sbXRRdW91eVV5c1VwM1RqX2hSaGFKTDdMQW5kQ1lLTWdWOV9GMzFHdm9udi1Mb3MySW5nZ2VwcGw4bHBJUzRYcTVJ?oc=5",
-    "articles": [
-      {
-        "title": "Sự bối rối không thể lay chuyển được bộ đồ 'WarGames' của Amazon 02/12/2026 - MediaPost",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOUJudFNMRU9BeDVKakpzOTBBb2lCWU9fd1lqQ0h5bk9iS2pIcVBtb3BNeUtnNEtmcGNkNE5FdGVJMlc1WUpFMGlJbTk0c0p0YjNzV25DY3NCNEp2MXJtVU1sbXRRdW91eVV5c1VwM1RqX2hSaGFKTDdMQW5kQ1lLTWdWOV9GMzFHdm9udi1Mb3MySW5nZ2VwcGw4bHBJUzRYcTVJ?oc=5",
-        "publisher": "MediaPost"
-      }
-    ],
-    "updatedAt": "17/12/2026 22:00 UTC",
-    "collectedAtIso": "2026-12-17T22:00:06.376028+00:00",
-    "publishedAtIso": "2026-12-17T19:30:50+00:00"
-  },
-  {
-    "id": "osint-2026121801-0",
-    "name": "Theo chỉ thị của ông Trump, các cuộc tập trận chung đang diễn ra giữa Hàn Quốc và Mỹ cũng đã bị hủy bỏ - Chosun Ilbo bản",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Theo chỉ thị của ông Trump, các cuộc tập trận chung đang diễn ra giữa Hàn Quốc và Mỹ cũng đã bị hủy bỏ - Chosun Ilbo bản tiếng Trung",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "朝鮮日報中文版",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2g0eDhTVG9ueFVLcnN3M2hTeEtacG01eWdYd2VUQjF5a2Rzcnp0elV1UVgzeEduQWVaa2oycDJybjF5dmp0THBkdTJpUHdxWlFHU1ljR2hDMGtGRjk2ZTZxbVNNbGFhdS0yd2hVSlFKeHR5T0FyM0ZtbTlYMVB4eEMwSzJMQnVMWVNCRE52VktqREdaaXZYSzJSbldleE9C?oc=5",
-    "articles": [
-      {
-        "title": "Theo chỉ thị của ông Trump, các cuộc tập trận chung đang diễn ra giữa Hàn Quốc và Mỹ cũng đã bị hủy bỏ - Chosun Ilbo bản tiếng Trung",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2g0eDhTVG9ueFVLcnN3M2hTeEtacG01eWdYd2VUQjF5a2Rzcnp0elV1UVgzeEduQWVaa2oycDJybjF5dmp0THBkdTJpUHdxWlFHU1ljR2hDMGtGRjk2ZTZxbVNNbGFhdS0yd2hVSlFKeHR5T0FyM0ZtbTlYMVB4eEMwSzJMQnVMWVNCRE52VktqREdaaXZYSzJSbldleE9C?oc=5",
-        "publisher": "朝鮮日報中文版"
-      }
-    ],
-    "updatedAt": "18/12/2026 01:28 UTC",
-    "collectedAtIso": "2026-12-18T01:28:46.983237+00:00",
-    "publishedAtIso": "2026-12-17T18:52:36+00:00"
-  },
-  {
-    "id": "osint-2026121801-5",
-    "name": "Tổ chức Hội nghị song phương Hàn Quốc - Thái Lan nhân dịp Hội nghị Bộ trưởng Quốc phòng Mở rộng ASEAN - SeoulPn",
-    "dates": "Ghi nhận: 17/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Hàn Quốc, Thái Lan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (서울Pn): Tổ chức Hội nghị song phương Hàn Quốc - Thái Lan nhân dịp Hội nghị Bộ trưởng Quốc phòng Mở rộng ASEAN - SeoulPn",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "서울Pn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jZzNER3FLRFBIaG1FbEktVElreW1XTENzblExTDhJQ1poQVc5Y0c0eUs2U0RvVWM2UEZhcTEySGlxeW9MNlJwNnJnZ2tPTm1TMENoVkF6ZW5BNTN1ekZjWjBtXzJzdElZNFc4LS1aM3lLUi1NQXlfUjhONA?oc=5",
-    "articles": [
-      {
-        "title": "Tổ chức Hội nghị song phương Hàn Quốc - Thái Lan nhân dịp Hội nghị Bộ trưởng Quốc phòng Mở rộng ASEAN - SeoulPn",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jZzNER3FLRFBIaG1FbEktVElreW1XTENzblExTDhJQ1poQVc5Y0c0eUs2U0RvVWM2UEZhcTEySGlxeW9MNlJwNnJnZ2tPTm1TMENoVkF6ZW5BNTN1ekZjWjBtXzJzdElZNFc4LS1aM3lLUi1NQXlfUjhONA?oc=5",
-        "publisher": "서울Pn"
-      }
-    ],
-    "updatedAt": "18/12/2026 01:28 UTC",
-    "collectedAtIso": "2026-12-18T01:28:46.983237+00:00",
-    "publishedAtIso": "2026-12-17T17:58:34+00:00"
   }
 ]
