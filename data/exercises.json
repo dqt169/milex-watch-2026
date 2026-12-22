@@ -1,5 +1,65 @@
 [
   {
+    "id": "osint-2026122223-2",
+    "name": "Mỹ tiến hành các cuộc tập trận quân sự ngoài khơi Cuba trong bối cảnh chuẩn bị cho một cuộc xâm lược tiềm tàng - TRT tiế",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TRT Russian.): Mỹ tiến hành các cuộc tập trận quân sự ngoài khơi Cuba trong bối cảnh chuẩn bị cho một cuộc xâm lược tiềm tàng - TRT tiếng Nga.",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "TRT Russian.",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdm9wekNzS29TamJhQUZ3SXNScHBXS3N4cjRzQUtfMFhrOV9oQ0lFYXozSk1ZdFBheFZVU1JZZ2V5M0dTWV9HaW9XekRkVVRPNTlfQW1BdzA4Q0E?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ tiến hành các cuộc tập trận quân sự ngoài khơi Cuba trong bối cảnh chuẩn bị cho một cuộc xâm lược tiềm tàng - TRT tiếng Nga.",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdm9wekNzS29TamJhQUZ3SXNScHBXS3N4cjRzQUtfMFhrOV9oQ0lFYXozSk1ZdFBheFZVU1JZZ2V5M0dTWV9HaW9XekRkVVRPNTlfQW1BdzA4Q0E?oc=5",
+        "publisher": "TRT Russian."
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-22T21:09:09+00:00"
+  },
+  {
+    "id": "osint-2026122223-departmentofwarco",
+    "name": "Bộ Chiến tranh hoàn thành cuộc diễn tập nhằm tăng cường khả năng sẵn sàng của Chính phủ Hoa Kỳ trong việc quy kết các vụ",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Bộ Chiến tranh hoàn thành cuộc diễn tập nhằm tăng cường khả năng sẵn sàng của Chính phủ Hoa Kỳ trong việc quy kết các vụ tấn công hạt nhân - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1JOY1F5SkxUNXFXNVN2ZDN0eUFpNXNPSkJsSG5LU1hhLWRTWGVRZVYyOUN6MVJVTEtSVDdWZlg0Rml1cmFHYWtkNU5KOEJPQy1Vb3Q0OWNPZy1ETW5QQVRJU1pnWWtfVU5IaVhjZ3U5RmpzRFU4bUNfYndmM1ZmV05qMFlReFhycGRnOFVfbUNOZkVhYVlkUHJ1SkpLbWxrckJ6bTFWQzg4UmJPVEdHendnUlQ5Y2llazVQVjBaUlA3MkhKc1NlaUEtYUpQQzZWTng4cQ?oc=5",
+    "articles": [
+      {
+        "title": "Bộ Chiến tranh hoàn thành cuộc diễn tập nhằm tăng cường khả năng sẵn sàng của Chính phủ Hoa Kỳ trong việc quy kết các vụ tấn công hạt nhân - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ1JOY1F5SkxUNXFXNVN2ZDN0eUFpNXNPSkJsSG5LU1hhLWRTWGVRZVYyOUN6MVJVTEtSVDdWZlg0Rml1cmFHYWtkNU5KOEJPQy1Vb3Q0OWNPZy1ETW5QQVRJU1pnWWtfVU5IaVhjZ3U5RmpzRFU4bUNfYndmM1ZmV05qMFlReFhycGRnOFVfbUNOZkVhYVlkUHJ1SkpLbWxrckJ6bTFWQzg4UmJPVEdHendnUlQ5Y2llazVQVjBaUlA3MkhKc1NlaUEtYUpQQzZWTng4cQ?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-22T17:47:56+00:00"
+  },
+  {
     "id": "osint-2026122217-2",
     "name": "Cuộc tập trận quân sự sẽ được tổ chức ở Taganrog vào tối 22/12 - rostov.ru",
     "dates": "Ghi nhận: 22/12/2026",
@@ -165,7 +225,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "The Japan Times",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlhTek1PSWF1bXNldF96VGdFb2FIOXJWSXp0RVVoSnVHTnczWnVGaFFOTnFRSUg0WkRqVXhrRVRWZDlDVUprT0JXcWFuUENZc2kyLWM3R2lISDhxRDZaRHpmQlQwNVRsUGQ5RHFJcGkzVXhlV2tORjRlR3FIQWdYQ19wUExXQW5DZ04tLWN3?oc=5",
     "articles": [
@@ -569,6 +629,36 @@
     "publishedAtIso": "2026-12-22T01:21:39+00:00"
   },
   {
+    "id": "osint-2026122223-3",
+    "name": "Cuộc tập trận quân sự của Cuba - Ứng dụng tin tức NetEase",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (网易新闻客户端): Cuộc tập trận quân sự của Cuba - Ứng dụng tin tức NetEase",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "网易新闻客户端",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wZ2RFS1BKRzRMUjgtTVVweU85dnV2SHUzYW9fc1E3VXl1RDdwQzdfUGtqRXhJMEtxWUlnRGNmNUtmQV9lNnJLMmxNeVNlN0R1QTBF?oc=5",
+    "articles": [
+      {
+        "title": "Cuộc tập trận quân sự của Cuba - Ứng dụng tin tức NetEase",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wZ2RFS1BKRzRMUjgtTVVweU85dnV2SHUzYW9fc1E3VXl1RDdwQzdfUGtqRXhJMEtxWUlnRGNmNUtmQV9lNnJLMmxNeVNlN0R1QTBF?oc=5",
+        "publisher": "网易新闻客户端"
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-22T01:07:40+00:00"
+  },
+  {
     "id": "osint-2026122208-15",
     "name": "Áp lực buộc Trump rút lui là vô nghĩa... Bộ Quốc phòng Hoa Kỳ tiết lộ mối quan hệ chung giữa ROK-Mỹ đào tạo - Kinh tế Hà",
     "dates": "Ghi nhận: 22/12/2026",
@@ -687,6 +777,36 @@
     "updatedAt": "22/12/2026 08:50 UTC",
     "collectedAtIso": "2026-12-22T08:50:22.118855+00:00",
     "publishedAtIso": "2026-12-21T20:30:00+00:00"
+  },
+  {
+    "id": "osint-2026122223-5",
+    "name": "Huấn luyện bắn đạn tầm xa　Phối hợp với Ấn Độ và Úc để nâng cao khả năng phản công - Tin tức dmenu",
+    "dates": "Ghi nhận: 21/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Úc, Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ｄメニューニュース): Huấn luyện bắn đạn tầm xa　Phối hợp với Ấn Độ và Úc để nâng cao khả năng phản công - Tin tức dmenu",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "ｄメニューニュース",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN3JSYS1fX05aaFpCSHM3NVNMZzNVdXVnWnNWNjJfUUhodWhmV0haY2QySFF1SHFQVUxaRnlmOXRHYVZMTERaUlZ1Skw3OUZtSjFJSktrOENzbXM2MFQxcXlyTGFhM2VVc0pfV2tMRjhUbEdUTlVweTh4bFRqMjh2OGJibm05T1pUMWfSAY8BQVVfeXFMTXJ4b3B3am5xd19HUTQtY0N1N0l3MkJtZFFtYkxEUXMyMjdTbU1UOHNVSHdEUGQ4aHBpaWU0Q2RNZHpQUDZucXdDMGZpM28wTEtjNHEzWVRUVklXc3duT0didXhtN1JZS1BkUEl5RUpkUi1XWjB6eWFKT0ZBQ2V4dzZaMVhGQnB4VVhnMTNXNzA?oc=5",
+    "articles": [
+      {
+        "title": "Huấn luyện bắn đạn tầm xa　Phối hợp với Ấn Độ và Úc để nâng cao khả năng phản công - Tin tức dmenu",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN3JSYS1fX05aaFpCSHM3NVNMZzNVdXVnWnNWNjJfUUhodWhmV0haY2QySFF1SHFQVUxaRnlmOXRHYVZMTERaUlZ1Skw3OUZtSjFJSktrOENzbXM2MFQxcXlyTGFhM2VVc0pfV2tMRjhUbEdUTlVweTh4bFRqMjh2OGJibm05T1pUMWfSAY8BQVVfeXFMTXJ4b3B3am5xd19HUTQtY0N1N0l3MkJtZFFtYkxEUXMyMjdTbU1UOHNVSHdEUGQ4aHBpaWU0Q2RNZHpQUDZucXdDMGZpM28wTEtjNHEzWVRUVklXc3duT0didXhtN1JZS1BkUEl5RUpkUi1XWjB6eWFKT0ZBQ2V4dzZaMVhGQnB4VVhnMTNXNzA?oc=5",
+        "publisher": "ｄメニューニュース"
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-21T20:04:36+00:00"
   },
   {
     "id": "osint-2026122208-usaviationbrigad",
@@ -809,6 +929,36 @@
     "publishedAtIso": "2026-12-21T16:06:27+00:00"
   },
   {
+    "id": "osint-2026122223-thngtrctnhy",
+    "name": "Thường trực Tỉnh ủy Nghệ An chúc mừng Bộ Tư lệnh Quân khu 4 và Bộ Chỉ huy Quân sự tỉnh - Đảng bộ tỉnh Nghệ An",
+    "dates": "Ghi nhận: 21/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Việt Nam",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Đảng bộ tỉnh Nghệ An): Thường trực Tỉnh ủy Nghệ An chúc mừng Bộ Tư lệnh Quân khu 4 và Bộ Chỉ huy Quân sự tỉnh - Đảng bộ tỉnh Nghệ An",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Đảng bộ tỉnh Nghệ An",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVXpKOFFWWUY1bXVVVHhFbUNlQXpJOTYxc1h2TC00cGtyS0tHWmNRUWN5dF8wNmRpeFhTdkRfclh2emZCd1UxbXFJWFNucEJZQnlLQkdfWm1qdzV0TTRNUVoxZWRMODJubHJxUndlY0p1N2xkam1JNkxZeUNwZzQ0MlM3aFpKbTVha1lBb0k1ZGtGWDVKampSZGhDblhQWUo4ZEtXM3A2d0IwZGR1Nmd6RHJ4eWpRYnZlVTYxenZvdzdGQ0JFRFROSVNYMUpTS19OeTBJ?oc=5",
+    "articles": [
+      {
+        "title": "Thường trực Tỉnh ủy Nghệ An chúc mừng Bộ Tư lệnh Quân khu 4 và Bộ Chỉ huy Quân sự tỉnh - Đảng bộ tỉnh Nghệ An",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVXpKOFFWWUY1bXVVVHhFbUNlQXpJOTYxc1h2TC00cGtyS0tHWmNRUWN5dF8wNmRpeFhTdkRfclh2emZCd1UxbXFJWFNucEJZQnlLQkdfWm1qdzV0TTRNUVoxZWRMODJubHJxUndlY0p1N2xkam1JNkxZeUNwZzQ0MlM3aFpKbTVha1lBb0k1ZGtGWDVKampSZGhDblhQWUo4ZEtXM3A2d0IwZGR1Nmd6RHJ4eWpRYnZlVTYxenZvdzdGQ0JFRFROSVNYMUpTS19OeTBJ?oc=5",
+        "publisher": "Đảng bộ tỉnh Nghệ An"
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-21T16:00:05+00:00"
+  },
+  {
     "id": "osint-2026122119-justicedeepaksibal",
     "name": "Thẩm phán Deepak Sibal được bổ nhiệm làm Quyền Chánh án Tòa án Tối cao Punjab và Haryana - The Tribune",
     "dates": "Ghi nhận: 21/12/2026",
@@ -927,6 +1077,36 @@
     "updatedAt": "21/12/2026 08:49 UTC",
     "collectedAtIso": "2026-12-21T08:49:12.817725+00:00",
     "publishedAtIso": "2026-12-21T08:47:01+00:00"
+  },
+  {
+    "id": "osint-2026122223-xvquanggiaonhi",
+    "name": "Xã Vũ Quang giao nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "dates": "Ghi nhận: 21/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Cổng thông tin điện tử tỉnh Hà Tĩnh): Xã Vũ Quang giao nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGRNb1lvQV83R09TZTRWc2dSUWRqVXEzbl95bjF1Rl9qdzd4c2lmcnlpVGYyMnVRWW9KaG5jSjRpMjJqZGRrYmJJZnZOcWNIaUV3X2lvaDBRRUZtSDl0VF8zVy1Fd3EwejlaN2FjbzVFakM3M2E2VGxVNDRZQmtHd3prTDJKOGIzbHJSOFBJWWh6alVQc1k1NFd3?oc=5",
+    "articles": [
+      {
+        "title": "Xã Vũ Quang giao nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGRNb1lvQV83R09TZTRWc2dSUWRqVXEzbl95bjF1Rl9qdzd4c2lmcnlpVGYyMnVRWW9KaG5jSjRpMjJqZGRrYmJJZnZOcWNIaUV3X2lvaDBRRUZtSDl0VF8zVy1Fd3EwejlaN2FjbzVFakM3M2E2VGxVNDRZQmtHd3prTDJKOGIzbHJSOFBJWWh6alVQc1k1NFd3?oc=5",
+        "publisher": "Cổng thông tin điện tử tỉnh Hà Tĩnh"
+      }
+    ],
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-21T08:00:00+00:00"
   },
   {
     "id": "osint-2026122119-3",
@@ -1949,63 +2129,33 @@
     "publishedAtIso": "2026-12-20T01:04:00+00:00"
   },
   {
-    "id": "osint-2026122012-incorrectdesignatio",
-    "name": "Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
-    "dates": "Ghi nhận: 19/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeThGZWJ2aFdfVEJ5aTlRWEFtZGhYRlZpWUlrcVdUSU00X1JHak8wY09BNmZSdzc4b3F0T1dtczFXei1NaGhwY2loSGhHWVdfUmp0ak85dGtMcXlEY1BoVGgydENaancwS2pMYlBHb3dFdVMydFFCT1ZqMjZhN0h1djlJYk5PQjJRZXNFZUdDM21jVTlRekE1enIzdGVRTzVpeVNHWGV5cXo1Y2F1ZXI5bGd6akIxbHA1R3VnMWJiV1dtMGRVVVRhMHV3eFBCYW04WmJnSXlfQdIB2wFBVV95cUxOM1hvT0R3MU5yLThXdjlyUm9ib3ZUNHJmZTAtN09LZzAxdEZuTG5OVHNXM1ZSY1FrUXM1WVUzQXJEbktzbTNhMm00aExUc0wtUFdXUHJwOHZTaktZb1QyY3dSRnJ2d196UVpJXzg4a2gyakhmaWVGN3RaMG5aNWc5TlBFaFJCSjRxWER5YVlTaDk5dkpfcXI4T05SYTRmVVE2OGJUQWpWbHBaNl9ObnEwamZLd3c2WWlMM0RxVElldFN0TEV4bEJjMzRkY0pmczhsTXVudFVST1ZNS2s?oc=5",
-    "articles": [
-      {
-        "title": "Chỉ định không chính xác trong lệnh khiến Himachal HC chỉ đạo cơ quan tư pháp quận phải thận trọng - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeThGZWJ2aFdfVEJ5aTlRWEFtZGhYRlZpWUlrcVdUSU00X1JHak8wY09BNmZSdzc4b3F0T1dtczFXei1NaGhwY2loSGhHWVdfUmp0ak85dGtMcXlEY1BoVGgydENaancwS2pMYlBHb3dFdVMydFFCT1ZqMjZhN0h1djlJYk5PQjJRZXNFZUdDM21jVTlRekE1enIzdGVRTzVpeVNHWGV5cXo1Y2F1ZXI5bGd6akIxbHA1R3VnMWJiV1dtMGRVVVRhMHV3eFBCYW04WmJnSXlfQdIB2wFBVV95cUxOM1hvT0R3MU5yLThXdjlyUm9ib3ZUNHJmZTAtN09LZzAxdEZuTG5OVHNXM1ZSY1FrUXM1WVUzQXJEbktzbTNhMm00aExUc0wtUFdXUHJwOHZTaktZb1QyY3dSRnJ2d196UVpJXzg4a2gyakhmaWVGN3RaMG5aNWc5TlBFaFJCSjRxWER5YVlTaDk5dkpfcXI4T05SYTRmVVE2OGJUQWpWbHBaNl9ObnEwamZLd3c2WWlMM0RxVElldFN0TEV4bEJjMzRkY0pmczhsTXVudFVST1ZNS2s?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "20/12/2026 12:05 UTC",
-    "collectedAtIso": "2026-12-20T12:05:16.188814+00:00",
-    "publishedAtIso": "2026-12-19T20:09:25+00:00"
-  },
-  {
-    "id": "osint-2026121922-4",
-    "name": "[Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về ",
+    "id": "osint-2026122223-2027",
+    "name": "\"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện c",
     "dates": "Ghi nhận: 19/12/2026",
     "status": "Đang diễn ra",
     "location": "Mỹ, Nhật Bản",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (沖縄タイムス社): [Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về phía trước Lo ngại rằng khả năng tiếp nhận của hòn đảo sẽ bị vượt quá Phản ứng dữ dội của địa phương trước \"những sai lầm\" Mở rộng tập trận chung - Okinawa Times",
+    "purpose": "Tin tức tự động dịch & cập nhật (沖縄タイムス社): \"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện chung với Lực lượng Phòng vệ Nhật Bản Có cả những tiếng nói phản đối rằng \"Lời hứa đã bị phá vỡ\" | Dưới cái bóng của \"Quốc phòng\" - Okinawa Times",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 3,
+    "nationsCount": 2,
     "sourceTitle": "沖縄タイムス社",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
     "articles": [
       {
-        "title": "[Trong bóng tối của \"quốc phòng\"] Phần 4 \"Tiền tuyến\" được tạo ra (1) Triển khai tới đảo Nhật Bản và Mỹ đang nghiêng về phía trước Lo ngại rằng khả năng tiếp nhận của hòn đảo sẽ bị vượt quá Phản ứng dữ dội của địa phương trước \"những sai lầm\" Mở rộng tập trận chung - Okinawa Times",
+        "title": "\"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện chung với Lực lượng Phòng vệ Nhật Bản Có cả những tiếng nói phản đối rằng \"Lời hứa đã bị phá vỡ\" | Dưới cái bóng của \"Quốc phòng\" - Okinawa Times",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
         "publisher": "沖縄タイムス社"
       }
     ],
-    "updatedAt": "19/12/2026 22:59 UTC",
-    "collectedAtIso": "2026-12-19T22:59:30.787914+00:00",
-    "publishedAtIso": "2026-12-19T19:00:00+00:00"
+    "updatedAt": "22/12/2026 23:00 UTC",
+    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
+    "publishedAtIso": "2026-12-19T23:35:00+00:00"
   }
 ]
