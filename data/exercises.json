@@ -1,5 +1,185 @@
 [
   {
+    "id": "osint-2026122319-mhunluynquns",
+    "name": "Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1b3JOaEFjS3k3SkxDMEw0WmFCRGZZbEpCZnRzZ3B2Qi1ySnBXYnA1MjBVMmZUT2pGSlRZelRlQTFYejRJZTEzRExkeVhuaWQ4WHlEcFZuLS1VMzdZNlhiTzJ1SQ?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1b3JOaEFjS3k3SkxDMEw0WmFCRGZZbEpCZnRzZ3B2Qi1ySnBXYnA1MjBVMmZUT2pGSlRZelRlQTFYejRJZTEzRExkeVhuaWQ4WHlEcFZuLS1VMzdZNlhiTzJ1SQ?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T17:16:29+00:00"
+  },
+  {
+    "id": "osint-2026122319-3",
+    "name": "Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (360.ru): Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "360.ru",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnNoRzNDckVlTUdVTzg4U1JpSGM4ODZuNkN0RGw2aGduQzd4cTB2aDJWbVp2TFpvRkdRN3cwbFVnei1aSnJZZUZZNEptbWJfanNvcUItazYtM0dsUDFoN0tiSDdHalVOOEozakx1cDFWcUI4Z1NnR2FRR2N1M2ZadkZQbFhmWnVGVEpkQUtqeWJ4WnpLYV80RGltUEJnbGwzWWZqMkpNbE8?oc=5",
+    "articles": [
+      {
+        "title": "Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnNoRzNDckVlTUdVTzg4U1JpSGM4ODZuNkN0RGw2aGduQzd4cTB2aDJWbVp2TFpvRkdRN3cwbFVnei1aSnJZZUZZNEptbWJfanNvcUItazYtM0dsUDFoN0tiSDdHalVOOEozakx1cDFWcUI4Z1NnR2FRR2N1M2ZadkZQbFhmWnVGVEpkQUtqeWJ4WnpLYV80RGltUEJnbGwzWWZqMkpNbE8?oc=5",
+        "publisher": "360.ru"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T16:45:00+00:00"
+  },
+  {
+    "id": "osint-2026122319-2",
+    "name": "Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (URA.RU): Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "URA.RU",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvVHA0aHRZMVhoS2tVbEhOdFdhQVdocjNLekRwaDEzeVZWeGpZY0FhUW9ERmJBMTIxMGNSYWRmT2NYTHFkQ0NF?oc=5",
+    "articles": [
+      {
+        "title": "Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvVHA0aHRZMVhoS2tVbEhOdFdhQVdocjNLekRwaDEzeVZWeGpZY0FhUW9ERmJBMTIxMGNSYWRmT2NYTHFkQ0NF?oc=5",
+        "publisher": "URA.RU"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T14:42:00+00:00"
+  },
+  {
+    "id": "osint-2026122319-usambassadorsergio",
+    "name": "Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan h",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (India Weekly): Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan hệ đối tác quốc phòng - India Weekly",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "India Weekly",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakZQVk1hekgtcmpILVRFdzJrbXhJTDJHbVZldno2LWlvUWhuRFp5eVBVWmRBM3pXUlBuMEgtaEt3dnBLWHFmdUNrakVKRVE5RmwtTjRhOW9uc1J3SXlyaW01V2JTamxJNnhNRGdubnV6ZU84TWxHTUVxcmRyazdPb2QxNTlkNnRSaE9VQmh6enpMZUd1YUdkaUozOVM1MHNtaVI3RllVaEVnSUd3OExTR2o2M0RqYW9BNUt0RHNGLTA4QUptakxGb1FJWjJoTmtaaDNoaHFOSWVfdmVtRkxfNA?oc=5",
+    "articles": [
+      {
+        "title": "Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan hệ đối tác quốc phòng - India Weekly",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakZQVk1hekgtcmpILVRFdzJrbXhJTDJHbVZldno2LWlvUWhuRFp5eVBVWmRBM3pXUlBuMEgtaEt3dnBLWHFmdUNrakVKRVE5RmwtTjRhOW9uc1J3SXlyaW01V2JTamxJNnhNRGdubnV6ZU84TWxHTUVxcmRyazdPb2QxNTlkNnRSaE9VQmh6enpMZUd1YUdkaUozOVM1MHNtaVI3RllVaEVnSUd3OExTR2o2M0RqYW9BNUt0RHNGLTA4QUptakxGb1FJWjJoTmtaaDNoaHFOSWVfdmVtRkxfNA?oc=5",
+        "publisher": "India Weekly"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T14:19:31+00:00"
+  },
+  {
+    "id": "osint-2026122319-4",
+    "name": "Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Сводка АКИpress): Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Сводка АКИpress",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wd0lFbmNTak9ZQklHNnlfZ016aEYyRUlvUDAwSG9CZVgyd3JSZHhaTkVtZDJIZFUzYmtHZEFOcGxlR0ZYVVB1YW9ocFhJdW1peTI0UHg5XzExWnBfS0QwMW14THNyMXg4dVBDTHQxUG8?oc=5",
+    "articles": [
+      {
+        "title": "Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wd0lFbmNTak9ZQklHNnlfZ016aEYyRUlvUDAwSG9CZVgyd3JSZHhaTkVtZDJIZFUzYmtHZEFOcGxlR0ZYVVB1YW9ocFhJdW1peTI0UHg5XzExWnBfS0QwMW14THNyMXg4dVBDTHQxUG8?oc=5",
+        "publisher": "Сводка АКИpress"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T13:58:44+00:00"
+  },
+  {
+    "id": "osint-2026122319-5",
+    "name": "Liệu quân đội Mỹ có thực sự nghiêm túc trong các cuộc tập trận quy mô lớn nhằm vào Cuba hay không? Dấu hiệu leo thang áp",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (中华网): Liệu quân đội Mỹ có thực sự nghiêm túc trong các cuộc tập trận quy mô lớn nhằm vào Cuba hay không? Dấu hiệu leo thang áp lực quân sự - China.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "中华网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WnVGaU9Yak1vS0RWSzlfNGNROS1yWkpkUXlDYzE4N1dKUGROZHVxczZvMUNEb3NBNDQ3cEh4RGdqYUsxck1TMldGVElxczBQTTdVTXNBRE5WdHlXQWxtUlZJYkVaLU9VaGhMTWFJV00?oc=5",
+    "articles": [
+      {
+        "title": "Liệu quân đội Mỹ có thực sự nghiêm túc trong các cuộc tập trận quy mô lớn nhằm vào Cuba hay không? Dấu hiệu leo thang áp lực quân sự - China.com",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WnVGaU9Yak1vS0RWSzlfNGNROS1yWkpkUXlDYzE4N1dKUGROZHVxczZvMUNEb3NBNDQ3cEh4RGdqYUsxck1TMldGVElxczBQTTdVTXNBRE5WdHlXQWxtUlZJYkVaLU9VaGhMTWFJV00?oc=5",
+        "publisher": "中华网"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-23T11:05:22+00:00"
+  },
+  {
     "id": "osint-2026122313-4",
     "name": "Hải quân Israel và Mỹ tiến hành cuộc tập trận chung trên Biển Đỏ - STMEGI",
     "dates": "Ghi nhận: 23/12/2026",
@@ -388,6 +568,36 @@
     "updatedAt": "23/12/2026 05:54 UTC",
     "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
     "publishedAtIso": "2026-12-22T21:07:44+00:00"
+  },
+  {
+    "id": "osint-2026122319-7",
+    "name": "Dư luận Đài Loan rất quan tâm đến việc tàu sân bay Liêu Ninh hoàn thành khóa huấn luyện thực tế dài hạn trên biển xa",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Đài Loan",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (hkcna.hk): Dư luận Đài Loan rất quan tâm đến việc tàu sân bay Liêu Ninh hoàn thành khóa huấn luyện thực tế dài hạn trên biển xa",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "hkcna.hk",
+    "sourceUrl": "https://www.hkcna.hk/hk/content/s6b2a79fbe4b0a99eedc7152e.html",
+    "articles": [
+      {
+        "title": "Dư luận Đài Loan rất quan tâm đến việc tàu sân bay Liêu Ninh hoàn thành khóa huấn luyện thực tế dài hạn trên biển xa",
+        "url": "https://www.hkcna.hk/hk/content/s6b2a79fbe4b0a99eedc7152e.html",
+        "publisher": "hkcna.hk"
+      }
+    ],
+    "updatedAt": "23/12/2026 19:56 UTC",
+    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
+    "publishedAtIso": "2026-12-22T18:15:00+00:00"
   },
   {
     "id": "osint-2026122223-departmentofwarco",
@@ -1214,7 +1424,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 2,
+    "nationsCount": 1,
     "sourceTitle": "KBS 뉴스",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90WGw2V1A0YlJqWmdFeGxnWkl2QUtia3NpaTZwME5HRHNQemlzVklFc3JOVGV6UVNsOFVPZEhRQU1HYjJSUm1hN2p1NHJZM0YySDFWTGtDWnhYTlNWTm1fSGpNTUlJQQ?oc=5",
     "articles": [
@@ -1650,14 +1860,14 @@
   },
   {
     "id": "osint-2026122313-survivorserieswar",
-    "name": "Survivor Series: WarGames – WWE",
+    "name": "Survivor Series: WarGames – WWE (Giải đấu Survivor Series: WarGames – WWE)",
     "dates": "Ghi nhận: 21/12/2026",
     "status": "Đang diễn ra",
     "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
     "region": "Ấn Độ Dương - Thái Bình Dương",
     "domain": "Đa miền",
     "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (WWE): Survivor Series: WarGames – WWE",
+    "purpose": "Tin tức tự động dịch & cập nhật (WWE): Survivor Series: WarGames – WWE (Giải đấu Survivor Series: WarGames – WWE)",
     "drills": [
       "Hiệp đồng chỉ huy tham mưu liên quân",
       "Thực binh bắn đạn thật và bảo đảm hậu cần"
@@ -1669,7 +1879,7 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVC1DYlBuY3hGNXZwRDBUZjBmMFVqenJsakhCdjBsd3ppdE1sTFR1a1k2VkZzZFdFSHBUZ05Eak83b0FOME9GMk96UVV0RFpOemVrTHJhVEhzU3YzYzk4?oc=5",
     "articles": [
       {
-        "title": "Survivor Series: WarGames – WWE",
+        "title": "Survivor Series: WarGames – WWE (Giải đấu Survivor Series: WarGames – WWE)",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVC1DYlBuY3hGNXZwRDBUZjBmMFVqenJsakhCdjBsd3ppdE1sTFR1a1k2VkZzZFdFSHBUZ05Eak83b0FOME9GMk96UVV0RFpOemVrTHJhVEhzU3YzYzk4?oc=5",
         "publisher": "WWE"
       }
@@ -2187,215 +2397,5 @@
     "updatedAt": "21/12/2026 01:14 UTC",
     "collectedAtIso": "2026-12-21T01:14:03.929615+00:00",
     "publishedAtIso": "2026-12-20T23:55:00+00:00"
-  },
-  {
-    "id": "osint-2026122101-6",
-    "name": "Dự luật Ủy quyền Quốc phòng Hoa Kỳ không được thông qua trong năm nay… Lo ngại về khoảng trống trong việc kiểm soát việc",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (한국NGO신문): Dự luật Ủy quyền Quốc phòng Hoa Kỳ không được thông qua trong năm nay… Lo ngại về khoảng trống trong việc kiểm soát việc cắt giảm quân số của Lực lượng Hoa Kỳ tại Hàn Quốc - Báo NGO Hàn Quốc",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "한국NGO신문",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QT0tLVVhTMGRkdF9FQXZfWUxCczNQa0gwcm1ZM2VIMDZFU29RZVBiczB2WG9iZnVpNE9QQjFGREFzaC0tWU1TR3hnN0Q1YTRNYUJKOW9kTzBGUlhCRjllQTR5ZEhZM2xv?oc=5",
-    "articles": [
-      {
-        "title": "Dự luật Ủy quyền Quốc phòng Hoa Kỳ không được thông qua trong năm nay… Lo ngại về khoảng trống trong việc kiểm soát việc cắt giảm quân số của Lực lượng Hoa Kỳ tại Hàn Quốc - Báo NGO Hàn Quốc",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QT0tLVVhTMGRkdF9FQXZfWUxCczNQa0gwcm1ZM2VIMDZFU29RZVBiczB2WG9iZnVpNE9QQjFGREFzaC0tWU1TR3hnN0Q1YTRNYUJKOW9kTzBGUlhCRjllQTR5ZEhZM2xv?oc=5",
-        "publisher": "한국NGO신문"
-      }
-    ],
-    "updatedAt": "21/12/2026 01:14 UTC",
-    "collectedAtIso": "2026-12-21T01:14:03.929615+00:00",
-    "publishedAtIso": "2026-12-20T22:49:16+00:00"
-  },
-  {
-    "id": "osint-2026122101-3",
-    "name": "Ở Anh, người dân nhầm lẫn cuộc tập trận quân sự với cuộc xâm lược của quân đội Nga - Report.az",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Report.az): Ở Anh, người dân nhầm lẫn cuộc tập trận quân sự với cuộc xâm lược của quân đội Nga - Report.az",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Report.az",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2hsWWIwS2txdldWeXBoeU5WM29pNEtEYldGNXlTZXRjZDZKTnhfcHFTR21fbDlXUjBOWWtrOUctcDBhVEhBTlE4MUoyV2Etcy12emxmQkVGN1IwcS1pX0RURThPN2kwbWg4MF85WTJRUmZ4TGhJOXpOMDdqUHA2WEFnWm4wSE91dEVFa1R6Nnp3SUVBVlVKT21XY1E5eWM0SExjMW4yQ3phRmYzMzRB?oc=5",
-    "articles": [
-      {
-        "title": "Ở Anh, người dân nhầm lẫn cuộc tập trận quân sự với cuộc xâm lược của quân đội Nga - Report.az",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2hsWWIwS2txdldWeXBoeU5WM29pNEtEYldGNXlTZXRjZDZKTnhfcHFTR21fbDlXUjBOWWtrOUctcDBhVEhBTlE4MUoyV2Etcy12emxmQkVGN1IwcS1pX0RURThPN2kwbWg4MF85WTJRUmZ4TGhJOXpOMDdqUHA2WEFnWm4wSE91dEVFa1R6Nnp3SUVBVlVKT21XY1E5eWM0SExjMW4yQ3phRmYzMzRB?oc=5",
-        "publisher": "Report.az"
-      }
-    ],
-    "updatedAt": "21/12/2026 01:14 UTC",
-    "collectedAtIso": "2026-12-21T01:14:03.929615+00:00",
-    "publishedAtIso": "2026-12-20T22:24:53+00:00"
-  },
-  {
-    "id": "osint-2026122119-militarydrillcause",
-    "name": "Cuộc diễn tập quân sự gây ra tình trạng hoảng loạn trên diện rộng ở Israel - Yeni Safak English",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Israel",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Yeni Safak English): Cuộc diễn tập quân sự gây ra tình trạng hoảng loạn trên diện rộng ở Israel - Yeni Safak English",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Yeni Safak English",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1EzX2tfckR1Q3VtQmlJY3otblVBcmdQT0FWMGw4ZkhnREJUMkl0X2ZHTzBjYnBKZmlKUFRnUjN3dXNIYTRiaHBQdlBPUWJNekxGaHpIRnR1d2YtTGVQa3lHQ2d1a09tY1Fzcm9KNTV0ZXMzWWV0VFU3Rmg1d1dMZzFKX05aTXRMcm1ycXlMQQ?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc diễn tập quân sự gây ra tình trạng hoảng loạn trên diện rộng ở Israel - Yeni Safak English",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV1EzX2tfckR1Q3VtQmlJY3otblVBcmdQT0FWMGw4ZkhnREJUMkl0X2ZHTzBjYnBKZmlKUFRnUjN3dXNIYTRiaHBQdlBPUWJNekxGaHpIRnR1d2YtTGVQa3lHQ2d1a09tY1Fzcm9KNTV0ZXMzWWV0VFU3Rmg1d1dMZzFKX05aTXRMcm1ycXlMQQ?oc=5",
-        "publisher": "Yeni Safak English"
-      }
-    ],
-    "updatedAt": "21/12/2026 19:48 UTC",
-    "collectedAtIso": "2026-12-21T19:48:25.121320+00:00",
-    "publishedAtIso": "2026-12-20T22:19:01+00:00"
-  },
-  {
-    "id": "osint-2026122101-4",
-    "name": "Cư dân của một quận ở Anh đã nhầm lẫn cuộc tập trận quân sự có sự tham gia của \"quân đội Nga\" với một cuộc xâm lược - Bá",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Газета): Cư dân của một quận ở Anh đã nhầm lẫn cuộc tập trận quân sự có sự tham gia của \"quân đội Nga\" với một cuộc xâm lược - Báo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Газета",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhZVRtcXB1OHRLUVNSaF9HQkpFTXprakNlNGx0YjFqd2hNMVZ5M19ZempjMW16U0ZpN0ZUaklRN0FSazRXc3RWRTg2U2ZRV0poQVNraTVBNVNFeFIyUFhFUWEyUzF4SG1oUmVTRtIBckFVX3lxTFBLMDcxMWxld25TWmpiUWlkbGNOUkh4QWhGYlNibzA1ckJOd1FiYjcxMTFZeWQ3RHFBZmlJSUZGWTlFUzRlVFhlbHB6YllvVllBRFZvRURCb0U2bXR2NW9LYTY3dEtCZVF4aEhoWUE2d2Vjdw?oc=5",
-    "articles": [
-      {
-        "title": "Cư dân của một quận ở Anh đã nhầm lẫn cuộc tập trận quân sự có sự tham gia của \"quân đội Nga\" với một cuộc xâm lược - Báo",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhZVRtcXB1OHRLUVNSaF9HQkpFTXprakNlNGx0YjFqd2hNMVZ5M19ZempjMW16U0ZpN0ZUaklRN0FSazRXc3RWRTg2U2ZRV0poQVNraTVBNVNFeFIyUFhFUWEyUzF4SG1oUmVTRtIBckFVX3lxTFBLMDcxMWxld25TWmpiUWlkbGNOUkh4QWhGYlNibzA1ckJOd1FiYjcxMTFZeWQ3RHFBZmlJSUZGWTlFUzRlVFhlbHB6YllvVllBRFZvRURCb0U2bXR2NW9LYTY3dEtCZVF4aEhoWUE2d2Vjdw?oc=5",
-        "publisher": "Газета"
-      }
-    ],
-    "updatedAt": "21/12/2026 01:14 UTC",
-    "collectedAtIso": "2026-12-21T01:14:03.929615+00:00",
-    "publishedAtIso": "2026-12-20T22:11:21+00:00"
-  },
-  {
-    "id": "osint-2026122101-thebestwargamesto",
-    "name": "Những trò chơi chiến tranh hay nhất để mua trong chương trình Khuyến mãi mùa đông 2026 của Steam – Chiến lược và trò chơ",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Strategy and Wargaming): Những trò chơi chiến tranh hay nhất để mua trong chương trình Khuyến mãi mùa đông 2026 của Steam – Chiến lược và trò chơi chiến tranh",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Strategy and Wargaming",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm1JUzY1VVkxcTNfbWtqb0JVc1BLeEtURkFiVkFaclN1UENuNklZNXBlR2thSVBGQXlOU042MDdGMzBBRW9jZHVoWS0zUkdPOEVpejJMWm1veTZzUDZCNVdSN2RfeFNQYVJ2Zm43c2NEcmlidERzNldueFBDelh5R0lSbllVWGxjSEdOLW9MQkNWeTZBbmJ5TzRrUE50Zndy?oc=5",
-    "articles": [
-      {
-        "title": "Những trò chơi chiến tranh hay nhất để mua trong chương trình Khuyến mãi mùa đông 2026 của Steam – Chiến lược và trò chơi chiến tranh",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm1JUzY1VVkxcTNfbWtqb0JVc1BLeEtURkFiVkFaclN1UENuNklZNXBlR2thSVBGQXlOU042MDdGMzBBRW9jZHVoWS0zUkdPOEVpejJMWm1veTZzUDZCNVdSN2RfeFNQYVJ2Zm43c2NEcmlidERzNldueFBDelh5R0lSbllVWGxjSEdOLW9MQkNWeTZBbmJ5TzRrUE50Zndy?oc=5",
-        "publisher": "Strategy and Wargaming"
-      }
-    ],
-    "updatedAt": "21/12/2026 01:14 UTC",
-    "collectedAtIso": "2026-12-21T01:14:03.929615+00:00",
-    "publishedAtIso": "2026-12-20T22:03:39+00:00"
-  },
-  {
-    "id": "osint-2026122119-65",
-    "name": "Sau 65 năm, việc thông qua Đạo luật Ủy quyền Quốc phòng Hoa Kỳ trong năm nay thực tế đã thất bại… Khoảng trống trong việ",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (시사일보): Sau 65 năm, việc thông qua Đạo luật Ủy quyền Quốc phòng Hoa Kỳ trong năm nay thực tế đã thất bại… Khoảng trống trong việc kiểm soát việc cắt giảm quân số của Lực lượng Hoa Kỳ tại Hàn Quốc - Sisailbo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "시사일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoOGM4blNJUXJZdjdyUVJ2NlVLeWhhNmt1WmtvZDR4ZmdFcVUyb2xwSzJ1eDNqRTl6UjdmdndYRzBrZVktU3ZPY1gyN3Y?oc=5",
-    "articles": [
-      {
-        "title": "Sau 65 năm, việc thông qua Đạo luật Ủy quyền Quốc phòng Hoa Kỳ trong năm nay thực tế đã thất bại… Khoảng trống trong việc kiểm soát việc cắt giảm quân số của Lực lượng Hoa Kỳ tại Hàn Quốc - Sisailbo",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoOGM4blNJUXJZdjdyUVJ2NlVLeWhhNmt1WmtvZDR4ZmdFcVUyb2xwSzJ1eDNqRTl6UjdmdndYRzBrZVktU3ZPY1gyN3Y?oc=5",
-        "publisher": "시사일보"
-      }
-    ],
-    "updatedAt": "21/12/2026 19:48 UTC",
-    "collectedAtIso": "2026-12-21T19:48:25.121320+00:00",
-    "publishedAtIso": "2026-12-20T22:01:00+00:00"
-  },
-  {
-    "id": "osint-2026122021-0",
-    "name": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (RuMafia): Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "RuMafia",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMWpuYVlMb0NkVWhhTVN0UFR3Z1laaElVYVdQSGZudVZyYkpmUzU0VzhMN2xzTGVUQnA4T1AyVHhVdmhpY1VUYVhmTmRLN2dFaDUwQVkwbzRQOE5jemsyMGV5OXo1UFhqRGQzczk2ZlBTZUFMMFA2ZEdvUFR2RUVfU1BKMnVBNGVHb3RYY3N3NmFfa3VTWkRFX3VuLVhJcWxwNkQyQ3RkZ2FTbk1xX09lWTRsMEFGV3ExQnFBbDUtNGd2R3BnX3hNY05uQzZEcHM?oc=5",
-    "articles": [
-      {
-        "title": "Người dân Anh nhầm người tham gia tập trận là quân đội Nga và gọi quân cảnh - RuMafia",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMWpuYVlMb0NkVWhhTVN0UFR3Z1laaElVYVdQSGZudVZyYkpmUzU0VzhMN2xzTGVUQnA4T1AyVHhVdmhpY1VUYVhmTmRLN2dFaDUwQVkwbzRQOE5jemsyMGV5OXo1UFhqRGQzczk2ZlBTZUFMMFA2ZEdvUFR2RUVfU1BKMnVBNGVHb3RYY3N3NmFfa3VTWkRFX3VuLVhJcWxwNkQyQ3RkZ2FTbk1xX09lWTRsMEFGV3ExQnFBbDUtNGd2R3BnX3hNY05uQzZEcHM?oc=5",
-        "publisher": "RuMafia"
-      }
-    ],
-    "updatedAt": "20/12/2026 21:31 UTC",
-    "collectedAtIso": "2026-12-20T21:31:54.052033+00:00",
-    "publishedAtIso": "2026-12-20T20:29:32+00:00"
   }
 ]
