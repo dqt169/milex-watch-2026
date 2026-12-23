@@ -1,5 +1,95 @@
 [
   {
+    "id": "osint-2026122305-7",
+    "name": "Indonesia tuyển mộ lực lượng dự bị, thậm chí cả các tài xế Uber… Gây tranh cãi về việc quân sự hóa xã hội dân sự - MK Ec",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Indonesia",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (매일경제): Indonesia tuyển mộ lực lượng dự bị, thậm chí cả các tài xế Uber… Gây tranh cãi về việc quân sự hóa xã hội dân sự - MK Economy",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "매일경제",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NMFFkNFFKQzhnRUlFVjQ2dkhMNmZnZDllZDVOWGZwUjd3ZTJ1TkswQ29wdGozX3BNZlRteWRyVVFkZ1RaYnBxX2pFbTRZcGNPb2c?oc=5",
+    "articles": [
+      {
+        "title": "Indonesia tuyển mộ lực lượng dự bị, thậm chí cả các tài xế Uber… Gây tranh cãi về việc quân sự hóa xã hội dân sự - MK Economy",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NMFFkNFFKQzhnRUlFVjQ2dkhMNmZnZDllZDVOWGZwUjd3ZTJ1TkswQ29wdGozX3BNZlRteWRyVVFkZ1RaYnBxX2pFbTRZcGNPb2c?oc=5",
+        "publisher": "매일경제"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-23T02:06:47+00:00"
+  },
+  {
+    "id": "osint-2026122305-5",
+    "name": "Ngay dưới mí mắt của Trung Quốc… Mỹ triển khai hệ thống tên lửa Typhon ở Nhật Bản trong thời gian dài - Chosun Ilbo (bản",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Trung Quốc, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Ngay dưới mí mắt của Trung Quốc… Mỹ triển khai hệ thống tên lửa Typhon ở Nhật Bản trong thời gian dài - Chosun Ilbo (bản tiếng Việt)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+    "articles": [
+      {
+        "title": "Ngay dưới mí mắt của Trung Quốc… Mỹ triển khai hệ thống tên lửa Typhon ở Nhật Bản trong thời gian dài - Chosun Ilbo (bản tiếng Việt)",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGdYQU1FajRxTnlBcnVubXZ5RlQ2MVdkSXI2QVJYc1NteEo1Wml2YUlPUmhaaG9nRFlwcEt6RGc3T3hhcHF1N2doUTJuSms1bDhhdmE4cUlLeXZaWnNwOE9QN2staHNIQWNZT2NZeEczWnVuVDlwYzdRbFBCQW5hSjlMa2ZuOVJnRlF5T1A5aHFNRTVDTkJ0UHNCa2xsZEVv?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T22:55:09+00:00"
+  },
+  {
+    "id": "osint-2026122305-20261224",
+    "name": "Asagumo Sun'gen (ngày 24 tháng 12 năm 2026) - Asagumo Digital",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝雲デジタル): Asagumo Sun'gen (ngày 24 tháng 12 năm 2026) - Asagumo Digital",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "朝雲デジタル",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZi1QVFMxS0Q2T3BWbWpjUmZ2ZGRMOWNlN0xOYWJMNnZVc1VPX1JJUC1TdVhDWXp0djZGOHFhV0JoTU5VSjNPYmNtUF9peS1Lem51dHVfWFBnUQ?oc=5",
+    "articles": [
+      {
+        "title": "Asagumo Sun'gen (ngày 24 tháng 12 năm 2026) - Asagumo Digital",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZi1QVFMxS0Q2T3BWbWpjUmZ2ZGRMOWNlN0xOYWJMNnZVc1VPX1JJUC1TdVhDWXp0djZGOHFhV0JoTU5VSjNPYmNtUF9peS1Lem51dHVfWFBnUQ?oc=5",
+        "publisher": "朝雲デジタル"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T22:29:25+00:00"
+  },
+  {
     "id": "osint-2026122223-2",
     "name": "Mỹ tiến hành các cuộc tập trận quân sự ngoài khơi Cuba trong bối cảnh chuẩn bị cho một cuộc xâm lược tiềm tàng - TRT tiế",
     "dates": "Ghi nhận: 22/12/2026",
@@ -30,6 +120,36 @@
     "publishedAtIso": "2026-12-22T21:09:09+00:00"
   },
   {
+    "id": "osint-2026122305-howtowa",
+    "name": "++[ HÔM NAY] Cách xem WWE Survivor Series: WarGames 2026: Phát trực tiếp, giờ bắt đầu và lịch phát sóng truyền hình miễn",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Charleston Sun-Sentinel): ++[ HÔM NAY] Cách xem WWE Survivor Series: WarGames 2026: Phát trực tiếp, giờ bắt đầu và lịch phát sóng truyền hình miễn phí (ngày 28 tháng 11) - Charleston Sun-Sentinel",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Charleston Sun-Sentinel",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90cU1LVmFjcWFZSkFpWE5aaFN0ZE4tYVFiLWFzbWlKeDVwV0xBdDVWam5URi1EUVpib2xYQWZtdDlac3l2a3VTcHRrSTFFdkFhQU1KaDB3?oc=5",
+    "articles": [
+      {
+        "title": "++[ HÔM NAY] Cách xem WWE Survivor Series: WarGames 2026: Phát trực tiếp, giờ bắt đầu và lịch phát sóng truyền hình miễn phí (ngày 28 tháng 11) - Charleston Sun-Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90cU1LVmFjcWFZSkFpWE5aaFN0ZE4tYVFiLWFzbWlKeDVwV0xBdDVWam5URi1EUVpib2xYQWZtdDlac3l2a3VTcHRrSTFFdkFhQU1KaDB3?oc=5",
+        "publisher": "Charleston Sun-Sentinel"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T21:07:44+00:00"
+  },
+  {
     "id": "osint-2026122223-departmentofwarco",
     "name": "Bộ Chiến tranh hoàn thành cuộc diễn tập nhằm tăng cường khả năng sẵn sàng của Chính phủ Hoa Kỳ trong việc quy kết các vụ",
     "dates": "Ghi nhận: 22/12/2026",
@@ -58,6 +178,66 @@
     "updatedAt": "22/12/2026 23:00 UTC",
     "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
     "publishedAtIso": "2026-12-22T17:47:56+00:00"
+  },
+  {
+    "id": "osint-2026122305-uaemilitaryexercis",
+    "name": "Cuộc tập trận của UAE tái hiện vụ tấn công khủng bố nhằm vào đoàn xe chở các quan chức cấp cao, cho thấy cảnh giải cứu b",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (NDTV Profit): Cuộc tập trận của UAE tái hiện vụ tấn công khủng bố nhằm vào đoàn xe chở các quan chức cấp cao, cho thấy cảnh giải cứu bằng trực thăng đầy kịch tính - NDTV Profit",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "NDTV Profit",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaE9IUzVkLUtnSGt4VEwyaWh1WEVXQlFWRzhKVHRJVk1LbDJWcHExWDhTNUMzSnAwd3dEOHFsMXRXRExHSnZCTHktVlVuWlk3MmE3RzBVVGlQX1ZoYUJYcWhPT0dydmRrU21rcF9mZHJsMGlMMXlWQTJVU2tSWXdnc3hPbW9NLTJQUW5TNlB3Ym1DSUJSbnBZRURyUldReWFQZWZjLVBOVHMtUDh0MllqMGVmbmRoN3JMWXVtUnlMWWdhNlJoUkxwZjlRLVF5LUk?oc=5",
+    "articles": [
+      {
+        "title": "Cuộc tập trận của UAE tái hiện vụ tấn công khủng bố nhằm vào đoàn xe chở các quan chức cấp cao, cho thấy cảnh giải cứu bằng trực thăng đầy kịch tính - NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaE9IUzVkLUtnSGt4VEwyaWh1WEVXQlFWRzhKVHRJVk1LbDJWcHExWDhTNUMzSnAwd3dEOHFsMXRXRExHSnZCTHktVlVuWlk3MmE3RzBVVGlQX1ZoYUJYcWhPT0dydmRrU21rcF9mZHJsMGlMMXlWQTJVU2tSWXdnc3hPbW9NLTJQUW5TNlB3Ym1DSUJSbnBZRURyUldReWFQZWZjLVBOVHMtUDh0MllqMGVmbmRoN3JMWXVtUnlMWWdhNlJoUkxwZjlRLVF5LUk?oc=5",
+        "publisher": "NDTV Profit"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T17:42:01+00:00"
+  },
+  {
+    "id": "osint-2026122305-homeusdepartme",
+    "name": "Trang chủ | Bộ Chiến Tranh Hoa Kỳ - Bộ Chiến Tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Trang chủ | Bộ Chiến Tranh Hoa Kỳ - Bộ Chiến Tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE5LU1NaTW02aHlVWDBfUXZ3NXh1a3N6cmlfMXRqdHZDZmc0UHc0bHVCMVFwLUR4bjg?oc=5",
+    "articles": [
+      {
+        "title": "Trang chủ | Bộ Chiến Tranh Hoa Kỳ - Bộ Chiến Tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE5LU1NaTW02aHlVWDBfUXZ3NXh1a3N6cmlfMXRqdHZDZmc0UHc0bHVCMVFwLUR4bjg?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T17:04:53+00:00"
   },
   {
     "id": "osint-2026122217-2",
@@ -118,6 +298,36 @@
     "updatedAt": "22/12/2026 17:32 UTC",
     "collectedAtIso": "2026-12-22T17:32:00.799636+00:00",
     "publishedAtIso": "2026-12-22T16:03:47+00:00"
+  },
+  {
+    "id": "osint-2026122305-plaarmysz20tz",
+    "name": "Các trực thăng Z-20T, Z-10 của Quân Giải phóng Nhân dân Trung Quốc phối hợp trong cuộc diễn tập bắn đạn thật trên biển; ",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Trung Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (Global Times): Các trực thăng Z-20T, Z-10 của Quân Giải phóng Nhân dân Trung Quốc phối hợp trong cuộc diễn tập bắn đạn thật trên biển; chuyên gia nhấn mạnh sự kết hợp bổ trợ - Global Times",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Global Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xV3RINVlvTDBuSWwxczhQeHdOcThrMXl2WGM5M1U2WWlEYkRna19wMnZyS0xmUXl1UGp5OWFOU1FUNkRVY1padjdMd1pjbnVHMmRRdUlUcWRCb1Zock9RNThB?oc=5",
+    "articles": [
+      {
+        "title": "Các trực thăng Z-20T, Z-10 của Quân Giải phóng Nhân dân Trung Quốc phối hợp trong cuộc diễn tập bắn đạn thật trên biển; chuyên gia nhấn mạnh sự kết hợp bổ trợ - Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xV3RINVlvTDBuSWwxczhQeHdOcThrMXl2WGM5M1U2WWlEYkRna19wMnZyS0xmUXl1UGp5OWFOU1FUNkRVY1padjdMd1pjbnVHMmRRdUlUcWRCb1Zock9RNThB?oc=5",
+        "publisher": "Global Times"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T13:54:00+00:00"
   },
   {
     "id": "osint-2026122217-1",
@@ -268,6 +478,36 @@
     "updatedAt": "22/12/2026 08:50 UTC",
     "collectedAtIso": "2026-12-22T08:50:22.118855+00:00",
     "publishedAtIso": "2026-12-22T07:19:00+00:00"
+  },
+  {
+    "id": "osint-2026122305-4",
+    "name": "Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng ",
+    "dates": "Ghi nhận: 22/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (网易新闻客户端): Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng dụng tin tức NetEase",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "网易新闻客户端",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94SEt0Q1JLR29ocUJmNG1qbTUzeno3b0U0LVNYX21VQi1pV3E1TXdKNHVUV05MbUZhWHlNX1NBQ2FvdFI2bHAyaXUydTg0MzJTemEw?oc=5",
+    "articles": [
+      {
+        "title": "Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng dụng tin tức NetEase",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94SEt0Q1JLR29ocUJmNG1qbTUzeno3b0U0LVNYX21VQi1pV3E1TXdKNHVUV05MbUZhWHlNX1NBQ2FvdFI2bHAyaXUydTg0MzJTemEw?oc=5",
+        "publisher": "网易新闻客户端"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-22T06:42:03+00:00"
   },
   {
     "id": "osint-2026122217-cantrumppullustr",
@@ -1079,6 +1319,36 @@
     "publishedAtIso": "2026-12-21T08:47:01+00:00"
   },
   {
+    "id": "osint-2026122305-japanssupremecour",
+    "name": "Tòa án Tối cao Nhật Bản bác bỏ đơn kháng cáo của cựu tù nhân yêu cầu được hưởng quyền bầu cử - The Japan Times",
+    "dates": "Ghi nhận: 21/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Tòa án Tối cao Nhật Bản bác bỏ đơn kháng cáo của cựu tù nhân yêu cầu được hưởng quyền bầu cử - The Japan Times",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "The Japan Times",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3AyYXlyZGdScjY2MlVLVTZvdlp4Nm1RWmxRcENsS2VOdENrMFo1N2lOR3B3WVZKVHF0aV9maElzWVkzVkgyVWc2QVctRFFtdjNydzBseFRBYUlTNGt1dE9DNER4YnJxX2VrcG4tZEhDU3lZWXJza3cwYXhnUEFMaEhHcHJmM2d5ZWc4d1lZZ0phYWpOcGZhY0p5WGplMlNkUVNXM0Z5dw?oc=5",
+    "articles": [
+      {
+        "title": "Tòa án Tối cao Nhật Bản bác bỏ đơn kháng cáo của cựu tù nhân yêu cầu được hưởng quyền bầu cử - The Japan Times",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3AyYXlyZGdScjY2MlVLVTZvdlp4Nm1RWmxRcENsS2VOdENrMFo1N2lOR3B3WVZKVHF0aV9maElzWVkzVkgyVWc2QVctRFFtdjNydzBseFRBYUlTNGt1dE9DNER4YnJxX2VrcG4tZEhDU3lZWXJza3cwYXhnUEFMaEhHcHJmM2d5ZWc4d1lZZ0phYWpOcGZhY0p5WGplMlNkUVNXM0Z5dw?oc=5",
+        "publisher": "The Japan Times"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-21T08:41:00+00:00"
+  },
+  {
     "id": "osint-2026122223-xvquanggiaonhi",
     "name": "Xã Vũ Quang giao nhiệm vụ diễn tập khu vực phòng thủ năm 2026 - Cổng thông tin điện tử tỉnh Hà Tĩnh",
     "dates": "Ghi nhận: 21/12/2026",
@@ -1227,6 +1497,36 @@
     "updatedAt": "22/12/2026 08:50 UTC",
     "collectedAtIso": "2026-12-22T08:50:22.118855+00:00",
     "publishedAtIso": "2026-12-21T06:44:00+00:00"
+  },
+  {
+    "id": "osint-2026122305-3rdldconstitutio",
+    "name": "(Bản tin thứ 3) Tòa Hiến pháp tổ chức phiên họp toàn thể trong bối cảnh diễn ra phiên tòa luận tội bà Jo - Hãng thông tấ",
+    "dates": "Ghi nhận: 21/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Pháp",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Yonhap News Agency): (Bản tin thứ 3) Tòa Hiến pháp tổ chức phiên họp toàn thể trong bối cảnh diễn ra phiên tòa luận tội bà Jo - Hãng thông tấn Yonhap",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Yonhap News Agency",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yd2x5dkFiUVEtWGlucWZJYVlaNy1oU1hSeUZlXzdPMnRid2hVRmNiRi1qanRiUmRCNXRlenAwWUJMZ0ZuSDk2NlRWMllxMk5yWGJtV3NZNDRDUQ?oc=5",
+    "articles": [
+      {
+        "title": "(Bản tin thứ 3) Tòa Hiến pháp tổ chức phiên họp toàn thể trong bối cảnh diễn ra phiên tòa luận tội bà Jo - Hãng thông tấn Yonhap",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yd2x5dkFiUVEtWGlucWZJYVlaNy1oU1hSeUZlXzdPMnRid2hVRmNiRi1qanRiUmRCNXRlenAwWUJMZ0ZuSDk2NlRWMllxMk5yWGJtV3NZNDRDUQ?oc=5",
+        "publisher": "Yonhap News Agency"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-21T06:38:15+00:00"
   },
   {
     "id": "osint-2026122108-4",
@@ -1799,6 +2099,36 @@
     "publishedAtIso": "2026-12-20T20:22:45+00:00"
   },
   {
+    "id": "osint-2026122305-punjabcmswifegurp",
+    "name": "Vợ của Thủ hiến bang Punjab, bà Gurpreet Kaur Mann, đẩy mạnh chiến dịch vận động của AAP cho cuộc bầu cử Hội đồng thành ",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Vợ của Thủ hiến bang Punjab, bà Gurpreet Kaur Mann, đẩy mạnh chiến dịch vận động của AAP cho cuộc bầu cử Hội đồng thành phố Chandigarh - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0R0R0V2WkExNFpxdW9QbVU3OWFrQzNsdXlUVDlEUi01aFl3R25jS1Zsa0xwWEMtZFFBLVBsaGUtTE93cG5BUnc0eHRUQ3REZ3o0dFY2aEFOOGdYR2pjN3ZiVnlVN2JrQjNzS0NEZE5Samc5cDVGZk0tOXNROGp2Q3dlVHc0anpNeWgtYnBDVXdBekUyY2g4X09hMk1sRDR2bmxDQkJIOU41Tll0Yy1kUk9SVXhlX1h0X0FFR3RRM0l5UVnSAccBQVVfeXFMTWUxTUVZSkJkT3ZlVFZUNmN4c1Qxa2lhc2NpYWxJT2JXUVVZV0I1SGpUZW45RV9FdkYyUTNIb3VwMENZdk1MUEhRTXhKWnRrbnV2RlNHR3dEeFVpN19TQVYtWDdRaFVXekFKMkduTk1VTlpEZUNyTkpJTW5NOTFQbm5pRVhXOFdQV0lKbXZXS2dMRFhTSERpNV9udlRObjk3TW9MSmJMbEdtZEg5V3BNbDlENGdNOWtPR1FqcWRuZ3R1UDJFNTlDQQ?oc=5",
+    "articles": [
+      {
+        "title": "Vợ của Thủ hiến bang Punjab, bà Gurpreet Kaur Mann, đẩy mạnh chiến dịch vận động của AAP cho cuộc bầu cử Hội đồng thành phố Chandigarh - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0R0R0V2WkExNFpxdW9QbVU3OWFrQzNsdXlUVDlEUi01aFl3R25jS1Zsa0xwWEMtZFFBLVBsaGUtTE93cG5BUnc0eHRUQ3REZ3o0dFY2aEFOOGdYR2pjN3ZiVnlVN2JrQjNzS0NEZE5Samc5cDVGZk0tOXNROGp2Q3dlVHc0anpNeWgtYnBDVXdBekUyY2g4X09hMk1sRDR2bmxDQkJIOU41Tll0Yy1kUk9SVXhlX1h0X0FFR3RRM0l5UVnSAccBQVVfeXFMTWUxTUVZSkJkT3ZlVFZUNmN4c1Qxa2lhc2NpYWxJT2JXUVVZV0I1SGpUZW45RV9FdkYyUTNIb3VwMENZdk1MUEhRTXhKWnRrbnV2RlNHR3dEeFVpN19TQVYtWDdRaFVXekFKMkduTk1VTlpEZUNyTkpJTW5NOTFQbm5pRVhXOFdQV0lKbXZXS2dMRFhTSERpNV9udlRObjk3TW9MSmJMbEdtZEg5V3BNbDlENGdNOWtPR1FqcWRuZ3R1UDJFNTlDQQ?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-20T20:11:24+00:00"
+  },
+  {
     "id": "osint-2026122101-5",
     "name": "“Cuộc tập trận chung” Lực lượng Phòng vệ Nhật Bản và Quân đội Úc cũng sử dụng cảng cá Nishizaki không thuộc phạm vi cung",
     "dates": "Ghi nhận: 20/12/2026",
@@ -1979,6 +2309,36 @@
     "publishedAtIso": "2026-12-20T14:39:59+00:00"
   },
   {
+    "id": "osint-2026122305-thebloodlinegana",
+    "name": "The Bloodline thắng, nhưng 946 tấn công dã man: Những điểm nổi bật của Survivor Series: WarGames 2026 - WWE",
+    "dates": "Ghi nhận: 20/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (WWE): The Bloodline thắng, nhưng 946 tấn công dã man: Những điểm nổi bật của Survivor Series: WarGames 2026 - WWE",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "WWE",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnBLdG81RVlCVmNOalE3UTlsMUpFVmJIRUhmSVAteGs4QUlYRTk3TmNyYklrZm1tY2xkUXFUQnV0Skg3dGx2S3VVT2lRS1pVMWJ5OVhQNURTT2xIZTVSa2YxaXBXYW95Nkcxa2hiNzlZRVZ6Zm9FcEpYUC1jaVNlcFU5VFlXZF9TWkNaRjM0bUlyOV8yQzdvWnFQYmdobV9kdGNYeVdGdWIxLWxTbUI0YU9xNA?oc=5",
+    "articles": [
+      {
+        "title": "The Bloodline thắng, nhưng 946 tấn công dã man: Những điểm nổi bật của Survivor Series: WarGames 2026 - WWE",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnBLdG81RVlCVmNOalE3UTlsMUpFVmJIRUhmSVAteGs4QUlYRTk3TmNyYklrZm1tY2xkUXFUQnV0Skg3dGx2S3VVT2lRS1pVMWJ5OVhQNURTT2xIZTVSa2YxaXBXYW95Nkcxa2hiNzlZRVZ6Zm9FcEpYUC1jaVNlcFU5VFlXZF9TWkNaRjM0bUlyOV8yQzdvWnFQYmdobV9kdGNYeVdGdWIxLWxTbUI0YU9xNA?oc=5",
+        "publisher": "WWE"
+      }
+    ],
+    "updatedAt": "23/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
+    "publishedAtIso": "2026-12-20T12:59:09+00:00"
+  },
+  {
     "id": "osint-2026122012-uaepresidentattend",
     "name": "Tổng thống UAE tham dự cuộc tập trận quân sự Union Fortress 11 - trong ảnh - www.thenationalnews.com",
     "dates": "Ghi nhận: 20/12/2026",
@@ -2037,125 +2397,5 @@
     "updatedAt": "20/12/2026 17:16 UTC",
     "collectedAtIso": "2026-12-20T17:16:46.877993+00:00",
     "publishedAtIso": "2026-12-20T09:04:51+00:00"
-  },
-  {
-    "id": "osint-2026122119-f22026",
-    "name": "Rafale của Pháp + F2 của Nhật Bản! Cuộc tập trận chung của Không quân Pháp và Nhật Bản năm 2026! - Tencent News",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản, Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Phòng không",
-    "domainLabel": "Phòng không & Chống UAV",
-    "purpose": "Tin tức tự động dịch & cập nhật (腾讯新闻): Rafale của Pháp + F2 của Nhật Bản! Cuộc tập trận chung của Không quân Pháp và Nhật Bản năm 2026! - Tencent News",
-    "drills": [
-      "Phòng không - phòng thủ tên lửa tích hợp (IAMD)",
-      "Phát hiện và chế áp UAV (Counter-UAS)"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "腾讯新闻",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRb3dmV3ZHRHpSRUt4dXhYNWFNOHg1dlpETmlVcWl0N2wwZWlzMndOZXRra1FsVng1WXR2Tjg5NnhWYjBRYlRrYlVvSEtNSTFmTERTSGJB?oc=5",
-    "articles": [
-      {
-        "title": "Rafale của Pháp + F2 của Nhật Bản! Cuộc tập trận chung của Không quân Pháp và Nhật Bản năm 2026! - Tencent News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRb3dmV3ZHRHpSRUt4dXhYNWFNOHg1dlpETmlVcWl0N2wwZWlzMndOZXRra1FsVng1WXR2Tjg5NnhWYjBRYlRrYlVvSEtNSTFmTERTSGJB?oc=5",
-        "publisher": "腾讯新闻"
-      }
-    ],
-    "updatedAt": "21/12/2026 19:48 UTC",
-    "collectedAtIso": "2026-12-21T19:48:25.121320+00:00",
-    "publishedAtIso": "2026-12-20T08:52:30+00:00"
-  },
-  {
-    "id": "osint-2026122012-finlandturnstoisr",
-    "name": "Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nga, Phần Lan, Israel",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Jerusalem Post): Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 3,
-    "sourceTitle": "The Jerusalem Post",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5",
-    "articles": [
-      {
-        "title": "Phần Lan sử dụng pháo binh của Israel để ngăn chặn Nga bất chấp phản ứng dữ dội về chính trị - The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fS01uUDFuVldaZEw0cWZ0ZTRvc2lSWHEtVERDcVJBdnFFUFV1eEtGTXJyeWh5WGZEcmhMODR6ZVg0aXhudTRjeHo2cFZsLXpIOHE4M2ZQRnVaZDJ4TVQyeUQ2Zw?oc=5",
-        "publisher": "The Jerusalem Post"
-      }
-    ],
-    "updatedAt": "20/12/2026 12:05 UTC",
-    "collectedAtIso": "2026-12-20T12:05:16.188814+00:00",
-    "publishedAtIso": "2026-12-20T08:19:26+00:00"
-  },
-  {
-    "id": "osint-2026122012-chinaprotestsjapan",
-    "name": "Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
-    "dates": "Ghi nhận: 20/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1WRWlKeHBTN0tIaHh2eHB0OTgtV1k3bHI3T3hnc3BNRnMzOTZQOFdUSmlKT0pEQlpueEF3Z05GQmw3NE5ram1GcGE4UUNkUVdULWZhVWxYWV96Nmk2eUlkb1FHYlE2RmZXMzRnVWQzVks4NG5IdlRJWGVCTTBJaFluVnFDMDBlZTg3N2p0RkhXN3pMRXBuNWVOMS1PaHo2ZV9YZTZ0ZEE?oc=5",
-    "articles": [
-      {
-        "title": "Trung Quốc phản đối tài liệu an ninh mới của Nhật Bản - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1WRWlKeHBTN0tIaHh2eHB0OTgtV1k3bHI3T3hnc3BNRnMzOTZQOFdUSmlKT0pEQlpueEF3Z05GQmw3NE5ram1GcGE4UUNkUVdULWZhVWxYWV96Nmk2eUlkb1FHYlE2RmZXMzRnVWQzVks4NG5IdlRJWGVCTTBJaFluVnFDMDBlZTg3N2p0RkhXN3pMRXBuNWVOMS1PaHo2ZV9YZTZ0ZEE?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "20/12/2026 12:05 UTC",
-    "collectedAtIso": "2026-12-20T12:05:16.188814+00:00",
-    "publishedAtIso": "2026-12-20T01:04:00+00:00"
-  },
-  {
-    "id": "osint-2026122223-2027",
-    "name": "\"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện c",
-    "dates": "Ghi nhận: 19/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (沖縄タイムス社): \"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện chung với Lực lượng Phòng vệ Nhật Bản Có cả những tiếng nói phản đối rằng \"Lời hứa đã bị phá vỡ\" | Dưới cái bóng của \"Quốc phòng\" - Okinawa Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "沖縄タイムス社",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
-    "articles": [
-      {
-        "title": "\"Năm 2027\" mà quân đội Mỹ đặc biệt quan tâm Đang háo hức triển khai đến các đảo phía trước Mở rộng các cuộc huấn luyện chung với Lực lượng Phòng vệ Nhật Bản Có cả những tiếng nói phản đối rằng \"Lời hứa đã bị phá vỡ\" | Dưới cái bóng của \"Quốc phòng\" - Okinawa Times",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
-        "publisher": "沖縄タイムス社"
-      }
-    ],
-    "updatedAt": "22/12/2026 23:00 UTC",
-    "collectedAtIso": "2026-12-22T23:00:34.837882+00:00",
-    "publishedAtIso": "2026-12-19T23:35:00+00:00"
   }
 ]
