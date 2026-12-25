@@ -1,5 +1,95 @@
 [
   {
+    "id": "osint-2026122505-0",
+    "name": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Trung Quốc, Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 3,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2Y5SW9SbW40QlJFeGxud1NvRTROMl9FVzJYdmZMNDJmU3FnY2xVME9BQlVMVjNtSXBGeFBfRkRQZjJXeGI1ODZ6clBlLVEzb0lqOV9yVWVERXgzdGI3ZkdsVV9ZSkdYWDRGNXN5X3FQWnhHbkk2TUF4SkRJTFJVcUlpdTBxRnFscWZjVzlSR2dMQQ?oc=5",
+    "articles": [
+      {
+        "title": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2Y5SW9SbW40QlJFeGxud1NvRTROMl9FVzJYdmZMNDJmU3FnY2xVME9BQlVMVjNtSXBGeFBfRkRQZjJXeGI1ODZ6clBlLVEzb0lqOV9yVWVERXgzdGI3ZkdsVV9ZSkdYWDRGNXN5X3FQWnhHbkk2TUF4SkRJTFJVcUlpdTBxRnFscWZjVzlSR2dMQQ?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "25/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-25T05:54:31.124791+00:00",
+    "publishedAtIso": "2026-12-25T04:41:35+00:00"
+  },
+  {
+    "id": "osint-2026122505-2",
+    "name": "Mỹ tiếp tục loại đồng minh Canada khỏi huấn luyện quân sự - Yonhap News TV",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Canada",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (연합뉴스TV): Mỹ tiếp tục loại đồng minh Canada khỏi huấn luyện quân sự - Yonhap News TV",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "연합뉴스TV",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vdGZLM1MyVWRfMzlRdmJaU0dQLUZBYzJ5U19EaHBDZ25DRmZsOWc5YzFYOHltNlh0Z0JZSU1XN3NZWnlxUy03TXh2Tm90NzZmM1RKLTFvelJtZmcxV0JQNThrSUpTVkk?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ tiếp tục loại đồng minh Canada khỏi huấn luyện quân sự - Yonhap News TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vdGZLM1MyVWRfMzlRdmJaU0dQLUZBYzJ5U19EaHBDZ25DRmZsOWc5YzFYOHltNlh0Z0JZSU1XN3NZWnlxUy03TXh2Tm90NzZmM1RKLTFvelJtZmcxV0JQNThrSUpTVkk?oc=5",
+        "publisher": "연합뉴스TV"
+      }
+    ],
+    "updatedAt": "25/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-25T05:54:31.124791+00:00",
+    "publishedAtIso": "2026-12-25T01:34:00+00:00"
+  },
+  {
+    "id": "osint-2026122505-1",
+    "name": "Từ mở rộng đến đi sâu: Chuyển đổi hình thức hợp tác cùng chí hướng được thể hiện trong ba văn kiện chiến lược - Viện Kin",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (地経学研究所): Từ mở rộng đến đi sâu: Chuyển đổi hình thức hợp tác cùng chí hướng được thể hiện trong ba văn kiện chiến lược - Viện Kinh tế địa cầu",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "地経学研究所",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxM005dDVXcUZEcVBBVGRtV1hoQjQxZ1gtRjliM1pMTFpVR0VSeUltT1h3TEd4Z3hWRDluNkRWV1VMczQ2ZHdERTd3TWZZc0Zvb1VlNGp6aTZSNUZNbzk0OGpnUmEzeEk?oc=5",
+    "articles": [
+      {
+        "title": "Từ mở rộng đến đi sâu: Chuyển đổi hình thức hợp tác cùng chí hướng được thể hiện trong ba văn kiện chiến lược - Viện Kinh tế địa cầu",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxM005dDVXcUZEcVBBVGRtV1hoQjQxZ1gtRjliM1pMTFpVR0VSeUltT1h3TEd4Z3hWRDluNkRWV1VMczQ2ZHdERTd3TWZZc0Zvb1VlNGp6aTZSNUZNbzk0OGpnUmEzeEk?oc=5",
+        "publisher": "地経学研究所"
+      }
+    ],
+    "updatedAt": "25/12/2026 05:54 UTC",
+    "collectedAtIso": "2026-12-25T05:54:31.124791+00:00",
+    "publishedAtIso": "2026-12-25T01:23:17+00:00"
+  },
+  {
     "id": "osint-2026122500-7",
     "name": "Chính quyền Trump liên tiếp loại trừ đồng minh Canada khỏi các cuộc tập trận quân sự - YTN",
     "dates": "Ghi nhận: 24/12/2026",
@@ -2308,95 +2398,5 @@
     "updatedAt": "22/12/2026 17:32 UTC",
     "collectedAtIso": "2026-12-22T17:32:00.799636+00:00",
     "publishedAtIso": "2026-12-22T09:12:00+00:00"
-  },
-  {
-    "id": "osint-2026122313-morejapanesestuden",
-    "name": "Ngày càng có nhiều học sinh Nhật Bản không tập thể dục ngoài giờ học - The Japan Times",
-    "dates": "Ghi nhận: 22/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Nhật Bản",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Japan Times): Ngày càng có nhiều học sinh Nhật Bản không tập thể dục ngoài giờ học - The Japan Times",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Japan Times",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZlRHMXhVbGJJdmxveFBsbjJfNHlaRGhscUpBZ2JnZE1jd293WDVXQUhzVnN6bHAyX3RZSzlnbjg3QVc5enUtOGZKWmstWlRvYkVRTjRfQlY0MWJOTFVxbEphRHNZanF3TzJ6QVJxblJnNmtaZHc0T0dubjRPazM5MGFUb0lBTjA4VmFEWm1PbnJFejNmNTc1dmxRTkhwNjJ3U2c?oc=5",
-    "articles": [
-      {
-        "title": "Ngày càng có nhiều học sinh Nhật Bản không tập thể dục ngoài giờ học - The Japan Times",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZlRHMXhVbGJJdmxveFBsbjJfNHlaRGhscUpBZ2JnZE1jd293WDVXQUhzVnN6bHAyX3RZSzlnbjg3QVc5enUtOGZKWmstWlRvYkVRTjRfQlY0MWJOTFVxbEphRHNZanF3TzJ6QVJxblJnNmtaZHc0T0dubjRPazM5MGFUb0lBTjA4VmFEWm1PbnJFejNmNTc1dmxRTkhwNjJ3U2c?oc=5",
-        "publisher": "The Japan Times"
-      }
-    ],
-    "updatedAt": "23/12/2026 13:40 UTC",
-    "collectedAtIso": "2026-12-23T13:40:03.384738+00:00",
-    "publishedAtIso": "2026-12-22T08:44:00+00:00"
-  },
-  {
-    "id": "osint-2026122208-6",
-    "name": "Mỹ tập trận gần Cuba - Interfax",
-    "dates": "Ghi nhận: 22/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Интерфакс): Mỹ tập trận gần Cuba - Interfax",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Интерфакс",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iS19PSjNKNVBDcXpOQk8xTHBSd1drUEpZYnZmNlp1eFNRdmpnZDFpSzFBaXI2bHlvVHBidHNmSHMzTllzdkZoczFMdlgyd9IBS0FVX3lxTE5ScUFyXzZnRWVRSlNuOTF3RF9RLXRlU25TNTN2WTROaDdOMTZnd1B1QVM3d1dHOTVoTm02RWFhaDV6aDJzbFNnU3FZOA?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ tập trận gần Cuba - Interfax",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iS19PSjNKNVBDcXpOQk8xTHBSd1drUEpZYnZmNlp1eFNRdmpnZDFpSzFBaXI2bHlvVHBidHNmSHMzTllzdkZoczFMdlgyd9IBS0FVX3lxTE5ScUFyXzZnRWVRSlNuOTF3RF9RLXRlU25TNTN2WTROaDdOMTZnd1B1QVM3d1dHOTVoTm02RWFhaDV6aDJzbFNnU3FZOA?oc=5",
-        "publisher": "Интерфакс"
-      }
-    ],
-    "updatedAt": "22/12/2026 08:50 UTC",
-    "collectedAtIso": "2026-12-22T08:50:22.118855+00:00",
-    "publishedAtIso": "2026-12-22T07:19:00+00:00"
-  },
-  {
-    "id": "osint-2026122305-4",
-    "name": "Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng ",
-    "dates": "Ghi nhận: 22/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (网易新闻客户端): Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng dụng tin tức NetEase",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "网易新闻客户端",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94SEt0Q1JLR29ocUJmNG1qbTUzeno3b0U0LVNYX21VQi1pV3E1TXdKNHVUV05MbUZhWHlNX1NBQ2FvdFI2bHAyaXUydTg0MzJTemEw?oc=5",
-    "articles": [
-      {
-        "title": "Những khoảnh khắc sai lầm trong các cuộc tập trận quân sự khi việc huấn luyện quân sự không diễn ra theo kế hoạch - Ứng dụng tin tức NetEase",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94SEt0Q1JLR29ocUJmNG1qbTUzeno3b0U0LVNYX21VQi1pV3E1TXdKNHVUV05MbUZhWHlNX1NBQ2FvdFI2bHAyaXUydTg0MzJTemEw?oc=5",
-        "publisher": "网易新闻客户端"
-      }
-    ],
-    "updatedAt": "23/12/2026 05:54 UTC",
-    "collectedAtIso": "2026-12-23T05:54:42.280721+00:00",
-    "publishedAtIso": "2026-12-22T06:42:03+00:00"
   }
 ]
