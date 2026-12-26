@@ -1,5 +1,95 @@
 [
   {
+    "id": "osint-2026122623-200",
+    "name": "Số cuộc tập trận chung Hàn - Mỹ, vốn diễn ra 200 lần mỗi năm, đã \"giảm mạnh\" xuống còn 130 lần vào năm ngoái và khoảng 1",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (시사일보): Số cuộc tập trận chung Hàn - Mỹ, vốn diễn ra 200 lần mỗi năm, đã \"giảm mạnh\" xuống còn 130 lần vào năm ngoái và khoảng 150 lần trong năm nay - Sisailbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "시사일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOejBNc1dCWDkwQzQ0RG1ib05KckRoeE9XY2FHaWp2QXA4dUl3Q2J3YUpFQmxpcUpmQW9ybXE4WUdURDJwdGZDVDk4MU0?oc=5",
+    "articles": [
+      {
+        "title": "Số cuộc tập trận chung Hàn - Mỹ, vốn diễn ra 200 lần mỗi năm, đã \"giảm mạnh\" xuống còn 130 lần vào năm ngoái và khoảng 150 lần trong năm nay - Sisailbo",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOejBNc1dCWDkwQzQ0RG1ib05KckRoeE9XY2FHaWp2QXA4dUl3Q2J3YUpFQmxpcUpmQW9ybXE4WUdURDJwdGZDVDk4MU0?oc=5",
+        "publisher": "시사일보"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-26T22:52:00+00:00"
+  },
+  {
+    "id": "osint-2026122623-2200",
+    "name": "Số cuộc tập trận chung Hàn - Mỹ giảm xuống dưới 200 cuộc trong 2 năm liên tiếp… Năm nay chỉ còn khoảng 150 cuộc - Báo Go",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (공감신문): Số cuộc tập trận chung Hàn - Mỹ giảm xuống dưới 200 cuộc trong 2 năm liên tiếp… Năm nay chỉ còn khoảng 150 cuộc - Báo Gonggam",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "공감신문",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16QWxCY3BSMmxvYWhpRV9iZkQtMU5QYjRuLVJNWUtUY1dZWFhONmhRMEVqbHBvVUZVUlFsNzZGUHpla2FTUzZ0TEJvWjZ1Z0VhOTRySnVlZ3ZXZjRQMW0yTkxwQmtpcnBP?oc=5",
+    "articles": [
+      {
+        "title": "Số cuộc tập trận chung Hàn - Mỹ giảm xuống dưới 200 cuộc trong 2 năm liên tiếp… Năm nay chỉ còn khoảng 150 cuộc - Báo Gonggam",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16QWxCY3BSMmxvYWhpRV9iZkQtMU5QYjRuLVJNWUtUY1dZWFhONmhRMEVqbHBvVUZVUlFsNzZGUHpla2FTUzZ0TEJvWjZ1Z0VhOTRySnVlZ3ZXZjRQMW0yTkxwQmtpcnBP?oc=5",
+        "publisher": "공감신문"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-26T22:32:19+00:00"
+  },
+  {
+    "id": "osint-2026122623-200",
+    "name": "Các cuộc tập trận chung cấp tiểu đoàn trở lên giữa Hàn Quốc và Mỹ diễn ra dưới 200 lần trong hai năm liên tiếp - Yonhap",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Hàn Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (韩联社): Các cuộc tập trận chung cấp tiểu đoàn trở lên giữa Hàn Quốc và Mỹ diễn ra dưới 200 lần trong hai năm liên tiếp - Yonhap",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "韩联社",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XeTROSzZLNWs5UDV1SGdRbXFhSE9pWUk3ekJlcFU3TWRpYmlTdmNMMlZrMkQwcDJwQkp0S1NILTMxYzVlTDFuN1ZITU1QdWdKLVA3WFdISTZfM19L?oc=5",
+    "articles": [
+      {
+        "title": "Các cuộc tập trận chung cấp tiểu đoàn trở lên giữa Hàn Quốc và Mỹ diễn ra dưới 200 lần trong hai năm liên tiếp - Yonhap",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XeTROSzZLNWs5UDV1SGdRbXFhSE9pWUk3ekJlcFU3TWRpYmlTdmNMMlZrMkQwcDJwQkp0S1NILTMxYzVlTDFuN1ZITU1QdWdKLVA3WFdISTZfM19L?oc=5",
+        "publisher": "韩联社"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-26T22:01:01+00:00"
+  },
+  {
     "id": "osint-2026122618-mloingminhca",
     "name": "Mỹ loại đồng minh Canada khỏi 2 cuộc tập trận quân sự - Vietnam.vn",
     "dates": "Ghi nhận: 26/12/2026",
@@ -15,7 +105,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 2,
+    "nationsCount": 3,
     "sourceTitle": "Vietnam.vn",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2J3N01RUEVjV0tpNkhsT3VBdHUwYmpKMkRselpOZ0ZLVEdkY2E1b05ERHlUY0tiSzl4UEZQZmdxTEhBLUpXWjR2NXR3Qm50b2pPRGZSMl9mdGJ4cTZLRUlpX29NeTZIbWlZSkdtdUZxMVg3SFNkeEVZQl83MmFWNGxn?oc=5",
     "articles": [
@@ -298,6 +388,36 @@
     "updatedAt": "26/12/2026 12:55 UTC",
     "collectedAtIso": "2026-12-26T12:55:34.955427+00:00",
     "publishedAtIso": "2026-12-26T05:36:00+00:00"
+  },
+  {
+    "id": "osint-2026122623-resultofwwemens",
+    "name": "Kết quả trận đấu WWE WarGames nam tại WWE Survivor Series 2026 - NewsBreak: Tin tức & Thông báo địa phương",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (NewsBreak: Local News & Alerts): Kết quả trận đấu WWE WarGames nam tại WWE Survivor Series 2026 - NewsBreak: Tin tức & Thông báo địa phương",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "NewsBreak: Local News & Alerts",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHJUX0ItLWpkR3JkZHBnTlhMNXlVOUZRLVBIMV96dUNtMFozUDVCcGpGWEpUdDBGMnlKb2JXeDQ1NnFPMlFTenJ5X3VTWERRMTVCX2ctS1RYM2tFOVFBSDFoVkhpYTVFMlZsaThBMlNjeHNNNzRpbVFJcmVXUDVfS2tkaHNpVUhmVkU1SU5EZm9kWkxybHVHcmE0bUhka2RxYldRclJPUFFudlBCSU9mLW1CT1lhbGNsRlNXcjlEaw?oc=5",
+    "articles": [
+      {
+        "title": "Kết quả trận đấu WWE WarGames nam tại WWE Survivor Series 2026 - NewsBreak: Tin tức & Thông báo địa phương",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHJUX0ItLWpkR3JkZHBnTlhMNXlVOUZRLVBIMV96dUNtMFozUDVCcGpGWEpUdDBGMnlKb2JXeDQ1NnFPMlFTenJ5X3VTWERRMTVCX2ctS1RYM2tFOVFBSDFoVkhpYTVFMlZsaThBMlNjeHNNNzRpbVFJcmVXUDVfS2tkaHNpVUhmVkU1SU5EZm9kWkxybHVHcmE0bUhka2RxYldRclJPUFFudlBCSU9mLW1CT1lhbGNsRlNXcjlEaw?oc=5",
+        "publisher": "NewsBreak: Local News & Alerts"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-26T00:17:52+00:00"
   },
   {
     "id": "osint-2026122605-0",
@@ -869,6 +989,36 @@
     "publishedAtIso": "2026-12-25T03:48:01+00:00"
   },
   {
+    "id": "osint-2026122623-ladakhlgordersfi",
+    "name": "Trung tướng Ladakh ra lệnh tổ chức các cuộc họp đầu tiên của năm Hội đồng Đồi vào ngày 28 tháng 12, các Chánh án Quận sẽ",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Trung tướng Ladakh ra lệnh tổ chức các cuộc họp đầu tiên của năm Hội đồng Đồi vào ngày 28 tháng 12, các Chánh án Quận sẽ tiến hành lễ tuyên thệ - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQUJnZThSZDZidUlIanQyZXU0Sl90cjFUcjZqOUJsUWtzM0dVc2tnR2JFbkszdzQtOE9JZ3dCXzJOSlNYcGRuUEhIWjFwN2pNblFWbzY4WnZhaG9xMk5ZMkRGd0RscjVtblhFa2VoSFFxdVprRnhNYWdwQ3BBb0xQOWowN0o5OHFqeVcxaThialRYOE1pc1lQTXVSWC1WWnUxem5oSnpvcUJrUU05elhVNF9uY2NFanhWYThwNWlQa3FWRjc0Sk5QVVF1Q2tnNlBBU3NLQVlwdFVqbFVLNnRUNWI2N3FUNUNNbkdBRFpBTFh3d9IB9gFBVV95cUxQdWRDeGs5SE8xWURaa3haZTdWTUgzdUdhMG9xZGJaQ0pJS09wTS1vRnV2WUVLVTAzS0lQV1hwQlZoQTh0T3F6QzVIVUx2ZVJmN0dyakZLR3hOZzNUM0lDbVk0a3Q0R242ekxEc20zNGhyVktHWlJ3OWNadmxkSFJzd0FWVWxNeENnN0VyUXZIdjlhc0p0YUdMZXdqOTdEejNCT01lb2d4RWpGTlNLWHFSLVM5aUdGYVJkTnNrTFd6T1BVXzJKaGx4aDFKbGZxLXRhejBDVFJfSThwZ0tPMnc3RVlCRW96X3JFVC1ldFAtSUhPSW1JQWc?oc=5",
+    "articles": [
+      {
+        "title": "Trung tướng Ladakh ra lệnh tổ chức các cuộc họp đầu tiên của năm Hội đồng Đồi vào ngày 28 tháng 12, các Chánh án Quận sẽ tiến hành lễ tuyên thệ - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQUJnZThSZDZidUlIanQyZXU0Sl90cjFUcjZqOUJsUWtzM0dVc2tnR2JFbkszdzQtOE9JZ3dCXzJOSlNYcGRuUEhIWjFwN2pNblFWbzY4WnZhaG9xMk5ZMkRGd0RscjVtblhFa2VoSFFxdVprRnhNYWdwQ3BBb0xQOWowN0o5OHFqeVcxaThialRYOE1pc1lQTXVSWC1WWnUxem5oSnpvcUJrUU05elhVNF9uY2NFanhWYThwNWlQa3FWRjc0Sk5QVVF1Q2tnNlBBU3NLQVlwdFVqbFVLNnRUNWI2N3FUNUNNbkdBRFpBTFh3d9IB9gFBVV95cUxQdWRDeGs5SE8xWURaa3haZTdWTUgzdUdhMG9xZGJaQ0pJS09wTS1vRnV2WUVLVTAzS0lQV1hwQlZoQTh0T3F6QzVIVUx2ZVJmN0dyakZLR3hOZzNUM0lDbVk0a3Q0R242ekxEc20zNGhyVktHWlJ3OWNadmxkSFJzd0FWVWxNeENnN0VyUXZIdjlhc0p0YUdMZXdqOTdEejNCT01lb2d4RWpGTlNLWHFSLVM5aUdGYVJkTnNrTFd6T1BVXzJKaGx4aDFKbGZxLXRhejBDVFJfSThwZ0tPMnc3RVlCRW96X3JFVC1ldFAtSUhPSW1JQWc?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-25T03:43:25+00:00"
+  },
+  {
     "id": "osint-2026122523-2",
     "name": "Mỹ tiếp tục loại đồng minh Canada khỏi huấn luyện quân sự - Yonhap News Korea Center",
     "dates": "Ghi nhận: 25/12/2026",
@@ -1077,6 +1227,36 @@
     "updatedAt": "26/12/2026 12:55 UTC",
     "collectedAtIso": "2026-12-26T12:55:34.955427+00:00",
     "publishedAtIso": "2026-12-24T20:09:32+00:00"
+  },
+  {
+    "id": "osint-2026122623-colourableexercise",
+    "name": "‘Việc thực thi quyền hạn có thể bị nghi ngờ’: NC kiện lên Tòa án Tối cao chống lại các đề cử của L-G - The Tribune",
+    "dates": "Ghi nhận: 24/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): ‘Việc thực thi quyền hạn có thể bị nghi ngờ’: NC kiện lên Tòa án Tối cao chống lại các đề cử của L-G - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjJiNHpVMmVrRTEzWjA3SC1RT25kTWM4blhXek1YU0VCc3B5cWRhaDJxWnUyMkpTOTBybFZHTndMcHl3MjFtMWZPNXJvOUxQVm5LWV9YbFRfYVFSbHNkRzEzdDIwdEdaaWRJbks1WFhxcTVERkVwM1FaZDNJaVRobWo5T1BkN0FIc2VNYWtXZ3ZjNWFoeTF2QUlRZFVITUE2RkhwSnl30gGqAUFVX3lxTE1uS1FqdlRWYjRTcFgxNnkxS3QwdDY3T3A2NXJoN1RYUFdSWXk3LWlUcVFLU1ROWnBBTjB5VHpKWEVHaFlQdWxwZDF4TV9xOGNOY25RbEMyMVBpbHhkelpyNEtzSlJJSHhlM2V6LXFPMXZNNkZPenByM3FBTHRRSnBtLUZYZXo1dmk5UlozSmJPLXdJOUs5LXFOM0RsaEFUMEZrdTFRZGthdERR?oc=5",
+    "articles": [
+      {
+        "title": "‘Việc thực thi quyền hạn có thể bị nghi ngờ’: NC kiện lên Tòa án Tối cao chống lại các đề cử của L-G - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjJiNHpVMmVrRTEzWjA3SC1RT25kTWM4blhXek1YU0VCc3B5cWRhaDJxWnUyMkpTOTBybFZHTndMcHl3MjFtMWZPNXJvOUxQVm5LWV9YbFRfYVFSbHNkRzEzdDIwdEdaaWRJbks1WFhxcTVERkVwM1FaZDNJaVRobWo5T1BkN0FIc2VNYWtXZ3ZjNWFoeTF2QUlRZFVITUE2RkhwSnl30gGqAUFVX3lxTE1uS1FqdlRWYjRTcFgxNnkxS3QwdDY3T3A2NXJoN1RYUFdSWXk3LWlUcVFLU1ROWnBBTjB5VHpKWEVHaFlQdWxwZDF4TV9xOGNOY25RbEMyMVBpbHhkelpyNEtzSlJJSHhlM2V6LXFPMXZNNkZPenByM3FBTHRRSnBtLUZYZXo1dmk5UlozSmJPLXdJOUs5LXFOM0RsaEFUMEZrdTFRZGthdERR?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "26/12/2026 23:38 UTC",
+    "collectedAtIso": "2026-12-26T23:38:42.658131+00:00",
+    "publishedAtIso": "2026-12-24T19:42:07+00:00"
   },
   {
     "id": "osint-2026122605-2",
@@ -2067,185 +2247,5 @@
     "updatedAt": "24/12/2026 06:11 UTC",
     "collectedAtIso": "2026-12-24T06:11:31.934155+00:00",
     "publishedAtIso": "2026-12-24T00:33:41+00:00"
-  },
-  {
-    "id": "osint-2026122400-4",
-    "name": "Tổng thống Trump đe dọa \"rút quân đội Mỹ khỏi Hàn Quốc\"... Canada đã rút khỏi cuộc tập trận chung - JoongAng Ilbo",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc, Canada",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (중앙일보): Tổng thống Trump đe dọa \"rút quân đội Mỹ khỏi Hàn Quốc\"... Canada đã rút khỏi cuộc tập trận chung - JoongAng Ilbo",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 3,
-    "sourceTitle": "중앙일보",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00cXZxakxKX1h1eGxJbVR4WFgzb18weWlNTExlbHVHUnY2cVFzOGxCcHBPMDZncVlrZFNReW5TZG1leFdiMmVZMUVzRXMyYVJWTXpzbmVR?oc=5",
-    "articles": [
-      {
-        "title": "Tổng thống Trump đe dọa \"rút quân đội Mỹ khỏi Hàn Quốc\"... Canada đã rút khỏi cuộc tập trận chung - JoongAng Ilbo",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00cXZxakxKX1h1eGxJbVR4WFgzb18weWlNTExlbHVHUnY2cVFzOGxCcHBPMDZncVlrZFNReW5TZG1leFdiMmVZMUVzRXMyYVJWTXpzbmVR?oc=5",
-        "publisher": "중앙일보"
-      }
-    ],
-    "updatedAt": "24/12/2026 00:16 UTC",
-    "collectedAtIso": "2026-12-24T00:16:42.216849+00:00",
-    "publishedAtIso": "2026-12-23T21:45:20+00:00"
-  },
-  {
-    "id": "osint-2026122523-kampwesterborkmaak",
-    "name": "Trại Westerbork khiến bạn im lặng – và sáu câu nói khác đã định hình nên năm nay",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (nrc.nl): Trại Westerbork khiến bạn im lặng – và sáu câu nói khác đã định hình nên năm nay",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "nrc.nl",
-    "sourceUrl": "https://www.nrc.nl/nieuws/2026/12/23/kamp-westerbork-maakt-je-stil-en-zes-andere-uitspraken-die-het-jaar-bepaalden-a4943452",
-    "articles": [
-      {
-        "title": "Trại Westerbork khiến bạn im lặng – và sáu câu nói khác đã định hình nên năm nay",
-        "url": "https://www.nrc.nl/nieuws/2026/12/23/kamp-westerbork-maakt-je-stil-en-zes-andere-uitspraken-die-het-jaar-bepaalden-a4943452",
-        "publisher": "nrc.nl"
-      }
-    ],
-    "updatedAt": "25/12/2026 23:56 UTC",
-    "collectedAtIso": "2026-12-25T23:56:55.544257+00:00",
-    "publishedAtIso": "2026-12-23T21:15:00+00:00"
-  },
-  {
-    "id": "osint-2026122406-tradedealsunlockr",
-    "name": "Các thỏa thuận thương mại mở ra thị trường trị giá 100 lakh crore INR cho nông dân: Ông Modi tại UP - The Tribune",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Các thỏa thuận thương mại mở ra thị trường trị giá 100 lakh crore INR cho nông dân: Ông Modi tại UP - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFg1SGxaR0c5MDNPTllrUlVjaWFwYVRXUG9UVE01aVlxODhyRjJlZjJkOG9PSE55Ynk0a3NVSnFSQUNSLV9WYmM1S0U1ZTVTY3Vya1NwZHZmQVoybHFWaXJrUjRyWEJFWUVYaTJlVjROQTdNT1JmTW9xblpRUkRVeFF6dmlTcm1wemZfbXZucWlSUTBEdS1oc01QVTB4dlZhYklaNi1qY2t2bk3SAa8BQVVfeXFMTUNaREY2Q2M5UE5abFFmZmFIVW50M0wxSWc2TGxXUTZUNTdkZ1drczJrMFNaSGJnbEpRRjJOY19oUHFTMWRDdmpzc2VYZWRzZWduUDUtQllMbEVYUjF4MGwzUlI3YkRQOEF1QXFvTGJMUWJfcUhmVnJCWkctWXFzcHNiUXFiRmdJSXF0dlFJUEFDNzg4YUFnWDJqVUhVQWFUeHp1VXJab0JkbXRBZFZiMA?oc=5",
-    "articles": [
-      {
-        "title": "Các thỏa thuận thương mại mở ra thị trường trị giá 100 lakh crore INR cho nông dân: Ông Modi tại UP - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFg1SGxaR0c5MDNPTllrUlVjaWFwYVRXUG9UVE01aVlxODhyRjJlZjJkOG9PSE55Ynk0a3NVSnFSQUNSLV9WYmM1S0U1ZTVTY3Vya1NwZHZmQVoybHFWaXJrUjRyWEJFWUVYaTJlVjROQTdNT1JmTW9xblpRUkRVeFF6dmlTcm1wemZfbXZucWlSUTBEdS1oc01QVTB4dlZhYklaNi1qY2t2bk3SAa8BQVVfeXFMTUNaREY2Q2M5UE5abFFmZmFIVW50M0wxSWc2TGxXUTZUNTdkZ1drczJrMFNaSGJnbEpRRjJOY19oUHFTMWRDdmpzc2VYZWRzZWduUDUtQllMbEVYUjF4MGwzUlI3YkRQOEF1QXFvTGJMUWJfcUhmVnJCWkctWXFzcHNiUXFiRmdJSXF0dlFJUEFDNzg4YUFnWDJqVUhVQWFUeHp1VXJab0JkbXRBZFZiMA?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "24/12/2026 06:11 UTC",
-    "collectedAtIso": "2026-12-24T06:11:31.934155+00:00",
-    "publishedAtIso": "2026-12-23T20:05:50+00:00"
-  },
-  {
-    "id": "osint-2026122519-dawoodsformerhome",
-    "name": "Ngôi nhà cũ của Dawood ở Mumbai sắp bị phá bỏ: HC - The Tribune",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Ngôi nhà cũ của Dawood ở Mumbai sắp bị phá bỏ: HC - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2dfUmI0aElMUGJGVkxOUXFCMVZfMktjQmdrcjRPaGNYVUE2WkJXbTNsU1NEWEptRWpQQVp3R1M2X19wVGdyd2dSWjBHR2NFaWRWLS1aSkplemdjQ1JQSnVGUmd0UURnQTM4VmoxMkZIWmt5U2NNMUpPZWJ2Q1hiM3J0N1JTQ2FxNlM0OXljM2U2YTY50gGYAUFVX3lxTE5oYldITHpjeU9oQUFLYVpfZ2xGZTJab0psRlA3SDN0eWxmOURQbDlobFB5OC1XcnpMTTBmZk16TnhsbDBsS3ZYeEg4WkdjcF9RdnJ5REp6Z3ZOOUhCTTJBY3FaS25iQjJUeDdsd3BxSWNtSHZ5YzF6MGxBMTN1T2x0UGlCTnc4ZUk5cm1aNzRTWF9vWllmdGJ1?oc=5",
-    "articles": [
-      {
-        "title": "Ngôi nhà cũ của Dawood ở Mumbai sắp bị phá bỏ: HC - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2dfUmI0aElMUGJGVkxOUXFCMVZfMktjQmdrcjRPaGNYVUE2WkJXbTNsU1NEWEptRWpQQVp3R1M2X19wVGdyd2dSWjBHR2NFaWRWLS1aSkplemdjQ1JQSnVGUmd0UURnQTM4VmoxMkZIWmt5U2NNMUpPZWJ2Q1hiM3J0N1JTQ2FxNlM0OXljM2U2YTY50gGYAUFVX3lxTE5oYldITHpjeU9oQUFLYVpfZ2xGZTJab0psRlA3SDN0eWxmOURQbDlobFB5OC1XcnpMTTBmZk16TnhsbDBsS3ZYeEg4WkdjcF9RdnJ5REp6Z3ZOOUhCTTJBY3FaS25iQjJUeDdsd3BxSWNtSHZ5YzF6MGxBMTN1T2x0UGlCTnc4ZUk5cm1aNzRTWF9vWllmdGJ1?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "25/12/2026 19:48 UTC",
-    "collectedAtIso": "2026-12-25T19:48:11.206298+00:00",
-    "publishedAtIso": "2026-12-23T19:49:25+00:00"
-  },
-  {
-    "id": "osint-2026122406-aapbetsonpunjabc",
-    "name": "AAP đặt cược vào OSD của Thủ hiến bang Punjab Bhagwant Mann ở Sangrur, loại bỏ thêm 5 nghị sĩ bang - The Tribune",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): AAP đặt cược vào OSD của Thủ hiến bang Punjab Bhagwant Mann ở Sangrur, loại bỏ thêm 5 nghị sĩ bang - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3U5Qmd1bklZcm9kNExza0gyQkNIRWpncV9PdVU3V2pkb0hKY2J3eHhBRjY5c2lLN0x4WVQ3d1dLVGk5enFEeU94a3NoU195eW9MdnVsTHM2M0J2ZVYteDVFaEkxUURyb0pmaDh2emU4SU1fT2ljRlVUSXAyZzdybjdNVEc0V09fQ2d0VktiaUVyVzRMOU5j0gGbAUFVX3lxTE14V2ZxWmRSUkI5ZmYyMXdYc092bWUwSFVCdkwxQUJid3NOb0xzUXp3VG5iUklpb2wtQXctckxqT3lvd2hFUUZaeE9GQXgwbS0zQXZzZmFDaUpYYzY2UndJd2dXQjJVNmR3VldqN21vZGUwSkl3a3p5bnpUU1NKNGVhMUtjSzN4NlhFS0tpS25LdURQUFoyT1hXemc4?oc=5",
-    "articles": [
-      {
-        "title": "AAP đặt cược vào OSD của Thủ hiến bang Punjab Bhagwant Mann ở Sangrur, loại bỏ thêm 5 nghị sĩ bang - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc3U5Qmd1bklZcm9kNExza0gyQkNIRWpncV9PdVU3V2pkb0hKY2J3eHhBRjY5c2lLN0x4WVQ3d1dLVGk5enFEeU94a3NoU195eW9MdnVsTHM2M0J2ZVYteDVFaEkxUURyb0pmaDh2emU4SU1fT2ljRlVUSXAyZzdybjdNVEc0V09fQ2d0VktiaUVyVzRMOU5j0gGbAUFVX3lxTE14V2ZxWmRSUkI5ZmYyMXdYc092bWUwSFVCdkwxQUJid3NOb0xzUXp3VG5iUklpb2wtQXctckxqT3lvd2hFUUZaeE9GQXgwbS0zQXZzZmFDaUpYYzY2UndJd2dXQjJVNmR3VldqN21vZGUwSkl3a3p5bnpUU1NKNGVhMUtjSzN4NlhFS0tpS25LdURQUFoyT1hXemc4?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "24/12/2026 06:11 UTC",
-    "collectedAtIso": "2026-12-24T06:11:31.934155+00:00",
-    "publishedAtIso": "2026-12-23T19:37:48+00:00"
-  },
-  {
-    "id": "osint-2026122605-georgianationalgua",
-    "name": "Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến ",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "U.S. Department of War (.gov)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVENuT3Z4MnFReDFuV29fYl9OTUNORUZiTnlpaXlhYlpiTTJubU9JQ1lUWk5QVHF5UEQ5a2pQZHRZSTg1SzFXNkFycXczQW5yMUlvYzRSWmN4MXo3RlpnUFM4QWU2UldoempUX204LWFvSTl1Uk1nVEpXZzYzRTFzX2NBZ3BWc3dXWXVGSDdVSko4T3Bld2RRSE14eGluQ1ZGMEF5Uk5kNHVJLVduamF1eTROR0tSdmtLQ1QyZEFjUDIxMmVodmFpd3BzNG1UV1FzYUhwWVdFVkhNdw?oc=5",
-    "articles": [
-      {
-        "title": "Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến tranh Hoa Kỳ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVENuT3Z4MnFReDFuV29fYl9OTUNORUZiTnlpaXlhYlpiTTJubU9JQ1lUWk5QVHF5UEQ5a2pQZHRZSTg1SzFXNkFycXczQW5yMUlvYzRSWmN4MXo3RlpnUFM4QWU2UldoempUX204LWFvSTl1Uk1nVEpXZzYzRTFzX2NBZ3BWc3dXWXVGSDdVSko4T3Bld2RRSE14eGluQ1ZGMEF5Uk5kNHVJLVduamF1eTROR0tSdmtLQ1QyZEFjUDIxMmVodmFpd3BzNG1UV1FzYUhwWVdFVkhNdw?oc=5",
-        "publisher": "U.S. Department of War (.gov)"
-      }
-    ],
-    "updatedAt": "26/12/2026 05:46 UTC",
-    "collectedAtIso": "2026-12-26T05:46:34.474148+00:00",
-    "publishedAtIso": "2026-12-23T19:07:54+00:00"
   }
 ]
