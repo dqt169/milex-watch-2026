@@ -1,5 +1,35 @@
 [
   {
+    "id": "osint-2026122605-0",
+    "name": "Mỹ lên kế hoạch tập trận quân sự quanh lãnh thổ Cuba, Bộ Ngoại giao tuyên bố: Kiên quyết phản đối! - Sohu.com",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (搜狐网): Mỹ lên kế hoạch tập trận quân sự quanh lãnh thổ Cuba, Bộ Ngoại giao tuyên bố: Kiên quyết phản đối! - Sohu.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "搜狐网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejdvQ1hmWlZDakR2LWl6cjVfSTNYOEdvWnIzekhid3RSMlNsYU9kVS1scThCNWd4UldDaC1qZWVRdkFqOUIyWV9TMmpTZnlCOXZyTF9Bc2VsdkE0UTEwak83NjJaazVwM3kzbkpXQlJyQ2JkcE91VFFmN1NHSVB6c05pa0pYak5EZmdMSg?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ lên kế hoạch tập trận quân sự quanh lãnh thổ Cuba, Bộ Ngoại giao tuyên bố: Kiên quyết phản đối! - Sohu.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejdvQ1hmWlZDakR2LWl6cjVfSTNYOEdvWnIzekhid3RSMlNsYU9kVS1scThCNWd4UldDaC1qZWVRdkFqOUIyWV9TMmpTZnlCOXZyTF9Bc2VsdkE0UTEwak83NjJaazVwM3kzbkpXQlJyQ2JkcE91VFFmN1NHSVB6c05pa0pYak5EZmdMSg?oc=5",
+        "publisher": "搜狐网"
+      }
+    ],
+    "updatedAt": "26/12/2026 05:46 UTC",
+    "collectedAtIso": "2026-12-26T05:46:34.474148+00:00",
+    "publishedAtIso": "2026-12-25T17:27:00+00:00"
+  },
+  {
     "id": "osint-2026122519-newupdateonjadec",
     "name": "Cập nhật mới về sự vắng mặt của Jade Cargill kể từ loạt phim Survivor: WarGames xuất hiện - Sportsnaut",
     "dates": "Ghi nhận: 25/12/2026",
@@ -165,7 +195,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 0,
+    "nationsCount": 1,
     "sourceTitle": "The Japan Times",
     "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0o1Uk5oTm5Gb2tQOW9BQ2lNQzZwMWUzOXJDbEIxa3R6TjVBNG5yV1llekF4UVpyVkV2YUVvMXlVU1VhYTU3WTBBZ3paaTByakxadFVzNUN1aUNKQ05PWnFMd2ltTlZQOW1aY0ZKUzNoOHQtWmZXWmR0VVgyOGFKM3NsQjVRU3l2bWVOMkZYWi1Lc09fN1FEV2RyV2ZwNXhsTWJ4Mw?oc=5",
     "articles": [
@@ -687,6 +717,36 @@
     "updatedAt": "25/12/2026 23:56 UTC",
     "collectedAtIso": "2026-12-25T23:56:55.544257+00:00",
     "publishedAtIso": "2026-12-24T20:14:18+00:00"
+  },
+  {
+    "id": "osint-2026122605-2",
+    "name": "Mỹ loại quân đội Canada khỏi 2 cuộc tập trận quân sự - JaeKyung Ilbo",
+    "dates": "Ghi nhận: 24/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Canada",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (재경일보): Mỹ loại quân đội Canada khỏi 2 cuộc tập trận quân sự - JaeKyung Ilbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "재경일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yLTZUWjZTRnR4R3NBcVlWTExaakR1NWl0VVJ1WmtGQWQ0ZnhyYnpGbnRTZFpYbzFEem1vYlFUTmtrdklpQW4zaTRnRQ?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ loại quân đội Canada khỏi 2 cuộc tập trận quân sự - JaeKyung Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yLTZUWjZTRnR4R3NBcVlWTExaakR1NWl0VVJ1WmtGQWQ0ZnhyYnpGbnRTZFpYbzFEem1vYlFUTmtrdklpQW4zaTRnRQ?oc=5",
+        "publisher": "재경일보"
+      }
+    ],
+    "updatedAt": "26/12/2026 05:46 UTC",
+    "collectedAtIso": "2026-12-26T05:46:34.474148+00:00",
+    "publishedAtIso": "2026-12-24T19:01:00+00:00"
   },
   {
     "id": "osint-2026122500-monthsaftertrumps",
@@ -1799,6 +1859,36 @@
     "publishedAtIso": "2026-12-23T19:37:48+00:00"
   },
   {
+    "id": "osint-2026122605-georgianationalgua",
+    "name": "Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến ",
+    "dates": "Ghi nhận: 23/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVENuT3Z4MnFReDFuV29fYl9OTUNORUZiTnlpaXlhYlpiTTJubU9JQ1lUWk5QVHF5UEQ5a2pQZHRZSTg1SzFXNkFycXczQW5yMUlvYzRSWmN4MXo3RlpnUFM4QWU2UldoempUX204LWFvSTl1Uk1nVEpXZzYzRTFzX2NBZ3BWc3dXWXVGSDdVSko4T3Bld2RRSE14eGluQ1ZGMEF5Uk5kNHVJLVduamF1eTROR0tSdmtLQ1QyZEFjUDIxMmVodmFpd3BzNG1UV1FzYUhwWVdFVkhNdw?oc=5",
+    "articles": [
+      {
+        "title": "Lực lượng Vệ binh Quốc gia Georgia, Argentina kỷ niệm 10 năm hợp tác với việc bàn giao trực thăng Black Hawk - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVENuT3Z4MnFReDFuV29fYl9OTUNORUZiTnlpaXlhYlpiTTJubU9JQ1lUWk5QVHF5UEQ5a2pQZHRZSTg1SzFXNkFycXczQW5yMUlvYzRSWmN4MXo3RlpnUFM4QWU2UldoempUX204LWFvSTl1Uk1nVEpXZzYzRTFzX2NBZ3BWc3dXWXVGSDdVSko4T3Bld2RRSE14eGluQ1ZGMEF5Uk5kNHVJLVduamF1eTROR0tSdmtLQ1QyZEFjUDIxMmVodmFpd3BzNG1UV1FzYUhwWVdFVkhNdw?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "26/12/2026 05:46 UTC",
+    "collectedAtIso": "2026-12-26T05:46:34.474148+00:00",
+    "publishedAtIso": "2026-12-23T19:07:54+00:00"
+  },
+  {
     "id": "osint-2026122319-mhunluynquns",
     "name": "Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
     "dates": "Ghi nhận: 23/12/2026",
@@ -2307,95 +2397,5 @@
     "updatedAt": "23/12/2026 13:40 UTC",
     "collectedAtIso": "2026-12-23T13:40:03.384738+00:00",
     "publishedAtIso": "2026-12-23T07:31:04+00:00"
-  },
-  {
-    "id": "osint-2026122313-phthngcngbqu",
-    "name": "Phủ Thông công bố Quyết định thành lập ban chỉ huy Quân sự cơ quan, tổ chức - Báo và Phát thanh, truyền hình Thái Nguyên",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo và Phát thanh, truyền hình Thái Nguyên): Phủ Thông công bố Quyết định thành lập ban chỉ huy Quân sự cơ quan, tổ chức - Báo và Phát thanh, truyền hình Thái Nguyên",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Báo và Phát thanh, truyền hình Thái Nguyên",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXM3MTBpTkhkemEyemp5Q1ZmRHRLd0lLOWFEc0hLV1A4UmRqSUJmMnlKa1ExdnJVb2NDRUdFS2dFcmdPNzRkZFQ5a2ZpNFlQTDJFcW5UUndUbjc5dnJnckFNSWtlYlAyQUxGeDI0YW8wVTE5aFNnWXozV0dCanVURVlGU0NCWlFEWHc5LUxHcUM4TkJWdFQ3aENvZlJZbVRLakRoSEdVYkx3N1dn?oc=5",
-    "articles": [
-      {
-        "title": "Phủ Thông công bố Quyết định thành lập ban chỉ huy Quân sự cơ quan, tổ chức - Báo và Phát thanh, truyền hình Thái Nguyên",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXM3MTBpTkhkemEyemp5Q1ZmRHRLd0lLOWFEc0hLV1A4UmRqSUJmMnlKa1ExdnJVb2NDRUdFS2dFcmdPNzRkZFQ5a2ZpNFlQTDJFcW5UUndUbjc5dnJnckFNSWtlYlAyQUxGeDI0YW8wVTE5aFNnWXozV0dCanVURVlGU0NCWlFEWHc5LUxHcUM4TkJWdFQ3aENvZlJZbVRLakRoSEdVYkx3N1dn?oc=5",
-        "publisher": "Báo và Phát thanh, truyền hình Thái Nguyên"
-      }
-    ],
-    "updatedAt": "23/12/2026 13:40 UTC",
-    "collectedAtIso": "2026-12-23T13:40:03.384738+00:00",
-    "publishedAtIso": "2026-12-23T07:00:00+00:00"
-  },
-  {
-    "id": "osint-2026122313-usambassadorseeks",
-    "name": "Đại sứ Hoa Kỳ tìm cách đoàn tụ các gia đình bị chia cắt trong Chiến tranh Triều Tiên trong khi Tổng thống Trump theo đuổ",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Triều Tiên",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Đại sứ Hoa Kỳ tìm cách đoàn tụ các gia đình bị chia cắt trong Chiến tranh Triều Tiên trong khi Tổng thống Trump theo đuổi đối thoại với Bình Nhưỡng - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrUHF4QzEtc2gtNnowbThZcHBDeVhpMlp3TkMwY2IweGlsX2ZqVE80WTQ3Y0I5QXZfVkhmUXcySUVoRmQzQ3N4X3RKcDM5ZUdNVTVkR1BpTQ?oc=5",
-    "articles": [
-      {
-        "title": "Đại sứ Hoa Kỳ tìm cách đoàn tụ các gia đình bị chia cắt trong Chiến tranh Triều Tiên trong khi Tổng thống Trump theo đuổi đối thoại với Bình Nhưỡng - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrUHF4QzEtc2gtNnowbThZcHBDeVhpMlp3TkMwY2IweGlsX2ZqVE80WTQ3Y0I5QXZfVkhmUXcySUVoRmQzQ3N4X3RKcDM5ZUdNVTVkR1BpTQ?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "23/12/2026 13:40 UTC",
-    "collectedAtIso": "2026-12-23T13:40:03.384738+00:00",
-    "publishedAtIso": "2026-12-23T06:24:00+00:00"
-  },
-  {
-    "id": "osint-2026122313-tanksopenfireinl",
-    "name": "Xe tăng khai hỏa trong cuộc diễn tập bắn đạn thật mô phỏng trận chiến - Seoul Economic Daily",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Seoul Economic Daily): Xe tăng khai hỏa trong cuộc diễn tập bắn đạn thật mô phỏng trận chiến - Seoul Economic Daily",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Seoul Economic Daily",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0d4c2FnMlZ2R2RWNnNONWNDYWlWYVdOYkRvQnpheDZFRlo1b05GZUNtV0p4NGRxR3NPdHBvYjVrMDBvdUZzVVFKenMwZEp0Umo4SGtGd1FsLTZUY19OMHRCWlpvZS1LNlkwUGFFSDh4TWNQMDAwNm9UT0twNGFYODQySUhnZFpLN2VjS291ZjZjb0t1MG5BRm5Qaw?oc=5",
-    "articles": [
-      {
-        "title": "Xe tăng khai hỏa trong cuộc diễn tập bắn đạn thật mô phỏng trận chiến - Seoul Economic Daily",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0d4c2FnMlZ2R2RWNnNONWNDYWlWYVdOYkRvQnpheDZFRlo1b05GZUNtV0p4NGRxR3NPdHBvYjVrMDBvdUZzVVFKenMwZEp0Umo4SGtGd1FsLTZUY19OMHRCWlpvZS1LNlkwUGFFSDh4TWNQMDAwNm9UT0twNGFYODQySUhnZFpLN2VjS291ZjZjb0t1MG5BRm5Qaw?oc=5",
-        "publisher": "Seoul Economic Daily"
-      }
-    ],
-    "updatedAt": "23/12/2026 13:40 UTC",
-    "collectedAtIso": "2026-12-23T13:40:03.384738+00:00",
-    "publishedAtIso": "2026-12-23T06:16:45+00:00"
   }
 ]
