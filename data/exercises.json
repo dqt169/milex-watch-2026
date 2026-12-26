@@ -1,5 +1,35 @@
 [
   {
+    "id": "osint-2026122618-mloingminhca",
+    "name": "Mỹ loại đồng minh Canada khỏi 2 cuộc tập trận quân sự - Vietnam.vn",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Canada",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Mỹ loại đồng minh Canada khỏi 2 cuộc tập trận quân sự - Vietnam.vn",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Vietnam.vn",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2J3N01RUEVjV0tpNkhsT3VBdHUwYmpKMkRselpOZ0ZLVEdkY2E1b05ERHlUY0tiSzl4UEZQZmdxTEhBLUpXWjR2NXR3Qm50b2pPRGZSMl9mdGJ4cTZLRUlpX29NeTZIbWlZSkdtdUZxMVg3SFNkeEVZQl83MmFWNGxn?oc=5",
+    "articles": [
+      {
+        "title": "Mỹ loại đồng minh Canada khỏi 2 cuộc tập trận quân sự - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2J3N01RUEVjV0tpNkhsT3VBdHUwYmpKMkRselpOZ0ZLVEdkY2E1b05ERHlUY0tiSzl4UEZQZmdxTEhBLUpXWjR2NXR3Qm50b2pPRGZSMl9mdGJ4cTZLRUlpX29NeTZIbWlZSkdtdUZxMVg3SFNkeEVZQl83MmFWNGxn?oc=5",
+        "publisher": "Vietnam.vn"
+      }
+    ],
+    "updatedAt": "26/12/2026 18:50 UTC",
+    "collectedAtIso": "2026-12-26T18:50:04.377216+00:00",
+    "publishedAtIso": "2026-12-26T10:45:48+00:00"
+  },
+  {
     "id": "osint-2026122612-7",
     "name": "Hoa Kỳ đã loại đồng minh Canada của mình khỏi hai cuộc tập trận quân sự. - Việt Nam.vn",
     "dates": "Ghi nhận: 26/12/2026",
@@ -60,6 +90,36 @@
     "publishedAtIso": "2026-12-26T10:00:09+00:00"
   },
   {
+    "id": "osint-2026122618-1",
+    "name": "Từ kế hoạch phát triển 5 năm mới đến các cuộc tập trận lớn. 10 sự kiện chính hàng đầu trong lĩnh vực quốc phòng Belarus ",
+    "dates": "Ghi nhận: 26/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Belarus",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Новости Беларуси | БелТА): Từ kế hoạch phát triển 5 năm mới đến các cuộc tập trận lớn. 10 sự kiện chính hàng đầu trong lĩnh vực quốc phòng Belarus - Tin tức Belarus | BelTA",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Новости Беларуси | БелТА",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUgwbVJ4THJDNFJrNXdxU2YxclRBbDV2UVNhVGdNWXd3ZllTNVhJTDliVkl5OEp1aFV4THFMeHJtV18wVDJjamFycWM2NUxmVWRDakJ2Q3BmMU5FM0RSODVaZ3VYUVBBOE5NTE9tV3Z3OHljM0h1WndNMGhVUmllV3JrTC1sTTJDNXBicnBMRFAwTmpiTmlpRER4eGdIRjI0bEp6MkVPdFFLNmxFTVZ1akRSOXhybF9RamstaEF1TlRsMlBjWTJyMGtYVDNyYnJkQzFQa0VoS0U?oc=5",
+    "articles": [
+      {
+        "title": "Từ kế hoạch phát triển 5 năm mới đến các cuộc tập trận lớn. 10 sự kiện chính hàng đầu trong lĩnh vực quốc phòng Belarus - Tin tức Belarus | BelTA",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUgwbVJ4THJDNFJrNXdxU2YxclRBbDV2UVNhVGdNWXd3ZllTNVhJTDliVkl5OEp1aFV4THFMeHJtV18wVDJjamFycWM2NUxmVWRDakJ2Q3BmMU5FM0RSODVaZ3VYUVBBOE5NTE9tV3Z3OHljM0h1WndNMGhVUmllV3JrTC1sTTJDNXBicnBMRFAwTmpiTmlpRER4eGdIRjI0bEp6MkVPdFFLNmxFTVZ1akRSOXhybF9RamstaEF1TlRsMlBjWTJyMGtYVDNyYnJkQzFQa0VoS0U?oc=5",
+        "publisher": "Новости Беларуси | БелТА"
+      }
+    ],
+    "updatedAt": "26/12/2026 18:50 UTC",
+    "collectedAtIso": "2026-12-26T18:50:04.377216+00:00",
+    "publishedAtIso": "2026-12-26T07:58:33+00:00"
+  },
+  {
     "id": "osint-2026122612-mloingminhca",
     "name": "Mỹ loại đồng minh Canada khỏi 2 cuộc tập trận quân sự - Báo Thanh Hóa",
     "dates": "Ghi nhận: 26/12/2026",
@@ -105,7 +165,7 @@
     ],
     "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
     "troops": 0,
-    "nationsCount": 2,
+    "nationsCount": 3,
     "sourceTitle": "马来西亚东方日报",
     "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPRUJmVGVFUzJ6UDllSjdVcVhMV21yX1Z2MVJYbjNBcC0taWJBbHNFWkprMTdNMUJQcGlBZFpQajB1bHdncDRwUjBrT1lla25INC1JZjhaeHFjNjVwZ1FiWWJIWkJkODhkQkZ6T1d3Ui1fa1ZPV0llLQ?oc=5",
     "articles": [
@@ -627,6 +687,36 @@
     "updatedAt": "25/12/2026 13:38 UTC",
     "collectedAtIso": "2026-12-25T13:38:45.117667+00:00",
     "publishedAtIso": "2026-12-25T07:26:00+00:00"
+  },
+  {
+    "id": "osint-2026122618-2",
+    "name": "Hoa Kỳ có kế hoạch tiến hành các cuộc tập trận quân sự quanh lãnh thổ Cuba. Bộ Ngoại giao: Trung Quốc kiên quyết phản đố",
+    "dates": "Ghi nhận: 25/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Trung Quốc",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (News.QQ.com): Hoa Kỳ có kế hoạch tiến hành các cuộc tập trận quân sự quanh lãnh thổ Cuba. Bộ Ngoại giao: Trung Quốc kiên quyết phản đối đe dọa sử dụng vũ lực trong quan hệ quốc tế và sẽ tiếp tục kiên quyết ủng hộ Cuba bảo vệ chủ quyền quốc gia, phản đối sự can thiệp từ bên ngoài - News.QQ.com",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "News.QQ.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96OGFlV0VIR2NfeGVMQ3pwQzJVSVZMVkVFblNLOWdTUkRXTXdNR2M2MTZEQl9YaWxnem1Cczk3bUwtd183c0tDT2NXM1JkLWlIR2sxd2FR?oc=5",
+    "articles": [
+      {
+        "title": "Hoa Kỳ có kế hoạch tiến hành các cuộc tập trận quân sự quanh lãnh thổ Cuba. Bộ Ngoại giao: Trung Quốc kiên quyết phản đối đe dọa sử dụng vũ lực trong quan hệ quốc tế và sẽ tiếp tục kiên quyết ủng hộ Cuba bảo vệ chủ quyền quốc gia, phản đối sự can thiệp từ bên ngoài - News.QQ.com",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96OGFlV0VIR2NfeGVMQ3pwQzJVSVZMVkVFblNLOWdTUkRXTXdNR2M2MTZEQl9YaWxnem1Cczk3bUwtd183c0tDT2NXM1JkLWlIR2sxd2FR?oc=5",
+        "publisher": "News.QQ.com"
+      }
+    ],
+    "updatedAt": "26/12/2026 18:50 UTC",
+    "collectedAtIso": "2026-12-26T18:50:04.377216+00:00",
+    "publishedAtIso": "2026-12-25T07:24:46+00:00"
   },
   {
     "id": "osint-2026122513-panchkulaschoolass",
@@ -2157,245 +2247,5 @@
     "updatedAt": "26/12/2026 05:46 UTC",
     "collectedAtIso": "2026-12-26T05:46:34.474148+00:00",
     "publishedAtIso": "2026-12-23T19:07:54+00:00"
-  },
-  {
-    "id": "osint-2026122319-mhunluynquns",
-    "name": "Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Vietnam.vn): Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Vietnam.vn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1b3JOaEFjS3k3SkxDMEw0WmFCRGZZbEpCZnRzZ3B2Qi1ySnBXYnA1MjBVMmZUT2pGSlRZelRlQTFYejRJZTEzRExkeVhuaWQ4WHlEcFZuLS1VMzdZNlhiTzJ1SQ?oc=5",
-    "articles": [
-      {
-        "title": "Mỹ huấn luyện quân sự gần Cuba - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1b3JOaEFjS3k3SkxDMEw0WmFCRGZZbEpCZnRzZ3B2Qi1ySnBXYnA1MjBVMmZUT2pGSlRZelRlQTFYejRJZTEzRExkeVhuaWQ4WHlEcFZuLS1VMzdZNlhiTzJ1SQ?oc=5",
-        "publisher": "Vietnam.vn"
-      }
-    ],
-    "updatedAt": "23/12/2026 19:56 UTC",
-    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
-    "publishedAtIso": "2026-12-23T17:16:29+00:00"
-  },
-  {
-    "id": "osint-2026122319-3",
-    "name": "Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (360.ru): Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "360.ru",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnNoRzNDckVlTUdVTzg4U1JpSGM4ODZuNkN0RGw2aGduQzd4cTB2aDJWbVp2TFpvRkdRN3cwbFVnei1aSnJZZUZZNEptbWJfanNvcUItazYtM0dsUDFoN0tiSDdHalVOOEozakx1cDFWcUI4Z1NnR2FRR2N1M2ZadkZQbFhmWnVGVEpkQUtqeWJ4WnpLYV80RGltUEJnbGwzWWZqMkpNbE8?oc=5",
-    "articles": [
-      {
-        "title": "Vụ nổ khiến người dân Bishkek hoảng sợ hóa ra là một phần của cuộc tập trận quân sự - 360.ru",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnNoRzNDckVlTUdVTzg4U1JpSGM4ODZuNkN0RGw2aGduQzd4cTB2aDJWbVp2TFpvRkdRN3cwbFVnei1aSnJZZUZZNEptbWJfanNvcUItazYtM0dsUDFoN0tiSDdHalVOOEozakx1cDFWcUI4Z1NnR2FRR2N1M2ZadkZQbFhmWnVGVEpkQUtqeWJ4WnpLYV80RGltUEJnbGwzWWZqMkpNbE8?oc=5",
-        "publisher": "360.ru"
-      }
-    ],
-    "updatedAt": "23/12/2026 19:56 UTC",
-    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
-    "publishedAtIso": "2026-12-23T16:45:00+00:00"
-  },
-  {
-    "id": "osint-2026122400-charanjitchannise",
-    "name": "Việc loại Charanjit Channi khỏi cuộc họp CEC phơi bày những rạn nứt mới trong Đảng Quốc Đại Punjab - The Tribune",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Việc loại Charanjit Channi khỏi cuộc họp CEC phơi bày những rạn nứt mới trong Đảng Quốc Đại Punjab - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWowbGZXU042NDJiN3dINjlRd1Z4YndZY3FkdGUxYXpmQWd0MXNiaWNOdmpNa2taSDV5RVBzUTJIWTRGcFhCVVlGbHp4aU1JcmZaUVFtOFV5UkdCLW5zdzA5LTA2OEY5bDBVMHk5Rlp4RG9PdDZRaTltX0pXYU9DY2dMRFdUbmNtY0JpVGhwQlpDVzdjazN1QmNEcXU3dXhVWlZTVFBDYklSWldqYjNUcE1vUWVCc2E0ZXfSAb4BQVVfeXFMT3pUUGRpQXhVR3JNNkIxVjh2NUhwSnd6a1pZX05uT3BpRmFybk1XQVctWFp6YTBDWUpHVDlOYWVSS0xCZ0htT21zcXFDLXFONWhiSUpUTTcxVjhSRUxzalN5eEcyUnN4cGI5MTZhdFBfTENWSEgzWEZ6UGdMOEl5aDkwOWlNMGRydWlkUzhoYTBlLTVQb09zMTNLLWNLcUVpaGZfM0pnaWR0WTNtd1NSajQtc2JQVFUxSFVfTTdlZw?oc=5",
-    "articles": [
-      {
-        "title": "Việc loại Charanjit Channi khỏi cuộc họp CEC phơi bày những rạn nứt mới trong Đảng Quốc Đại Punjab - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWowbGZXU042NDJiN3dINjlRd1Z4YndZY3FkdGUxYXpmQWd0MXNiaWNOdmpNa2taSDV5RVBzUTJIWTRGcFhCVVlGbHp4aU1JcmZaUVFtOFV5UkdCLW5zdzA5LTA2OEY5bDBVMHk5Rlp4RG9PdDZRaTltX0pXYU9DY2dMRFdUbmNtY0JpVGhwQlpDVzdjazN1QmNEcXU3dXhVWlZTVFBDYklSWldqYjNUcE1vUWVCc2E0ZXfSAb4BQVVfeXFMT3pUUGRpQXhVR3JNNkIxVjh2NUhwSnd6a1pZX05uT3BpRmFybk1XQVctWFp6YTBDWUpHVDlOYWVSS0xCZ0htT21zcXFDLXFONWhiSUpUTTcxVjhSRUxzalN5eEcyUnN4cGI5MTZhdFBfTENWSEgzWEZ6UGdMOEl5aDkwOWlNMGRydWlkUzhoYTBlLTVQb09zMTNLLWNLcUVpaGZfM0pnaWR0WTNtd1NSajQtc2JQVFUxSFVfTTdlZw?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "24/12/2026 00:16 UTC",
-    "collectedAtIso": "2026-12-24T00:16:42.216849+00:00",
-    "publishedAtIso": "2026-12-23T16:14:28+00:00"
-  },
-  {
-    "id": "osint-2026122400-wweexpandsroadto",
-    "name": "WWE mở rộng tour diễn ‘Road to Survivor Series’ với bảy chương trình mới - TicketNews",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE mở rộng tour diễn ‘Road to Survivor Series’ với bảy chương trình mới - TicketNews",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "TicketNews",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2JQSHlvWWhyV2lfdDdjNThLbGpYc0tJLWozVFV4M1dUSHhXTnRFbGdPUm5XX20zQ0FidnpLNmJHWEpLQ0NkOEQwX2tvbmxUTU0taXNuOU41cm1vU1UtZFFpWGZ3S0JlTlZfZlV4MEhMOWJ0eW9aaEdXQ1k0R2FzM2oxclJ4WnF4UkRBVkpucUxNZw?oc=5",
-    "articles": [
-      {
-        "title": "WWE mở rộng tour diễn ‘Road to Survivor Series’ với bảy chương trình mới - TicketNews",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2JQSHlvWWhyV2lfdDdjNThLbGpYc0tJLWozVFV4M1dUSHhXTnRFbGdPUm5XX20zQ0FidnpLNmJHWEpLQ0NkOEQwX2tvbmxUTU0taXNuOU41cm1vU1UtZFFpWGZ3S0JlTlZfZlV4MEhMOWJ0eW9aaEdXQ1k0R2FzM2oxclJ4WnF4UkRBVkpucUxNZw?oc=5",
-        "publisher": "TicketNews"
-      }
-    ],
-    "updatedAt": "24/12/2026 00:16 UTC",
-    "collectedAtIso": "2026-12-24T00:16:42.216849+00:00",
-    "publishedAtIso": "2026-12-23T15:45:09+00:00"
-  },
-  {
-    "id": "osint-2026122319-2",
-    "name": "Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (URA.RU): Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "URA.RU",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvVHA0aHRZMVhoS2tVbEhOdFdhQVdocjNLekRwaDEzeVZWeGpZY0FhUW9ERmJBMTIxMGNSYWRmT2NYTHFkQ0NF?oc=5",
-    "articles": [
-      {
-        "title": "Xảy ra vụ nổ trong cuộc tập trận quân sự ở Kyrgyzstan - URA.RU",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvVHA0aHRZMVhoS2tVbEhOdFdhQVdocjNLekRwaDEzeVZWeGpZY0FhUW9ERmJBMTIxMGNSYWRmT2NYTHFkQ0NF?oc=5",
-        "publisher": "URA.RU"
-      }
-    ],
-    "updatedAt": "23/12/2026 19:56 UTC",
-    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
-    "publishedAtIso": "2026-12-23T14:42:00+00:00"
-  },
-  {
-    "id": "osint-2026122319-usambassadorsergio",
-    "name": "Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan h",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Ấn Độ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (India Weekly): Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan hệ đối tác quốc phòng - India Weekly",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "India Weekly",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakZQVk1hekgtcmpILVRFdzJrbXhJTDJHbVZldno2LWlvUWhuRFp5eVBVWmRBM3pXUlBuMEgtaEt3dnBLWHFmdUNrakVKRVE5RmwtTjRhOW9uc1J3SXlyaW01V2JTamxJNnhNRGdubnV6ZU84TWxHTUVxcmRyazdPb2QxNTlkNnRSaE9VQmh6enpMZUd1YUdkaUozOVM1MHNtaVI3RllVaEVnSUd3OExTR2o2M0RqYW9BNUt0RHNGLTA4QUptakxGb1FJWjJoTmtaaDNoaHFOSWVfdmVtRkxfNA?oc=5",
-    "articles": [
-      {
-        "title": "Đại sứ Hoa Kỳ Sergio Gor gọi cuộc tập trận quân sự Ấn Độ - Hoa Kỳ Yudh Abhyas 2026 là một \"cột mốc lịch sử\" trong quan hệ đối tác quốc phòng - India Weekly",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNakZQVk1hekgtcmpILVRFdzJrbXhJTDJHbVZldno2LWlvUWhuRFp5eVBVWmRBM3pXUlBuMEgtaEt3dnBLWHFmdUNrakVKRVE5RmwtTjRhOW9uc1J3SXlyaW01V2JTamxJNnhNRGdubnV6ZU84TWxHTUVxcmRyazdPb2QxNTlkNnRSaE9VQmh6enpMZUd1YUdkaUozOVM1MHNtaVI3RllVaEVnSUd3OExTR2o2M0RqYW9BNUt0RHNGLTA4QUptakxGb1FJWjJoTmtaaDNoaHFOSWVfdmVtRkxfNA?oc=5",
-        "publisher": "India Weekly"
-      }
-    ],
-    "updatedAt": "23/12/2026 19:56 UTC",
-    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
-    "publishedAtIso": "2026-12-23T14:19:31+00:00"
-  },
-  {
-    "id": "osint-2026122523-1",
-    "name": "Bộ Quốc phòng xác nhận tổ chức tập trận sau thông tin về tiếng nổ lớn - AKIpress đưa tin",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Сводка АКИpress): Bộ Quốc phòng xác nhận tổ chức tập trận sau thông tin về tiếng nổ lớn - AKIpress đưa tin",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Сводка АКИpress",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBQndFbFY3ZzFUUUpERFdlQ0hfeV9Ra0FTdUtiZ0hacTBveDZDR1o5bFhUSm1EeVVtcjh4ejhmZXpJUDR2OU0xOUpWdXAxTHRIeFE?oc=5",
-    "articles": [
-      {
-        "title": "Bộ Quốc phòng xác nhận tổ chức tập trận sau thông tin về tiếng nổ lớn - AKIpress đưa tin",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBQndFbFY3ZzFUUUpERFdlQ0hfeV9Ra0FTdUtiZ0hacTBveDZDR1o5bFhUSm1EeVVtcjh4ejhmZXpJUDR2OU0xOUpWdXAxTHRIeFE?oc=5",
-        "publisher": "Сводка АКИpress"
-      }
-    ],
-    "updatedAt": "25/12/2026 23:56 UTC",
-    "collectedAtIso": "2026-12-25T23:56:55.544257+00:00",
-    "publishedAtIso": "2026-12-23T13:58:44+00:00"
-  },
-  {
-    "id": "osint-2026122319-4",
-    "name": "Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
-    "dates": "Ghi nhận: 23/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Châu Âu & Bắc Đại Tây Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Сводка АКИpress): Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Сводка АКИpress",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wd0lFbmNTak9ZQklHNnlfZ016aEYyRUlvUDAwSG9CZVgyd3JSZHhaTkVtZDJIZFUzYmtHZEFOcGxlR0ZYVVB1YW9ocFhJdW1peTI0UHg5XzExWnBfS0QwMW14THNyMXg4dVBDTHQxUG8?oc=5",
-    "articles": [
-      {
-        "title": "Bộ Quốc phòng xác nhận việc tiến hành các cuộc tập trận quân sự sau các báo cáo về tiếng nổ lớn - Bản tin AKIpress",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wd0lFbmNTak9ZQklHNnlfZ016aEYyRUlvUDAwSG9CZVgyd3JSZHhaTkVtZDJIZFUzYmtHZEFOcGxlR0ZYVVB1YW9ocFhJdW1peTI0UHg5XzExWnBfS0QwMW14THNyMXg4dVBDTHQxUG8?oc=5",
-        "publisher": "Сводка АКИpress"
-      }
-    ],
-    "updatedAt": "23/12/2026 19:56 UTC",
-    "collectedAtIso": "2026-12-23T19:56:23.705061+00:00",
-    "publishedAtIso": "2026-12-23T13:58:44+00:00"
   }
 ]
