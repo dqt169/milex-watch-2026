@@ -1,5 +1,65 @@
 [
   {
+    "id": "osint-2026123006-twotaiwanownedf1",
+    "name": "Hai chiếc F-16V của Đài Loan va chạm tại căn cứ của Mỹ trong quá trình huấn luyện; các phi công không bị thương - Focus ",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Đài Loan",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Focus Taiwan): Hai chiếc F-16V của Đài Loan va chạm tại căn cứ của Mỹ trong quá trình huấn luyện; các phi công không bị thương - Focus Taiwan",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "Focus Taiwan",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0WnduUDAwZnhhUzVGbE9LY3h6RkE0YjRfV0JOcG8xN2ZEaHhkWTdmdFAxenJsMHFoa1NSRkxZVElHc3l5MThJTWtjTEFiQ0JROWthZjNwaw?oc=5",
+    "articles": [
+      {
+        "title": "Hai chiếc F-16V của Đài Loan va chạm tại căn cứ của Mỹ trong quá trình huấn luyện; các phi công không bị thương - Focus Taiwan",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0WnduUDAwZnhhUzVGbE9LY3h6RkE0YjRfV0JOcG8xN2ZEaHhkWTdmdFAxenJsMHFoa1NSRkxZVElHc3l5MThJTWtjTEFiQ0JROWthZjNwaw?oc=5",
+        "publisher": "Focus Taiwan"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-30T01:23:00+00:00"
+  },
+  {
+    "id": "osint-2026123006-2",
+    "name": "Chỉ huy trưởng Lữ đoàn Cơ động Thủy lục mới họp báo về việc \"biến Lực lượng Phòng vệ các đảo xa thành một lực lượng mạnh",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Chỉ huy trưởng Lữ đoàn Cơ động Thủy lục mới họp báo về việc \"biến Lực lượng Phòng vệ các đảo xa thành một lực lượng mạnh mẽ\" - Báo Sanyo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "山陽新聞",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WejNucHlaZld0dU1aUjFkWHZxUk9PTFBxWWlhYW1hSVBaMmhMRzROdzFnM3dqdGltNDRZYnlFS1lLNGJxYWpLOWMzeEdvYTdTQ3lJVUZtLThXNFltZlgtd240S1V4UXJFVGZxVXJiM3ZUTTkwdmNR?oc=5",
+    "articles": [
+      {
+        "title": "Chỉ huy trưởng Lữ đoàn Cơ động Thủy lục mới họp báo về việc \"biến Lực lượng Phòng vệ các đảo xa thành một lực lượng mạnh mẽ\" - Báo Sanyo",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WejNucHlaZld0dU1aUjFkWHZxUk9PTFBxWWlhYW1hSVBaMmhMRzROdzFnM3dqdGltNDRZYnlFS1lLNGJxYWpLOWMzeEdvYTdTQ3lJVUZtLThXNFltZlgtd240S1V4UXJFVGZxVXJiM3ZUTTkwdmNR?oc=5",
+        "publisher": "山陽新聞"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-30T00:08:22+00:00"
+  },
+  {
     "id": "osint-2026122923-1",
     "name": "Dưới mũi Trung Quốc...Mỹ đã triển khai \"Typhon\" ở Nhật Bản từ lâu - Chosun Ilbo phiên bản Trung Quốc",
     "dates": "Ghi nhận: 29/12/2026",
@@ -420,6 +480,36 @@
     "publishedAtIso": "2026-12-29T05:38:45+00:00"
   },
   {
+    "id": "osint-2026123006-1",
+    "name": "Nhật Bản tổ chức cuộc tập trận quy mô lớn bằng đạn thật, mở đường cho việc thành lập Thủy quân lục chiến - Báo Chosun Il",
+    "dates": "Ghi nhận: 29/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (朝鮮日報中文版): Nhật Bản tổ chức cuộc tập trận quy mô lớn bằng đạn thật, mở đường cho việc thành lập Thủy quân lục chiến - Báo Chosun Ilbo bản tiếng Việt",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "朝鮮日報中文版",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFKcFlBY0o5US1qVDV5bEE0dnZSQWhGd2xLeHFfbENta2JtejBsUnRLM1VNYklrOEZwMWxTOUpJcWt2Nnk3a2kzUmRfb3I2cW4wYXpYWHA0eVU4aW1hUURDM0pUa0VBa01PcEJzY3NxRkNucWRXSXhWN0RiYmRYaVJjY3hvSHotRTkwcGg2LUN3ZDdYY1RzRg?oc=5",
+    "articles": [
+      {
+        "title": "Nhật Bản tổ chức cuộc tập trận quy mô lớn bằng đạn thật, mở đường cho việc thành lập Thủy quân lục chiến - Báo Chosun Ilbo bản tiếng Việt",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFKcFlBY0o5US1qVDV5bEE0dnZSQWhGd2xLeHFfbENta2JtejBsUnRLM1VNYklrOEZwMWxTOUpJcWt2Nnk3a2kzUmRfb3I2cW4wYXpYWHA0eVU4aW1hUURDM0pUa0VBa01PcEJzY3NxRkNucWRXSXhWN0RiYmRYaVJjY3hvSHotRTkwcGg2LUN3ZDdYY1RzRg?oc=5",
+        "publisher": "朝鮮日報中文版"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-29T05:20:07+00:00"
+  },
+  {
     "id": "osint-2026122917-kashmirsnownightma",
     "name": "Cơn ác mộng tuyết Kashmir: Tuyết dày 10 feet chôn vùi nhiều phần của Sonamarg, video lan truyền cho thấy lối ra khách sạ",
     "dates": "Ghi nhận: 29/12/2026",
@@ -568,6 +658,36 @@
     "updatedAt": "29/12/2026 01:49 UTC",
     "collectedAtIso": "2026-12-29T01:49:08.170218+00:00",
     "publishedAtIso": "2026-12-29T00:09:38+00:00"
+  },
+  {
+    "id": "osint-2026123006-wwesurvivorseries",
+    "name": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
+    "dates": "Ghi nhận: 28/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "TicketNews",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+    "articles": [
+      {
+        "title": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+        "publisher": "TicketNews"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-28T23:30:29+00:00"
   },
   {
     "id": "osint-2026122901-contractsfordec2",
@@ -838,6 +958,36 @@
     "updatedAt": "29/12/2026 09:28 UTC",
     "collectedAtIso": "2026-12-29T09:28:33.450422+00:00",
     "publishedAtIso": "2026-12-28T16:00:00+00:00"
+  },
+  {
+    "id": "osint-2026123006-edarrestsgurugram",
+    "name": "ED bắt giữ nhà thầu xây dựng ở Gurugram trong vụ án chuyển hướng quỹ của nhà đầu tư trị giá 165 crore INR - The Tribune",
+    "dates": "Ghi nhận: 28/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): ED bắt giữ nhà thầu xây dựng ở Gurugram trong vụ án chuyển hướng quỹ của nhà đầu tư trị giá 165 crore INR - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlM2U19uWDZpc3g3MGZXLVRPWWctVmZTR0hfbHBCQkc2NEZXUXZ6d2VCZV9uX25IUUlGQ0dtUXBvdEhTVDdWM2xpUzJBRW5XZjA5Rk5qb0o0ay0xT19BNlpJOVRob0t3X3RLYWxPRDZFa1FWekRPRE5BUnlJdjRxZEc0S2VSNkFfSXFrcGc2ZnV1TklIdnc3TG1SVDJRUWZwVFJ4WFJiWEl3OTl3ajJERlZNa051WVXSAbsBQVVfeXFMTkQ3MWJCNXlhd243YlZ4Nmx1dU82cUpBN0pwS0hzUWRtck50b3E4Zmt1bzU0ckttNHp3S1BwcEZGeGU4N3BMbkxpWkxtRWNwckJzaFFBOW0tMl9SbElJb2stV3lyeURkWjV3cmVzU0x6cExwYVlXNVk0ZW9jQWtOczhkZVJub0dRTmpGaVBrMFE1azk3azVFYmpLOG1ucHFlMEZFUUJ3OUdFd1Q1aXdmU2NfNy1ueWNGeDlqYw?oc=5",
+    "articles": [
+      {
+        "title": "ED bắt giữ nhà thầu xây dựng ở Gurugram trong vụ án chuyển hướng quỹ của nhà đầu tư trị giá 165 crore INR - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlM2U19uWDZpc3g3MGZXLVRPWWctVmZTR0hfbHBCQkc2NEZXUXZ6d2VCZV9uX25IUUlGQ0dtUXBvdEhTVDdWM2xpUzJBRW5XZjA5Rk5qb0o0ay0xT19BNlpJOVRob0t3X3RLYWxPRDZFa1FWekRPRE5BUnlJdjRxZEc0S2VSNkFfSXFrcGc2ZnV1TklIdnc3TG1SVDJRUWZwVFJ4WFJiWEl3OTl3ajJERlZNa051WVXSAbsBQVVfeXFMTkQ3MWJCNXlhd243YlZ4Nmx1dU82cUpBN0pwS0hzUWRtck50b3E4Zmt1bzU0ckttNHp3S1BwcEZGeGU4N3BMbkxpWkxtRWNwckJzaFFBOW0tMl9SbElJb2stV3lyeURkWjV3cmVzU0x6cExwYVlXNVk0ZW9jQWtOczhkZVJub0dRTmpGaVBrMFE1azk3azVFYmpLOG1ucHFlMEZFUUJ3OUdFd1Q1aXdmU2NfNy1ueWNGeDlqYw?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-28T15:24:19+00:00"
   },
   {
     "id": "osint-2026122816-202720",
@@ -1196,6 +1346,66 @@
     "updatedAt": "28/12/2026 06:16 UTC",
     "collectedAtIso": "2026-12-28T06:16:27.161180+00:00",
     "publishedAtIso": "2026-12-28T03:49:00+00:00"
+  },
+  {
+    "id": "osint-2026123006-150",
+    "name": "Hơn 150 cuộc tập trận chung Hàn-Mỹ bị dừng lại… Cuộc tập trận Ssangyong bị hủy bỏ do tình hình Trung Đông - JaeKyung Ilb",
+    "dates": "Ghi nhận: 28/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (재경일보): Hơn 150 cuộc tập trận chung Hàn-Mỹ bị dừng lại… Cuộc tập trận Ssangyong bị hủy bỏ do tình hình Trung Đông - JaeKyung Ilbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "재경일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTVM2bEl5aC0yeTVzSXpUSC1sLTBpZHdFYjNLWTUxdUVhTkdHNUdSRllOTWxFdEVNbThsQkVaVEpzdnhxSm1vcDlXVQ?oc=5",
+    "articles": [
+      {
+        "title": "Hơn 150 cuộc tập trận chung Hàn-Mỹ bị dừng lại… Cuộc tập trận Ssangyong bị hủy bỏ do tình hình Trung Đông - JaeKyung Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rTVM2bEl5aC0yeTVzSXpUSC1sLTBpZHdFYjNLWTUxdUVhTkdHNUdSRllOTWxFdEVNbThsQkVaVEpzdnhxSm1vcDlXVQ?oc=5",
+        "publisher": "재경일보"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-28T01:50:43+00:00"
+  },
+  {
+    "id": "osint-2026123006-2",
+    "name": "Số cuộc tập trận chung Hàn - Mỹ năm nay tăng 20 cuộc so với năm ngoái… Tập trung vào Hải quân và Thủy quân lục chiến ↑ -",
+    "dates": "Ghi nhận: 27/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (뉴스1): Số cuộc tập trận chung Hàn - Mỹ năm nay tăng 20 cuộc so với năm ngoái… Tập trung vào Hải quân và Thủy quân lục chiến ↑ - News1",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "뉴스1",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VVlJPX3FFZHQyTTlFQnlEVGMzSWdUbnNQWllBY3hmRFJhaTY4d3h5VzB1dzRVeFZJOFJJUGZXaFB0NTg3cGx2aF9HRlU3a1RydkdPY2F1UzBKbDhwbUV6YUUwcHc5Q3M?oc=5",
+    "articles": [
+      {
+        "title": "Số cuộc tập trận chung Hàn - Mỹ năm nay tăng 20 cuộc so với năm ngoái… Tập trung vào Hải quân và Thủy quân lục chiến ↑ - News1",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VVlJPX3FFZHQyTTlFQnlEVGMzSWdUbnNQWllBY3hmRFJhaTY4d3h5VzB1dzRVeFZJOFJJUGZXaFB0NTg3cGx2aF9HRlU3a1RydkdPY2F1UzBKbDhwbUV6YUUwcHc5Q3M?oc=5",
+        "publisher": "뉴스1"
+      }
+    ],
+    "updatedAt": "30/12/2026 06:12 UTC",
+    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
+    "publishedAtIso": "2026-12-27T21:22:21+00:00"
   },
   {
     "id": "osint-2026122901-punjabisfightingn",
@@ -1796,305 +2006,5 @@
     "updatedAt": "27/12/2026 23:48 UTC",
     "collectedAtIso": "2026-12-27T23:48:16.294370+00:00",
     "publishedAtIso": "2026-12-27T06:56:00+00:00"
-  },
-  {
-    "id": "osint-2026122713-bodyof19year",
-    "name": "Tìm thấy thi thể người lính 19 tuổi chết đuối trên sông",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (thestar.com.my): Tìm thấy thi thể người lính 19 tuổi chết đuối trên sông",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "thestar.com.my",
-    "sourceUrl": "https://www.thestar.com.my/news/nation/2026/12/27/body-of-19-year-old-soldier-recovered-after-drowning-in-river",
-    "articles": [
-      {
-        "title": "Tìm thấy thi thể người lính 19 tuổi chết đuối trên sông",
-        "url": "https://www.thestar.com.my/news/nation/2026/12/27/body-of-19-year-old-soldier-recovered-after-drowning-in-river",
-        "publisher": "thestar.com.my"
-      }
-    ],
-    "updatedAt": "27/12/2026 13:07 UTC",
-    "collectedAtIso": "2026-12-27T13:07:15.176626+00:00",
-    "publishedAtIso": "2026-12-27T05:30:00+00:00"
-  },
-  {
-    "id": "osint-2026122713-skoreausdrillsd",
-    "name": "Cuộc tập trận Mỹ-Hàn giảm gần 30% trong nhiệm kỳ thứ hai của Trump - The Korea Herald",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Cuộc tập trận Mỹ-Hàn giảm gần 30% trong nhiệm kỳ thứ hai của Trump - The Korea Herald",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "The Korea Herald",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hV2J2b3pJb21TTks5OF9mVnF1YjVIeGk0cnM2MENLU28xdVdhOUU3WUhaOUx5RHVqNlQyQnNlNE1TLXRnRlRWekhsZzNQcjFxMjNCVFF3OA?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc tập trận Mỹ-Hàn giảm gần 30% trong nhiệm kỳ thứ hai của Trump - The Korea Herald",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hV2J2b3pJb21TTks5OF9mVnF1YjVIeGk0cnM2MENLU28xdVdhOUU3WUhaOUx5RHVqNlQyQnNlNE1TLXRnRlRWekhsZzNQcjFxMjNCVFF3OA?oc=5",
-        "publisher": "The Korea Herald"
-      }
-    ],
-    "updatedAt": "27/12/2026 13:07 UTC",
-    "collectedAtIso": "2026-12-27T13:07:15.176626+00:00",
-    "publishedAtIso": "2026-12-27T05:18:32+00:00"
-  },
-  {
-    "id": "osint-2026122806-numberofmajorsout",
-    "name": "Số lượng lớn Hàn Quốc-Mỹ Bài tập tổng hợp duy trì dưới 200 trong năm thứ 2 - Thông tấn xã Yonhap",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Yonhap News Agency): Số lượng lớn Hàn Quốc-Mỹ Bài tập tổng hợp duy trì dưới 200 trong năm thứ 2 - Thông tấn xã Yonhap",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "Yonhap News Agency",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yQ1o1QXF0c1I2UkRuM21BRko0M2ZJYTdxQlpLSW94dXJpRUJ0M3JLYVg5LVhNVUpwVDE1akN2NGUyUDY4OFdwSEh4OVV3NXA3YUZ1VkFaczk1dw?oc=5",
-    "articles": [
-      {
-        "title": "Số lượng lớn Hàn Quốc-Mỹ Bài tập tổng hợp duy trì dưới 200 trong năm thứ 2 - Thông tấn xã Yonhap",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yQ1o1QXF0c1I2UkRuM21BRko0M2ZJYTdxQlpLSW94dXJpRUJ0M3JLYVg5LVhNVUpwVDE1akN2NGUyUDY4OFdwSEh4OVV3NXA3YUZ1VkFaczk1dw?oc=5",
-        "publisher": "Yonhap News Agency"
-      }
-    ],
-    "updatedAt": "28/12/2026 06:16 UTC",
-    "collectedAtIso": "2026-12-28T06:16:27.161180+00:00",
-    "publishedAtIso": "2026-12-27T03:44:36+00:00"
-  },
-  {
-    "id": "osint-2026122705-1",
-    "name": "Đại sứ Mỹ tại LHQ tuyên bố “chế độ suy yếu” ở Cuba trong bối cảnh Washington hoạt động quân sự - Lời nói và hành động",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Слово и Дело): Đại sứ Mỹ tại LHQ tuyên bố “chế độ suy yếu” ở Cuba trong bối cảnh Washington hoạt động quân sự - Lời nói và hành động",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "Слово и Дело",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTVo1V2RuMUZoZVR6TDN4RzdhOUk1ZDhtT1hYYVpOcEhkMnRFRm5TZTNlTzBFaDJBMFYzM1MxLUdhVzRlcUtwS2otRU5wVzlmRVZCVzBTdnczRmU4YjA4aVZvU0U4ZHdYdjk0VHRSeEpieFU4WHY1cV9IRVlMLVZuMjFWTnc5cWZ6dFg1ck9FZlM0UU9rTUtjZFY4RUVYYVdnejltcGNoRnZRLVFkbkFkWjdiQzlieVI5VEhhQVhsbXRYcHFyX2pqd9IBzgFBVV95cUxQVUcwVkZYVVFBQUFDZDBJdkJQZ0tMb3M5UXJHUDNGQ0lfaFd5aHpMajdyRGpQTDl2YkQtbXNnNjhzajJYWHNvT0ZfS1pETXBvb2FGbEJuYS0ybjdxeHRhSFZHWGZsR0ZzRk1ZNXVwdkhuTGZuYjV2X2NnamNFV1NPLWROdmRUTWxJSER4WHJlanJCRlRZLTZQai03YXRtOVd2ZmlGcHIyaFBKMzRhVnk4VEV2SjZ4dXIzYUl1TEx3Z1lnQ0Rzb1FmcXpYVUxrQQ?oc=5",
-    "articles": [
-      {
-        "title": "Đại sứ Mỹ tại LHQ tuyên bố “chế độ suy yếu” ở Cuba trong bối cảnh Washington hoạt động quân sự - Lời nói và hành động",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTVo1V2RuMUZoZVR6TDN4RzdhOUk1ZDhtT1hYYVpOcEhkMnRFRm5TZTNlTzBFaDJBMFYzM1MxLUdhVzRlcUtwS2otRU5wVzlmRVZCVzBTdnczRmU4YjA4aVZvU0U4ZHdYdjk0VHRSeEpieFU4WHY1cV9IRVlMLVZuMjFWTnc5cWZ6dFg1ck9FZlM0UU9rTUtjZFY4RUVYYVdnejltcGNoRnZRLVFkbkFkWjdiQzlieVI5VEhhQVhsbXRYcHFyX2pqd9IBzgFBVV95cUxQVUcwVkZYVVFBQUFDZDBJdkJQZ0tMb3M5UXJHUDNGQ0lfaFd5aHpMajdyRGpQTDl2YkQtbXNnNjhzajJYWHNvT0ZfS1pETXBvb2FGbEJuYS0ybjdxeHRhSFZHWGZsR0ZzRk1ZNXVwdkhuTGZuYjV2X2NnamNFV1NPLWROdmRUTWxJSER4WHJlanJCRlRZLTZQai03YXRtOVd2ZmlGcHIyaFBKMzRhVnk4VEV2SjZ4dXIzYUl1TEx3Z1lnQ0Rzb1FmcXpYVUxrQQ?oc=5",
-        "publisher": "Слово и Дело"
-      }
-    ],
-    "updatedAt": "27/12/2026 05:37 UTC",
-    "collectedAtIso": "2026-12-27T05:37:47.239192+00:00",
-    "publishedAtIso": "2026-12-27T02:59:50+00:00"
-  },
-  {
-    "id": "osint-2026122713-8",
-    "name": "France Pres: Quân đội Mỹ có 24 vệ tinh cuối cùng sẵn sàng gửi 20 tàu chở dầu điện tử tới Florida, tới ngay biên giới với",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Pháp",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (nspm.rs): France Pres: Quân đội Mỹ có 24 vệ tinh cuối cùng sẵn sàng gửi 20 tàu chở dầu điện tử tới Florida, tới ngay biên giới với Cuba",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "nspm.rs",
-    "sourceUrl": "https://www.nspm.rs/hronika/frans-pres-americka-vojska-u-poslednja-24-sata-prebacila-gotovo-20-aviona-tankera-na-floridu-na-samu-granicu-sa-kubom.html",
-    "articles": [
-      {
-        "title": "France Pres: Quân đội Mỹ có 24 vệ tinh cuối cùng sẵn sàng gửi 20 tàu chở dầu điện tử tới Florida, tới ngay biên giới với Cuba",
-        "url": "https://www.nspm.rs/hronika/frans-pres-americka-vojska-u-poslednja-24-sata-prebacila-gotovo-20-aviona-tankera-na-floridu-na-samu-granicu-sa-kubom.html",
-        "publisher": "nspm.rs"
-      }
-    ],
-    "updatedAt": "27/12/2026 13:07 UTC",
-    "collectedAtIso": "2026-12-27T13:07:15.176626+00:00",
-    "publishedAtIso": "2026-12-27T02:45:00+00:00"
-  },
-  {
-    "id": "osint-2026122816-200",
-    "name": "Các cuộc tập trận chung Hàn-Mỹ, từ 200 cuộc mỗi năm… giảm mạnh xuống còn khoảng 150 cuộc trong năm nay - MK Economy",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (매일경제): Các cuộc tập trận chung Hàn-Mỹ, từ 200 cuộc mỗi năm… giảm mạnh xuống còn khoảng 150 cuộc trong năm nay - MK Economy",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "매일경제",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYc3NpdEMtWnlUOU1PeTZpZVdOY2lzemhHT2gxM2J0VnNUd2ZlOURvRUJYNnJndUtqRV9SVFI0VVZhckdkYmN6UVNJQl9teWc0TVhZWlRn?oc=5",
-    "articles": [
-      {
-        "title": "Các cuộc tập trận chung Hàn-Mỹ, từ 200 cuộc mỗi năm… giảm mạnh xuống còn khoảng 150 cuộc trong năm nay - MK Economy",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYc3NpdEMtWnlUOU1PeTZpZVdOY2lzemhHT2gxM2J0VnNUd2ZlOURvRUJYNnJndUtqRV9SVFI0VVZhckdkYmN6UVNJQl9teWc0TVhZWlRn?oc=5",
-        "publisher": "매일경제"
-      }
-    ],
-    "updatedAt": "28/12/2026 16:45 UTC",
-    "collectedAtIso": "2026-12-28T16:45:09.702872+00:00",
-    "publishedAtIso": "2026-12-27T02:21:44+00:00"
-  },
-  {
-    "id": "osint-2026122705-200",
-    "name": "200 bản gốc Hàn Quốc-Mỹ các trận tập quân sự chung mỗi năm... giảm xuống còn hơn 150 trong năm nay - Báo Doanh nghiệp Ma",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (매일경제): 200 bản gốc Hàn Quốc-Mỹ các trận tập quân sự chung mỗi năm... giảm xuống còn hơn 150 trong năm nay - Báo Doanh nghiệp Maeil",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "매일경제",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSjBIbnlCWmgtM2FNM2tDNWF5NWI0eXBoVUdiRUc4ZFRNMjdxU0trcGdONWFDWTNSNGxWaWFYVUFSeVJXR3FTWXZ1dDVkQkNHaHI0?oc=5",
-    "articles": [
-      {
-        "title": "200 bản gốc Hàn Quốc-Mỹ các trận tập quân sự chung mỗi năm... giảm xuống còn hơn 150 trong năm nay - Báo Doanh nghiệp Maeil",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSjBIbnlCWmgtM2FNM2tDNWF5NWI0eXBoVUdiRUc4ZFRNMjdxU0trcGdONWFDWTNSNGxWaWFYVUFSeVJXR3FTWXZ1dDVkQkNHaHI0?oc=5",
-        "publisher": "매일경제"
-      }
-    ],
-    "updatedAt": "27/12/2026 05:37 UTC",
-    "collectedAtIso": "2026-12-27T05:37:47.239192+00:00",
-    "publishedAtIso": "2026-12-27T02:21:44+00:00"
-  },
-  {
-    "id": "osint-2026122723-2",
-    "name": "Cuộc huấn luyện chung ROK-Mỹ năm nay tăng 20 so với năm ngoái... Tập trung vào Hải quân và Thủy quân lục chiến ↑ - Tin t",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ, Hàn Quốc",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Hải quân",
-    "domainLabel": "Hải quân & Chống ngầm",
-    "purpose": "Tin tức tự động dịch & cập nhật (뉴스1): Cuộc huấn luyện chung ROK-Mỹ năm nay tăng 20 so với năm ngoái... Tập trung vào Hải quân và Thủy quân lục chiến ↑ - Tin tức 1",
-    "drills": [
-      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
-      "Bảo đảm an ninh hàng hải và bắn đạn thật"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "뉴스1",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VVlJPX3FFZHQyTTlFQnlEVGMzSWdUbnNQWllBY3hmRFJhaTY4d3h5VzB1dzRVeFZJOFJJUGZXaFB0NTg3cGx2aF9HRlU3a1RydkdPY2F1UzBKbDhwbUV6YUUwcHc5Q3M?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc huấn luyện chung ROK-Mỹ năm nay tăng 20 so với năm ngoái... Tập trung vào Hải quân và Thủy quân lục chiến ↑ - Tin tức 1",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VVlJPX3FFZHQyTTlFQnlEVGMzSWdUbnNQWllBY3hmRFJhaTY4d3h5VzB1dzRVeFZJOFJJUGZXaFB0NTg3cGx2aF9HRlU3a1RydkdPY2F1UzBKbDhwbUV6YUUwcHc5Q3M?oc=5",
-        "publisher": "뉴스1"
-      }
-    ],
-    "updatedAt": "27/12/2026 23:48 UTC",
-    "collectedAtIso": "2026-12-27T23:48:16.294370+00:00",
-    "publishedAtIso": "2026-12-27T02:10:17+00:00"
-  },
-  {
-    "id": "osint-2026122713-10",
-    "name": "Có chuyện gì đó đang diễn ra ở Cuba: Tàu hỏa dầu máy bay đã đưa 20 người tới Florida, Havana tuyên bố địa ngục trần gian",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (rtv.rs): Có chuyện gì đó đang diễn ra ở Cuba: Tàu hỏa dầu máy bay đã đưa 20 người tới Florida, Havana tuyên bố địa ngục trần gian cho mọi kẻ xâm lược",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "rtv.rs",
-    "sourceUrl": "https://www.rtv.rs/sr_ci/svet/nesto-se-kuva-oko-kube-sad-prebacile-20-aviona-tankera-na-floridu-havana-najavljuje-pakao-na-zemlji-za-svakog-osvajaca_1769733.html",
-    "articles": [
-      {
-        "title": "Có chuyện gì đó đang diễn ra ở Cuba: Tàu hỏa dầu máy bay đã đưa 20 người tới Florida, Havana tuyên bố địa ngục trần gian cho mọi kẻ xâm lược",
-        "url": "https://www.rtv.rs/sr_ci/svet/nesto-se-kuva-oko-kube-sad-prebacile-20-aviona-tankera-na-floridu-havana-najavljuje-pakao-na-zemlji-za-svakog-osvajaca_1769733.html",
-        "publisher": "rtv.rs"
-      }
-    ],
-    "updatedAt": "27/12/2026 13:07 UTC",
-    "collectedAtIso": "2026-12-27T13:07:15.176626+00:00",
-    "publishedAtIso": "2026-12-27T01:45:00+00:00"
-  },
-  {
-    "id": "osint-2026122923-2001",
-    "name": "Cuộc tập trận chung Hàn-Mỹ tăng từ 200 cuộc mỗi năm lên khoảng 150 trong năm nay - SBS Biz",
-    "dates": "Ghi nhận: 27/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (SBS Biz): Cuộc tập trận chung Hàn-Mỹ tăng từ 200 cuộc mỗi năm lên khoảng 150 trong năm nay - SBS Biz",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "SBS Biz",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91UkM0bUd4aFZjQmh5SXQzUkFuWXM2ZnBBYkFMdlZyQjFVTUpxYUk5VnUwUkxUWXpnVWZ0aEstMTdUT0FldzVJd0VpTkwwSTc1STdr0gFYQVVfeXFMUFVCWUlKRWhRLW1XMUlkQnl0NmltNXR2TmlMUF9UM1R5dnd1Mmx1ZWk1NFFveVRDYTNUcUVDN3lpQ1pHSUJoODkxXzJlMWZaUTZUTXFfQTJUZQ?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc tập trận chung Hàn-Mỹ tăng từ 200 cuộc mỗi năm lên khoảng 150 trong năm nay - SBS Biz",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91UkM0bUd4aFZjQmh5SXQzUkFuWXM2ZnBBYkFMdlZyQjFVTUpxYUk5VnUwUkxUWXpnVWZ0aEstMTdUT0FldzVJd0VpTkwwSTc1STdr0gFYQVVfeXFMUFVCWUlKRWhRLW1XMUlkQnl0NmltNXR2TmlMUF9UM1R5dnd1Mmx1ZWk1NFFveVRDYTNUcUVDN3lpQ1pHSUJoODkxXzJlMWZaUTZUTXFfQTJUZQ?oc=5",
-        "publisher": "SBS Biz"
-      }
-    ],
-    "updatedAt": "29/12/2026 23:31 UTC",
-    "collectedAtIso": "2026-12-29T23:31:32.828037+00:00",
-    "publishedAtIso": "2026-12-27T01:42:00+00:00"
   }
 ]
