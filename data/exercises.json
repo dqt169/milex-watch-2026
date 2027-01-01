@@ -1,5 +1,35 @@
 [
   {
+    "id": "osint-2027010101-625",
+    "name": "Canada | Chúng ta đã cùng nhau chiến đấu vào ngày 25 tháng 6... Liên minh quân sự ngày càng tăng giữa Canada và Hoa Kỳ đ",
+    "dates": "Ghi nhận: 31/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Canada",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (밴쿠버 중앙일보): Canada | Chúng ta đã cùng nhau chiến đấu vào ngày 25 tháng 6... Liên minh quân sự ngày càng tăng giữa Canada và Hoa Kỳ đang bị lung lay - Vancouver JooAng Ilbo",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "밴쿠버 중앙일보",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1cxa3pqblRENm9mRGNUZzF4SUdIWkNCbnFtc2R3OEJsUWFVWWY4dzRrNDJ3Ui1Ddk9ETjE4YS0wTDh4NF94RlJTU3lnZFpQV2FjVGRZN3dsMDZQMDV5dzRJMVQ0OUFrS201X1A4OXUzUHdHNFhEX2I5T3pib0VCc0FOQlJ3QmVTYmhxVmFVR0l0dnItWG4yNTBiMGFqcU5iT3lqUUFrblMtTWc?oc=5",
+    "articles": [
+      {
+        "title": "Canada | Chúng ta đã cùng nhau chiến đấu vào ngày 25 tháng 6... Liên minh quân sự ngày càng tăng giữa Canada và Hoa Kỳ đang bị lung lay - Vancouver JooAng Ilbo",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1cxa3pqblRENm9mRGNUZzF4SUdIWkNCbnFtc2R3OEJsUWFVWWY4dzRrNDJ3Ui1Ddk9ETjE4YS0wTDh4NF94RlJTU3lnZFpQV2FjVGRZN3dsMDZQMDV5dzRJMVQ0OUFrS201X1A4OXUzUHdHNFhEX2I5T3pib0VCc0FOQlJ3QmVTYmhxVmFVR0l0dnItWG4yNTBiMGFqcU5iT3lqUUFrblMtTWc?oc=5",
+        "publisher": "밴쿠버 중앙일보"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-31T16:26:23+00:00"
+  },
+  {
     "id": "osint-2026123119-fastjetscouldfl",
     "name": "\"Máy bay phản lực nhanh\" có thể bay gần Đảo Wight tới 2h sáng trong cuộc tập trận - Yahoo News UK",
     "dates": "Ghi nhận: 31/12/2026",
@@ -118,6 +148,36 @@
     "updatedAt": "31/12/2026 12:15 UTC",
     "collectedAtIso": "2026-12-31T12:15:32.363386+00:00",
     "publishedAtIso": "2026-12-31T09:00:38+00:00"
+  },
+  {
+    "id": "osint-2027010101-wwesurvivorseries",
+    "name": "WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+    "dates": "Ghi nhận: 31/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "TicketNews",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+    "articles": [
+      {
+        "title": "WWE Survivor Series: WarGames hướng tới Daikin Park của Houston để kỷ niệm 40 năm - TicketNews",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
+        "publisher": "TicketNews"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-31T08:47:44+00:00"
   },
   {
     "id": "osint-2026123112-4",
@@ -390,6 +450,36 @@
     "publishedAtIso": "2026-12-31T00:17:34+00:00"
   },
   {
+    "id": "osint-2027010101-another10children",
+    "name": "10 trẻ em khác được đưa về từ TOT vùng Kherson như một phần của sáng kiến ​​Đưa trẻ em trở lại UA; tổng cộng 288 được tr",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (en.interfax.com.ua): 10 trẻ em khác được đưa về từ TOT vùng Kherson như một phần của sáng kiến ​​Đưa trẻ em trở lại UA; tổng cộng 288 được trả lại trong suốt năm",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "en.interfax.com.ua",
+    "sourceUrl": "https://en.interfax.com.ua/news/general/1260169.html",
+    "articles": [
+      {
+        "title": "10 trẻ em khác được đưa về từ TOT vùng Kherson như một phần của sáng kiến ​​Đưa trẻ em trở lại UA; tổng cộng 288 được trả lại trong suốt năm",
+        "url": "https://en.interfax.com.ua/news/general/1260169.html",
+        "publisher": "en.interfax.com.ua"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T22:15:00+00:00"
+  },
+  {
     "id": "osint-2026123102-contractsfordec3",
     "name": "Hợp đồng cho ngày 30 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
     "dates": "Ghi nhận: 30/12/2026",
@@ -418,6 +508,96 @@
     "updatedAt": "31/12/2026 02:37 UTC",
     "collectedAtIso": "2026-12-31T02:37:16.333731+00:00",
     "publishedAtIso": "2026-12-30T22:13:22+00:00"
+  },
+  {
+    "id": "osint-2027010101-alkonicalltoin",
+    "name": "Al - Koni kêu gọi bổ nhiệm Saddam Haftar làm Tổng thống Libya",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (english.aawsat.com): Al - Koni kêu gọi bổ nhiệm Saddam Haftar làm Tổng thống Libya",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "english.aawsat.com",
+    "sourceUrl": "https://english.aawsat.com/arab-world/5358587-al-konis-call-install-saddam-haftar-president-libya-deepens-division",
+    "articles": [
+      {
+        "title": "Al - Koni kêu gọi bổ nhiệm Saddam Haftar làm Tổng thống Libya",
+        "url": "https://english.aawsat.com/arab-world/5358587-al-konis-call-install-saddam-haftar-president-libya-deepens-division",
+        "publisher": "english.aawsat.com"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T21:30:00+00:00"
+  },
+  {
+    "id": "osint-2027010101-fromhypersonicmiss",
+    "name": "Từ tên lửa siêu thanh đến tàu ngầm tiên tiến: Đây là cách ngành quốc phòng Pakistan phát triển vào năm 2026",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Pakistan",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Hải quân",
+    "domainLabel": "Hải quân & Chống ngầm",
+    "purpose": "Tin tức tự động dịch & cập nhật (dunyanews.tv): Từ tên lửa siêu thanh đến tàu ngầm tiên tiến: Đây là cách ngành quốc phòng Pakistan phát triển vào năm 2026",
+    "drills": [
+      "Tác chiến biên đội mặt nước và chống ngầm (ASW)",
+      "Bảo đảm an ninh hàng hải và bắn đạn thật"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "dunyanews.tv",
+    "sourceUrl": "https://dunyanews.tv/en/Pakistan/991038-from-hypersonic-missiles-to-advanced-submarines-heres-how-pakistans",
+    "articles": [
+      {
+        "title": "Từ tên lửa siêu thanh đến tàu ngầm tiên tiến: Đây là cách ngành quốc phòng Pakistan phát triển vào năm 2026",
+        "url": "https://dunyanews.tv/en/Pakistan/991038-from-hypersonic-missiles-to-advanced-submarines-heres-how-pakistans",
+        "publisher": "dunyanews.tv"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T15:15:00+00:00"
+  },
+  {
+    "id": "osint-2027010101-indiaandomanhold",
+    "name": "Ấn Độ và Oman tổ chức hội đàm giữa quân đội với quân đội, thảo luận về việc mở rộng cuộc tập trận chung Al Najah",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Ấn Độ",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (prokerala.com): Ấn Độ và Oman tổ chức hội đàm giữa quân đội với quân đội, thảo luận về việc mở rộng cuộc tập trận chung Al Najah",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "prokerala.com",
+    "sourceUrl": "https://www.prokerala.com/news/articles/a1855434.html",
+    "articles": [
+      {
+        "title": "Ấn Độ và Oman tổ chức hội đàm giữa quân đội với quân đội, thảo luận về việc mở rộng cuộc tập trận chung Al Najah",
+        "url": "https://www.prokerala.com/news/articles/a1855434.html",
+        "publisher": "prokerala.com"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T14:30:00+00:00"
   },
   {
     "id": "osint-2026123020-qunkhuchng",
@@ -838,6 +1018,66 @@
     "updatedAt": "30/12/2026 14:13 UTC",
     "collectedAtIso": "2026-12-30T14:13:34.746780+00:00",
     "publishedAtIso": "2026-12-30T06:57:59+00:00"
+  },
+  {
+    "id": "osint-2027010101-varusmiesosoitteli",
+    "name": "Một binh sĩ nghĩa vụ quân sự chỉa súng và đe dọa – tòa án kết án ba tội danh",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (yle.fi): Một binh sĩ nghĩa vụ quân sự chỉa súng và đe dọa – tòa án kết án ba tội danh",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "yle.fi",
+    "sourceUrl": "https://yle.fi/a/74-20264370",
+    "articles": [
+      {
+        "title": "Một binh sĩ nghĩa vụ quân sự chỉa súng và đe dọa – tòa án kết án ba tội danh",
+        "url": "https://yle.fi/a/74-20264370",
+        "publisher": "yle.fi"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T06:30:00+00:00"
+  },
+  {
+    "id": "osint-2027010101-2",
+    "name": "Tuyên bố của Văn phòng Ủy ban Cộng hòa Udmurt của Đảng Cộng sản Liên bang Nga: Hãy ra tay với Cuba xã hội chủ nghĩa! - T",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Nga",
+    "region": "Châu Âu & Bắc Đại Tây Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Официальный сайт КПРФ): Tuyên bố của Văn phòng Ủy ban Cộng hòa Udmurt của Đảng Cộng sản Liên bang Nga: Hãy ra tay với Cuba xã hội chủ nghĩa! - Trang web chính thức của Đảng Cộng sản Liên bang Nga",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "Официальный сайт КПРФ",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FWlBfcmI1ejhwS044UlRFcHBadGVWSWc0NUtsdDExb3d1UHpKNmtSZWJyZjMyMHRjX2JKdkkwVlZfSWx5NWdaM0tYUWxMYUQ0YjFSbU9JQ3p2dw?oc=5",
+    "articles": [
+      {
+        "title": "Tuyên bố của Văn phòng Ủy ban Cộng hòa Udmurt của Đảng Cộng sản Liên bang Nga: Hãy ra tay với Cuba xã hội chủ nghĩa! - Trang web chính thức của Đảng Cộng sản Liên bang Nga",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FWlBfcmI1ejhwS044UlRFcHBadGVWSWc0NUtsdDExb3d1UHpKNmtSZWJyZjMyMHRjX2JKdkkwVlZfSWx5NWdaM0tYUWxMYUQ0YjFSbU9JQ3p2dw?oc=5",
+        "publisher": "Официальный сайт КПРФ"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-30T06:22:49+00:00"
   },
   {
     "id": "osint-2026123020-5",
@@ -1380,6 +1620,36 @@
     "publishedAtIso": "2026-12-29T15:53:40+00:00"
   },
   {
+    "id": "osint-2027010101-drdos120kmpinaka",
+    "name": "Tên lửa dẫn đường tầm xa Pinaka dài 120 km của DRDO được thử nghiệm thành công - The Tribune",
+    "dates": "Ghi nhận: 29/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Tên lửa dẫn đường tầm xa Pinaka dài 120 km của DRDO được thử nghiệm thành công - The Tribune",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Tribune",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHVzRXJ1RnlGUURvTnFZa0xLWEpobGNWVkFTMmFUTjk4LVNSaTVubU9uMXA3cF90VDN3X1lVLTgyeFBTQzhid3BpR1d6WEhCU2pGZERmOUtVN1Q2YmdsN2diSkJkX1lMbGFXdW5UQU9aNmVYaS11V1lCUGdjV1JYSzRrLUtrMlNXZnVuM0Q3Skx2YUZkcS1EVG5weDZsckstbWlmQTBDT2czTWvSAa8BQVVfeXFMTjI1UzMtaVdRb24tdGdnMmtYTzJCY2Z6Tjl2bjVrR2ttWTNOQm1VVVlkS3dSNHlpSzdpRm1VMWgxZkI1SjlDSUZmT2ZLUlFvWkxCbHNIR00zS1dPMzBtU3Z6QWZTOTEtYjBzalZUY0Z0Nnh1cUFubGVWZ2l2Z2FWR3ZURlJlbHQtcmNEX2dzcUxHTzdFRzBFc29UZzFpam4xaDNoTFpkeFZIdmFHbUo2SQ?oc=5",
+    "articles": [
+      {
+        "title": "Tên lửa dẫn đường tầm xa Pinaka dài 120 km của DRDO được thử nghiệm thành công - The Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHVzRXJ1RnlGUURvTnFZa0xLWEpobGNWVkFTMmFUTjk4LVNSaTVubU9uMXA3cF90VDN3X1lVLTgyeFBTQzhid3BpR1d6WEhCU2pGZERmOUtVN1Q2YmdsN2diSkJkX1lMbGFXdW5UQU9aNmVYaS11V1lCUGdjV1JYSzRrLUtrMlNXZnVuM0Q3Skx2YUZkcS1EVG5weDZsckstbWlmQTBDT2czTWvSAa8BQVVfeXFMTjI1UzMtaVdRb24tdGdnMmtYTzJCY2Z6Tjl2bjVrR2ttWTNOQm1VVVlkS3dSNHlpSzdpRm1VMWgxZkI1SjlDSUZmT2ZLUlFvWkxCbHNIR00zS1dPMzBtU3Z6QWZTOTEtYjBzalZUY0Z0Nnh1cUFubGVWZ2l2Z2FWR3ZURlJlbHQtcmNEX2dzcUxHTzdFRzBFc29UZzFpam4xaDNoTFpkeFZIdmFHbUo2SQ?oc=5",
+        "publisher": "The Tribune"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-29T15:10:59+00:00"
+  },
+  {
     "id": "osint-2026122917-14",
     "name": "Cha mẹ của 14 quân nhân thiệt mạng ở biển Caspian yêu cầu Tokayev áp đặt hình phạt nghiêm khắc hơn đối với thủ phạm - Da",
     "dates": "Ghi nhận: 29/12/2026",
@@ -1498,6 +1768,36 @@
     "updatedAt": "30/12/2026 14:13 UTC",
     "collectedAtIso": "2026-12-30T14:13:34.746780+00:00",
     "publishedAtIso": "2026-12-29T11:33:44+00:00"
+  },
+  {
+    "id": "osint-2027010101-znappravyoba",
+    "name": "Zůna : Přípravy občanů k obraně státu se letos zatím účastnilo přes 150 . 000 lidí",
+    "dates": "Ghi nhận: 29/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (ceskenoviny.cz): Zůna : Přípravy občanů k obraně státu se letos zatím účastnilo přes 150 . 000 lidí",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "ceskenoviny.cz",
+    "sourceUrl": "https://www.ceskenoviny.cz/zpravy/zuna-pripravy-obcanu-k-obrane-statu-se-letos-zatim-ucastnilo-pres-150000-lidi/2920543",
+    "articles": [
+      {
+        "title": "Zůna : Přípravy občanů k obraně státu se letos zatím účastnilo přes 150 . 000 lidí",
+        "url": "https://www.ceskenoviny.cz/zpravy/zuna-pripravy-obcanu-k-obrane-statu-se-letos-zatim-ucastnilo-pres-150000-lidi/2920543",
+        "publisher": "ceskenoviny.cz"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-29T11:15:00+00:00"
   },
   {
     "id": "osint-2026123102-punjabpolls2027a",
@@ -1768,6 +2068,36 @@
     "updatedAt": "29/12/2026 23:31 UTC",
     "collectedAtIso": "2026-12-29T23:31:32.828037+00:00",
     "publishedAtIso": "2026-12-29T08:08:34+00:00"
+  },
+  {
+    "id": "osint-2027010101-phchtchubndt",
+    "name": "Phó Chủ tịch UBND tỉnh Hồ Huy Thành kiểm tra công tác chuẩn bị diễn tập khu vực phòng thủ - Cổng thông tin điện tử tỉnh ",
+    "dates": "Ghi nhận: 29/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Việt Nam & Đông Nam Á",
+    "region": "Việt Nam & Đông Nam Á",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (Cổng thông tin điện tử tỉnh Hà Tĩnh): Phó Chủ tịch UBND tỉnh Hồ Huy Thành kiểm tra công tác chuẩn bị diễn tập khu vực phòng thủ - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnhTYTFXbVQ3T05DTW9FSDBEVzVHTmFaZTdBaDR6RU01dDA0VFV1X2w3YnpsRXhEdHNEZ1puWEE5OWY1U25VYVpJNHN6dmhRdi1MWTk4TWh1ZG9KbDgta3pVS1h4YXJPZDNOd3JWZGpqU2RwLV9wclpjVkR2UjZ5ejFmTUozYnp3MFNEQ19MWmRWWWhMdXJtUXQ4M0hJeTh6VDZCbjgwcHhkZlcxVmZsWmxKazRkSjd5SmdXNFQtMA?oc=5",
+    "articles": [
+      {
+        "title": "Phó Chủ tịch UBND tỉnh Hồ Huy Thành kiểm tra công tác chuẩn bị diễn tập khu vực phòng thủ - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRnhTYTFXbVQ3T05DTW9FSDBEVzVHTmFaZTdBaDR6RU01dDA0VFV1X2w3YnpsRXhEdHNEZ1puWEE5OWY1U25VYVpJNHN6dmhRdi1MWTk4TWh1ZG9KbDgta3pVS1h4YXJPZDNOd3JWZGpqU2RwLV9wclpjVkR2UjZ5ejFmTUozYnp3MFNEQ19MWmRWWWhMdXJtUXQ4M0hJeTh6VDZCbjgwcHhkZlcxVmZsWmxKazRkSjd5SmdXNFQtMA?oc=5",
+        "publisher": "Cổng thông tin điện tử tỉnh Hà Tĩnh"
+      }
+    ],
+    "updatedAt": "01/01/2027 01:22 UTC",
+    "collectedAtIso": "2027-01-01T01:22:32.937590+00:00",
+    "publishedAtIso": "2026-12-29T08:00:00+00:00"
   },
   {
     "id": "osint-2026123020-6",
@@ -2068,185 +2398,5 @@
     "updatedAt": "29/12/2026 09:28 UTC",
     "collectedAtIso": "2026-12-29T09:28:33.450422+00:00",
     "publishedAtIso": "2026-12-29T02:34:00+00:00"
-  },
-  {
-    "id": "osint-2026122909-5",
-    "name": "Ông Trump mô tả Đài Loan là một phần của Trung Quốc, Đài Loan cho rằng phát ngôn của ông là \"sai lầm\" - New York Times b",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Trung Quốc, Đài Loan",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (纽约时报中文网): Ông Trump mô tả Đài Loan là một phần của Trung Quốc, Đài Loan cho rằng phát ngôn của ông là \"sai lầm\" - New York Times bản tiếng Trung",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 2,
-    "sourceTitle": "纽约时报中文网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Hb2NHS2I1UG5fTjRtTmt2UDlEd3Q0QmdwYW9qMEZRX0RTdlBBVHFyQnI3NDZycUItdGh5SGsyV0x0SmRFZy1WejdYNldSRWhteWNvTzJEWU1DbkQ1TExLelF5cURuUHM5UjR4WW0wWXc?oc=5",
-    "articles": [
-      {
-        "title": "Ông Trump mô tả Đài Loan là một phần của Trung Quốc, Đài Loan cho rằng phát ngôn của ông là \"sai lầm\" - New York Times bản tiếng Trung",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Hb2NHS2I1UG5fTjRtTmt2UDlEd3Q0QmdwYW9qMEZRX0RTdlBBVHFyQnI3NDZycUItdGh5SGsyV0x0SmRFZy1WejdYNldSRWhteWNvTzJEWU1DbkQ1TExLelF5cURuUHM5UjR4WW0wWXc?oc=5",
-        "publisher": "纽约时报中文网"
-      }
-    ],
-    "updatedAt": "29/12/2026 09:28 UTC",
-    "collectedAtIso": "2026-12-29T09:28:33.450422+00:00",
-    "publishedAtIso": "2026-12-29T00:33:12+00:00"
-  },
-  {
-    "id": "osint-2026122901-4",
-    "name": "Theo số liệu thống kê, số lần diễn tập quân sự chung Mỹ-Hàn đã giảm trong thời gian ông Lee Jae-myung cầm quyền - NK New",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (NK News): Theo số liệu thống kê, số lần diễn tập quân sự chung Mỹ-Hàn đã giảm trong thời gian ông Lee Jae-myung cầm quyền - NK News",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "NK News",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQY1ptYUhQTFYzc2RpckdGcUcxQUtzZTcyMTZiSlc2ZHFvNVlqQ0VzVnJTV19WQ2NiZkVxUHowR1F4SkUtbEY0LS03UlMtRHhLaDh0b1Z3endIeUdDZjNCc0JjOFpjUTVqbm91eHZvb1lhQl9KUWZZU2tIX29CQkNlbmtCM2ZZdFhncVVGUWN5R09hQV9GOXJaREtvNnI0T0RPbDAyMjZlT2MyclAyQlQ1MktMMkZ0aEFHV0YxV0VWajlrUVVhZGZ6MmdWSjRuMHExS0JjUjNlNWdycDRrZEdGLXNHWXpnMFdreXVqdEZCZjNLU3R4ZVZ4ZXg0TFdmNEVOX1ByNm9aLW5lcWwxaHFUZklWQXRKdVg0akk2a1RNV0VIMkFpa0NUeUt3Zkh5WGotb1NxSkZuOUdzWTQyMWNpOGFiMlpBUFpfMDdWU3pwNE11X3dqc09qQWNR?oc=5",
-    "articles": [
-      {
-        "title": "Theo số liệu thống kê, số lần diễn tập quân sự chung Mỹ-Hàn đã giảm trong thời gian ông Lee Jae-myung cầm quyền - NK News",
-        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQY1ptYUhQTFYzc2RpckdGcUcxQUtzZTcyMTZiSlc2ZHFvNVlqQ0VzVnJTV19WQ2NiZkVxUHowR1F4SkUtbEY0LS03UlMtRHhLaDh0b1Z3endIeUdDZjNCc0JjOFpjUTVqbm91eHZvb1lhQl9KUWZZU2tIX29CQkNlbmtCM2ZZdFhncVVGUWN5R09hQV9GOXJaREtvNnI0T0RPbDAyMjZlT2MyclAyQlQ1MktMMkZ0aEFHV0YxV0VWajlrUVVhZGZ6MmdWSjRuMHExS0JjUjNlNWdycDRrZEdGLXNHWXpnMFdreXVqdEZCZjNLU3R4ZVZ4ZXg0TFdmNEVOX1ByNm9aLW5lcWwxaHFUZklWQXRKdVg0akk2a1RNV0VIMkFpa0NUeUt3Zkh5WGotb1NxSkZuOUdzWTQyMWNpOGFiMlpBUFpfMDdWU3pwNE11X3dqc09qQWNR?oc=5",
-        "publisher": "NK News"
-      }
-    ],
-    "updatedAt": "29/12/2026 01:49 UTC",
-    "collectedAtIso": "2026-12-29T01:49:08.170218+00:00",
-    "publishedAtIso": "2026-12-29T00:09:38+00:00"
-  },
-  {
-    "id": "osint-2026123006-wwesurvivorseries",
-    "name": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-    "dates": "Ghi nhận: 28/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (TicketNews): WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "TicketNews",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
-    "articles": [
-      {
-        "title": "WWE Survivor Series: WarGames sẽ diễn ra tại Daikin Park, Houston nhân dịp kỷ niệm 40 năm – TicketNews",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1pZY1o2amY4ZXlsQVF1UkhIWkF3YW9CaVdvRWZ0bXIzZXdnbDNydTJlTC1wUmFXbnp1UkMyNTd5SGo0blF2T0pXREw4QVBjOHM3aUprcE1mVUJ6ZlZfQVUtRHF1WXVNVkFCWjhET0ZoZDZhWUpacmFpYW5MX21XTEVJUEVZWU0wNkRBOQ?oc=5",
-        "publisher": "TicketNews"
-      }
-    ],
-    "updatedAt": "30/12/2026 06:12 UTC",
-    "collectedAtIso": "2026-12-30T06:12:15.492696+00:00",
-    "publishedAtIso": "2026-12-28T23:30:29+00:00"
-  },
-  {
-    "id": "osint-2026122901-contractsfordec2",
-    "name": "Hợp đồng cho ngày 28 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "dates": "Ghi nhận: 28/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Hợp đồng cho ngày 28 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "U.S. Department of War (.gov)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWtkQ05TSlViTm5zZkNwTkROa0FHRWhBUHk1Y1RabWg1cFRST2FDYS1Kc1pRYk90SEVFTjFXUUJzMlhtTDZ6X2x2aEJtN0Ewb2ROakhBNVYwbWY5VlhZWW9UZ3ZYWEQxamMtZHZ4MHcxSTdrQ0xkelBHM0RKRGhtc0htcWJXbkF1ZkNCNU85dw?oc=5",
-    "articles": [
-      {
-        "title": "Hợp đồng cho ngày 28 tháng 12 năm 2026 - Bộ Chiến tranh Hoa Kỳ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWtkQ05TSlViTm5zZkNwTkROa0FHRWhBUHk1Y1RabWg1cFRST2FDYS1Kc1pRYk90SEVFTjFXUUJzMlhtTDZ6X2x2aEJtN0Ewb2ROakhBNVYwbWY5VlhZWW9UZ3ZYWEQxamMtZHZ4MHcxSTdrQ0xkelBHM0RKRGhtc0htcWJXbkF1ZkNCNU85dw?oc=5",
-        "publisher": "U.S. Department of War (.gov)"
-      }
-    ],
-    "updatedAt": "29/12/2026 01:49 UTC",
-    "collectedAtIso": "2026-12-29T01:49:08.170218+00:00",
-    "publishedAtIso": "2026-12-28T22:25:40+00:00"
-  },
-  {
-    "id": "osint-2026122901-26",
-    "name": "Cuộc tập trận chung Nhật - Anh \"Vigilant Isles 26\" diễn tập vận hành máy bay không người lái và cơ động trên không - Asa",
-    "dates": "Ghi nhận: 28/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (朝雲デジタル): Cuộc tập trận chung Nhật - Anh \"Vigilant Isles 26\" diễn tập vận hành máy bay không người lái và cơ động trên không - Asakumo Digital",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "朝雲デジタル",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U1lOemhwMWtrUWpmOHMxV2tobWFER3hmWGFSNVhVcS1XeGNFXzVMdENselYyVEs3UnNGUXdyQ25NNVQyUTVOR2NiRW1wZnNiQ2NfRg?oc=5",
-    "articles": [
-      {
-        "title": "Cuộc tập trận chung Nhật - Anh \"Vigilant Isles 26\" diễn tập vận hành máy bay không người lái và cơ động trên không - Asakumo Digital",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U1lOemhwMWtrUWpmOHMxV2tobWFER3hmWGFSNVhVcS1XeGNFXzVMdENselYyVEs3UnNGUXdyQ25NNVQyUTVOR2NiRW1wZnNiQ2NfRg?oc=5",
-        "publisher": "朝雲デジタル"
-      }
-    ],
-    "updatedAt": "29/12/2026 01:49 UTC",
-    "collectedAtIso": "2026-12-29T01:49:08.170218+00:00",
-    "publishedAtIso": "2026-12-28T22:14:31+00:00"
-  },
-  {
-    "id": "osint-2026122901-wwestherocksays",
-    "name": "The Rock của WWE cho biết anh ấy vẫn để ngỏ khả năng trở lại sàn đấu - Wrestling Inc.",
-    "dates": "Ghi nhận: 28/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Wrestling Inc.): The Rock của WWE cho biết anh ấy vẫn để ngỏ khả năng trở lại sàn đấu - Wrestling Inc.",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Wrestling Inc.",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWhyRXROaFpzOWtUeWJlQlRiOVA1akZjWmNyNU9zYjFUY2g2aXBZRE5mRGhGMzJoWTVoazJ4ZXdreDVKazFGUnpjUkNKalllSVMwdURpZXpOcGdDeW9yZXdpMGQ4aXhvTFo5WDBrX0l4azZuVUYtVUlzWFNGRng2d0NXNDlaRk5JdkF4RWtfbUo5emhBWmc?oc=5",
-    "articles": [
-      {
-        "title": "The Rock của WWE cho biết anh ấy vẫn để ngỏ khả năng trở lại sàn đấu - Wrestling Inc.",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQWhyRXROaFpzOWtUeWJlQlRiOVA1akZjWmNyNU9zYjFUY2g2aXBZRE5mRGhGMzJoWTVoazJ4ZXdreDVKazFGUnpjUkNKalllSVMwdURpZXpOcGdDeW9yZXdpMGQ4aXhvTFo5WDBrX0l4azZuVUYtVUlzWFNGRng2d0NXNDlaRk5JdkF4RWtfbUo5emhBWmc?oc=5",
-        "publisher": "Wrestling Inc."
-      }
-    ],
-    "updatedAt": "29/12/2026 01:49 UTC",
-    "collectedAtIso": "2026-12-29T01:49:08.170218+00:00",
-    "publishedAtIso": "2026-12-28T20:55:12+00:00"
   }
 ]
