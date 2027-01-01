@@ -1,5 +1,35 @@
 [
   {
+    "id": "osint-2027010123-0",
+    "name": "Báo cáo của Lầu Năm Góc tiết lộ viện trợ bí mật của ĐCSTQ cho lực lượng vũ trang Iran và Houthi - Fax từ người thân và b",
+    "dates": "Ghi nhận: 01/01/2027",
+    "status": "Đang diễn ra",
+    "location": "Iran",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (亲友传真): Báo cáo của Lầu Năm Góc tiết lộ viện trợ bí mật của ĐCSTQ cho lực lượng vũ trang Iran và Houthi - Fax từ người thân và bạn bè",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "亲友传真",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IN3V5dHVmSDVJcmFvNlBpN0ZJUTJLYU9kUS1iYU0wR2FMOGV5Q1FGMWJGRUxtWkg3RGFoWVBZbEZ6T25yc3otZDJuYkpEX0RGc3lkSGZBcVM?oc=5",
+    "articles": [
+      {
+        "title": "Báo cáo của Lầu Năm Góc tiết lộ viện trợ bí mật của ĐCSTQ cho lực lượng vũ trang Iran và Houthi - Fax từ người thân và bạn bè",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IN3V5dHVmSDVJcmFvNlBpN0ZJUTJLYU9kUS1iYU0wR2FMOGV5Q1FGMWJGRUxtWkg3RGFoWVBZbEZ6T25yc3otZDJuYkpEX0RGc3lkSGZBcVM?oc=5",
+        "publisher": "亲友传真"
+      }
+    ],
+    "updatedAt": "01/01/2027 23:32 UTC",
+    "collectedAtIso": "2027-01-01T23:32:33.769809+00:00",
+    "publishedAtIso": "2027-01-01T17:34:00+00:00"
+  },
+  {
     "id": "osint-2027010118-8",
     "name": "Báo cáo của Lầu Năm Góc tiết lộ ĐCSTQ bí mật hỗ trợ Iran và Houthis - The Epoch Times",
     "dates": "Ghi nhận: 01/01/2027",
@@ -240,6 +270,36 @@
     "publishedAtIso": "2027-01-01T05:57:57+00:00"
   },
   {
+    "id": "osint-2027010123-1",
+    "name": "Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo S",
+    "dates": "Ghi nhận: 01/01/2027",
+    "status": "Đang diễn ra",
+    "location": "Nhật Bản",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (山陽新聞): Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo Shimbun",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 1,
+    "sourceTitle": "山陽新聞",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDN0lQUTFHUjRLc3RLSlZYazZEYW5JTzhMdno3V1RlRWRjWlB3NmR1V0NROEZrRE9oZlc2X05iRzhHT1lIZzdpREpQWTYzTEVXUlBPSDFqbE9lXzBTWTREQWxOTQ?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh sát tỉnh Okama và Lực lượng phòng vệ tiến hành huấn luyện chung trong trường hợp xảy ra tấn công khủng bố - Sanyo Shimbun",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDN0lQUTFHUjRLc3RLSlZYazZEYW5JTzhMdno3V1RlRWRjWlB3NmR1V0NROEZrRE9oZlc2X05iRzhHT1lIZzdpREpQWTYzTEVXUlBPSDFqbE9lXzBTWTREQWxOTQ?oc=5",
+        "publisher": "山陽新聞"
+      }
+    ],
+    "updatedAt": "01/01/2027 23:32 UTC",
+    "collectedAtIso": "2027-01-01T23:32:33.769809+00:00",
+    "publishedAtIso": "2027-01-01T04:20:25+00:00"
+  },
+  {
     "id": "osint-2027010109-lookingbackat2026",
     "name": "Nhìn lại năm 2026: Những khoảnh khắc được ghi lại trong ảnh của Stars and Stripes - Stripes Okinawa",
     "dates": "Ghi nhận: 01/01/2027",
@@ -357,6 +417,66 @@
     "updatedAt": "01/01/2027 18:10 UTC",
     "collectedAtIso": "2027-01-01T18:10:21.683218+00:00",
     "publishedAtIso": "2026-12-31T19:30:28+00:00"
+  },
+  {
+    "id": "osint-2027010123-marinetransportsqu",
+    "name": "Phi đội Vận tải Hàng hải Tiến hành Huấn luyện Trong Thời tiết Lạnh với Đối tác Canada - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 31/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Canada",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Phi đội Vận tải Hàng hải Tiến hành Huấn luyện Trong Thời tiết Lạnh với Đối tác Canada - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelpyS0xmTWZJREFtR1hmX1pfMnluZnhUYlJtcFB3MHVTbWZPNlQySnF1RTZhQzgzWHJrQnljOUVWRzRQQkQ5eS1OeE1TdGJ2blViSzdEQVljNUt4YW80eUlJbEIta20wYWtwb25DdC1PSndVVFVIUFlJZGR2UGRpSzhwSno1TlItVHhIRjhacFMzcGh6cEdBX3AtdHh1Z2pDR3FzMmxPZmk4OXR1ZGV5TFZPV1Foc2RUaF9zeU5qSXFpODR2dUJTSUUwUk5TQzd5WHY5NGtqMFlhUQ?oc=5",
+    "articles": [
+      {
+        "title": "Phi đội Vận tải Hàng hải Tiến hành Huấn luyện Trong Thời tiết Lạnh với Đối tác Canada - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelpyS0xmTWZJREFtR1hmX1pfMnluZnhUYlJtcFB3MHVTbWZPNlQySnF1RTZhQzgzWHJrQnljOUVWRzRQQkQ5eS1OeE1TdGJ2blViSzdEQVljNUt4YW80eUlJbEIta20wYWtwb25DdC1PSndVVFVIUFlJZGR2UGRpSzhwSno1TlItVHhIRjhacFMzcGh6cEdBX3AtdHh1Z2pDR3FzMmxPZmk4OXR1ZGV5TFZPV1Foc2RUaF9zeU5qSXFpODR2dUJTSUUwUk5TQzd5WHY5NGtqMFlhUQ?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "01/01/2027 23:32 UTC",
+    "collectedAtIso": "2027-01-01T23:32:33.769809+00:00",
+    "publishedAtIso": "2026-12-31T18:42:22+00:00"
+  },
+  {
+    "id": "osint-2027010123-militarypolicehone",
+    "name": "Cảnh sát quân sự trau dồi chiến thuật ứng phó khẩn cấp ở Đức - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "dates": "Ghi nhận: 31/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Mỹ, Đức",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Cảnh sát quân sự trau dồi chiến thuật ứng phó khẩn cấp ở Đức - Bộ Chiến tranh Hoa Kỳ (.gov)",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 2,
+    "sourceTitle": "U.S. Department of War (.gov)",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbm5aWjhVRzE2N3VERzFHZndRLUpJWmc3NTcyUjg2anR0cWlaX05zamdRNnZOUW1vUFdGWEtSSXI0dXRPWUJKN1FndS1xTEpnU0N3OUVINTZqV053QUw1aGxYNzcxeU5EVDhUQXRkdW5sR1A1ZEdvNEtOZG5aUEIwQmlBQlUzODhKTHE4OThNc1A5eFBjUUptZmcxUE15WFRrdmp6WlI3Q0F3YVVfcmJYRWNtaWgtMm94SW9rZEFR?oc=5",
+    "articles": [
+      {
+        "title": "Cảnh sát quân sự trau dồi chiến thuật ứng phó khẩn cấp ở Đức - Bộ Chiến tranh Hoa Kỳ (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbm5aWjhVRzE2N3VERzFHZndRLUpJWmc3NTcyUjg2anR0cWlaX05zamdRNnZOUW1vUFdGWEtSSXI0dXRPWUJKN1FndS1xTEpnU0N3OUVINTZqV053QUw1aGxYNzcxeU5EVDhUQXRkdW5sR1A1ZEdvNEtOZG5aUEIwQmlBQlUzODhKTHE4OThNc1A5eFBjUUptZmcxUE15WFRrdmp6WlI3Q0F3YVVfcmJYRWNtaWgtMm94SW9rZEFR?oc=5",
+        "publisher": "U.S. Department of War (.gov)"
+      }
+    ],
+    "updatedAt": "01/01/2027 23:32 UTC",
+    "collectedAtIso": "2027-01-01T23:32:33.769809+00:00",
+    "publishedAtIso": "2026-12-31T17:55:51+00:00"
   },
   {
     "id": "osint-2027010101-625",
@@ -1859,6 +1979,36 @@
     "publishedAtIso": "2026-12-30T06:12:00+00:00"
   },
   {
+    "id": "osint-2027010123-alookbackat2026",
+    "name": "Nhìn lại năm 2026 - The Korea Herald",
+    "dates": "Ghi nhận: 30/12/2026",
+    "status": "Đang diễn ra",
+    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
+    "region": "Ấn Độ Dương - Thái Bình Dương",
+    "domain": "Đa miền",
+    "domainLabel": "Tác chiến Đa miền (OSINT)",
+    "purpose": "Tin tức tự động dịch & cập nhật (The Korea Herald): Nhìn lại năm 2026 - The Korea Herald",
+    "drills": [
+      "Hiệp đồng chỉ huy tham mưu liên quân",
+      "Thực binh bắn đạn thật và bảo đảm hậu cần"
+    ],
+    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
+    "troops": 0,
+    "nationsCount": 0,
+    "sourceTitle": "The Korea Herald",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qa2pCazFwVEl2Wm5jRW5HV0JKN3FzNWRHLVAwMXpMQlFNd2JkTnJia2lzOFZNWWs0VWlMcVgtU3pHZXNLZGtCelJYWEdoLXdRR3UxbVFvSQ?oc=5",
+    "articles": [
+      {
+        "title": "Nhìn lại năm 2026 - The Korea Herald",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qa2pCazFwVEl2Wm5jRW5HV0JKN3FzNWRHLVAwMXpMQlFNd2JkTnJia2lzOFZNWWs0VWlMcVgtU3pHZXNLZGtCelJYWEdoLXdRR3UxbVFvSQ?oc=5",
+        "publisher": "The Korea Herald"
+      }
+    ],
+    "updatedAt": "01/01/2027 23:32 UTC",
+    "collectedAtIso": "2027-01-01T23:32:33.769809+00:00",
+    "publishedAtIso": "2026-12-30T06:04:54+00:00"
+  },
+  {
     "id": "osint-2026123014-page6velveteend",
     "name": "Trang 6 - Giấc Mơ Nhung - WhatCulture.com",
     "dates": "Ghi nhận: 30/12/2026",
@@ -2067,125 +2217,5 @@
     "updatedAt": "31/12/2026 19:51 UTC",
     "collectedAtIso": "2026-12-31T19:51:56.648983+00:00",
     "publishedAtIso": "2026-12-29T23:45:50+00:00"
-  },
-  {
-    "id": "osint-2027010118-khtvngcnghin",
-    "name": "Khát vọng cống hiến của tuổi trẻ Quảng Ninh - Báo Quân đội nhân dân",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Việt Nam & Đông Nam Á",
-    "region": "Việt Nam & Đông Nam Á",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Báo Quân đội nhân dân): Khát vọng cống hiến của tuổi trẻ Quảng Ninh - Báo Quân đội nhân dân",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Báo Quân đội nhân dân",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkMtRXE1bDdMQkg3NDE0NG80bHBsTzFDNmxtdEdVaG1fdTdlaURkSnJyNUtvSUxYZURNN2xPeGpobzBlVmJPaGtEdUZRbWRxODBCSVp1SjI3dENPekQxOUttWmZ1R0hUbXFVVHU2YnVwdUN2TlBWTlpralBwak5kMmJWeWR1WjVMcnFZN0xuZ25BWUk?oc=5",
-    "articles": [
-      {
-        "title": "Khát vọng cống hiến của tuổi trẻ Quảng Ninh - Báo Quân đội nhân dân",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkMtRXE1bDdMQkg3NDE0NG80bHBsTzFDNmxtdEdVaG1fdTdlaURkSnJyNUtvSUxYZURNN2xPeGpobzBlVmJPaGtEdUZRbWRxODBCSVp1SjI3dENPekQxOUttWmZ1R0hUbXFVVHU2YnVwdUN2TlBWTlpralBwak5kMmJWeWR1WjVMcnFZN0xuZ25BWUk?oc=5",
-        "publisher": "Báo Quân đội nhân dân"
-      }
-    ],
-    "updatedAt": "01/01/2027 18:10 UTC",
-    "collectedAtIso": "2027-01-01T18:10:21.683218+00:00",
-    "publishedAtIso": "2026-12-29T23:03:37+00:00"
-  },
-  {
-    "id": "osint-2027010109-oppositionflagsgan",
-    "name": "Phe đối lập đánh dấu mối đe dọa xã hội đen trong cuộc thăm dò, AAP tăng cường tấn công ED khi EC đến thăm Punjab - The T",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Khu vực Ấn Độ Dương - Thái Bình Dương",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (The Tribune): Phe đối lập đánh dấu mối đe dọa xã hội đen trong cuộc thăm dò, AAP tăng cường tấn công ED khi EC đến thăm Punjab - The Tribune",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "The Tribune",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanBIeHVEQWdueHN4dHBiRFo2OFAwNERKSUcwUm91czFaRjJqU2NORzZwUERuTklLZG1mdXZreks2SjNuUzZfYlhlRk9YTDQ5czBvZnF0SWxMS2U1RC0wTFRaaHhqR2xZbkJUalRmUHNXdXJOT0IyVi1PcjQ2SU1vbDAtWU8tTHctWFZHZFZDcUFSOWZfTXVra1ZCbm9veDhkcnBGTms0VXVoVmE3NlEycnp5MDUwNE3SAbsBQVVfeXFMTTRiMW9uTXh6NUc5QzF1SUhLbmpWeEdHR2xlZ3RkMFE1Z2lNUjIwYWF1d2R0ZjRBd3RWaUk0VHlYUzFObXI5Y3I1VXBZbkhacjdOMWktU1JpcWxWMmxLUV9rOTBPMHNxMlNlQjd5SjlDbjBmZFFLQ1dYdHY3Tk1YWjF5M3RuZkJ3S3hOdU1FUFBwZ2lPQVFKNmk5c01VbS1Hdy1jeE16UVVjLWtNa2Vad2lXclNBN1pKWEV5OA?oc=5",
-    "articles": [
-      {
-        "title": "Phe đối lập đánh dấu mối đe dọa xã hội đen trong cuộc thăm dò, AAP tăng cường tấn công ED khi EC đến thăm Punjab - The Tribune",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPanBIeHVEQWdueHN4dHBiRFo2OFAwNERKSUcwUm91czFaRjJqU2NORzZwUERuTklLZG1mdXZreks2SjNuUzZfYlhlRk9YTDQ5czBvZnF0SWxMS2U1RC0wTFRaaHhqR2xZbkJUalRmUHNXdXJOT0IyVi1PcjQ2SU1vbDAtWU8tTHctWFZHZFZDcUFSOWZfTXVra1ZCbm9veDhkcnBGTms0VXVoVmE3NlEycnp5MDUwNE3SAbsBQVVfeXFMTTRiMW9uTXh6NUc5QzF1SUhLbmpWeEdHR2xlZ3RkMFE1Z2lNUjIwYWF1d2R0ZjRBd3RWaUk0VHlYUzFObXI5Y3I1VXBZbkhacjdOMWktU1JpcWxWMmxLUV9rOTBPMHNxMlNlQjd5SjlDbjBmZFFLQ1dYdHY3Tk1YWjF5M3RuZkJ3S3hOdU1FUFBwZ2lPQVFKNmk5c01VbS1Hdy1jeE16UVVjLWtNa2Vad2lXclNBN1pKWEV5OA?oc=5",
-        "publisher": "The Tribune"
-      }
-    ],
-    "updatedAt": "01/01/2027 09:42 UTC",
-    "collectedAtIso": "2027-01-01T09:42:43.775988+00:00",
-    "publishedAtIso": "2026-12-29T19:48:41+00:00"
-  },
-  {
-    "id": "osint-2026123014-moderntechnologysu",
-    "name": "Công nghệ hiện đại hỗ trợ sứ mệnh phân đội kỵ binh ngựa lịch sử - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Mỹ",
-    "region": "Ấn Độ Dương - Thái Bình Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (U.S. Department of War (.gov)): Công nghệ hiện đại hỗ trợ sứ mệnh phân đội kỵ binh ngựa lịch sử - Bộ Chiến tranh Hoa Kỳ (.gov)",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 1,
-    "sourceTitle": "U.S. Department of War (.gov)",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3E1Mk5Ja0Z3UEh3bU5SMGExczBiNEFpWmpNdG91aXpNamU5X3JGZUtnaUxyS1BzRWhrQ3ZIOWtrUkxyM1ltZ0ZGTEdJWmpqSXdlTDdKU21FWG5UaV9yS1UwZWpsQzlMTEdOVkpRbUhwcDJYT2xmZzFvT3FNV0xKX2RoX253S0lWRmJCQjd0V0h6YWlYWVhkeU1lY1ZlNXh1aWxreUN0b01IMDFTQlVtZk1IZkNmV0RNNWtLaG9OTGtQa29sNjZvX0c1Yw?oc=5",
-    "articles": [
-      {
-        "title": "Công nghệ hiện đại hỗ trợ sứ mệnh phân đội kỵ binh ngựa lịch sử - Bộ Chiến tranh Hoa Kỳ (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT3E1Mk5Ja0Z3UEh3bU5SMGExczBiNEFpWmpNdG91aXpNamU5X3JGZUtnaUxyS1BzRWhrQ3ZIOWtrUkxyM1ltZ0ZGTEdJWmpqSXdlTDdKU21FWG5UaV9yS1UwZWpsQzlMTEdOVkpRbUhwcDJYT2xmZzFvT3FNV0xKX2RoX253S0lWRmJCQjd0V0h6YWlYWVhkeU1lY1ZlNXh1aWxreUN0b01IMDFTQlVtZk1IZkNmV0RNNWtLaG9OTGtQa29sNjZvX0c1Yw?oc=5",
-        "publisher": "U.S. Department of War (.gov)"
-      }
-    ],
-    "updatedAt": "30/12/2026 14:13 UTC",
-    "collectedAtIso": "2026-12-30T14:13:34.746780+00:00",
-    "publishedAtIso": "2026-12-29T19:46:35+00:00"
-  },
-  {
-    "id": "osint-2026123112-3",
-    "name": "Tàu của Hạm đội Thái Bình Dương trở về Vladivostok sau chuyến đi dài - Interfax",
-    "dates": "Ghi nhận: 29/12/2026",
-    "status": "Đang diễn ra",
-    "location": "Thái Bình Dương",
-    "region": "Châu Âu & Bắc Đại Tây Dương",
-    "domain": "Đa miền",
-    "domainLabel": "Tác chiến Đa miền (OSINT)",
-    "purpose": "Tin tức tự động dịch & cập nhật (Интерфакс): Tàu của Hạm đội Thái Bình Dương trở về Vladivostok sau chuyến đi dài - Interfax",
-    "drills": [
-      "Hiệp đồng chỉ huy tham mưu liên quân",
-      "Thực binh bắn đạn thật và bảo đảm hậu cần"
-    ],
-    "forces": "Lực lượng vũ trang tham gia theo thông cáo báo chí",
-    "troops": 0,
-    "nationsCount": 0,
-    "sourceTitle": "Интерфакс",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wZDBaWXViMjc2NWwxWWNSVjdHSzRSMk92ZmJ4RnhPajg4OE5mM2M0czBYS0Z1UmNJMVozOVNyUGhRUWw1ZG9NbnpfYVByS1HSAUtBVV95cUxNOGFGcTNBZXV1djFxc1BqVXpJZGlFVy1VRjh4Tm1WVHg0UHZSbnFiNDNmNDRWMDNxV2JvT3hmNUhlR3RDTjhoQXFVdGc?oc=5",
-    "articles": [
-      {
-        "title": "Tàu của Hạm đội Thái Bình Dương trở về Vladivostok sau chuyến đi dài - Interfax",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wZDBaWXViMjc2NWwxWWNSVjdHSzRSMk92ZmJ4RnhPajg4OE5mM2M0czBYS0Z1UmNJMVozOVNyUGhRUWw1ZG9NbnpfYVByS1HSAUtBVV95cUxNOGFGcTNBZXV1djFxc1BqVXpJZGlFVy1VRjh4Tm1WVHg0UHZSbnFiNDNmNDRWMDNxV2JvT3hmNUhlR3RDTjhoQXFVdGc?oc=5",
-        "publisher": "Интерфакс"
-      }
-    ],
-    "updatedAt": "31/12/2026 12:15 UTC",
-    "collectedAtIso": "2026-12-31T12:15:32.363386+00:00",
-    "publishedAtIso": "2026-12-29T19:08:00+00:00"
   }
 ]
